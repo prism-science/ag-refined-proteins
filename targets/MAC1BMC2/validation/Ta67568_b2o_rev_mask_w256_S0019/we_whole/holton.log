@@ -1,0 +1,35 @@
+outprefix = /home/dev/as/validate/Ta67568_b2o_rev_mask_w256_S0019/we_whole/holton
+tempfile = /home/dev/as/validate/Ta67568_b2o_rev_mask_w256_S0019/we_whole/tmp_
+using R/Rfree from /home/dev/as/validate/Ta67568_b2o_rev_mask_w256_S0019/we_whole/for_holton.pdb
+ramalyze
+rotalyze
+omegalyze
+cbetadev
+molprobity
+geometry
+0.258537 15142    avg_bond    
+0.523218 354 avg_nonbond 
+-0.325606 512032 avg_full_nonbond 
+1.17967 6   avg_clash   
+0.378081 20610   avg_angle   
+1.10764 9021 avg_torsion  
+0.155734 2429  avg_chiral    
+0.0780201 17064   avg_plane   
+2.92827 1978   avg_omega   
+1.22705 1627    avg_rota
+0.716395 984    avg_rama    
+1.84328 1814      avg_CBdev
+24.2 0.098 1.432 1.530 0.02 | CB_169 CG_169     bond
+5.80379 0.437 1.833 2.270 1 | HA_58 HD22_58  nonbond
+11.9247 6x 1.82078 2.547 3 0.453 | B 3 VAL HB | z 575 DHOH O    clash
+18.9 7.44 113.14 120.58 1.71 | C_167 N_168 CA_168    angle
+31.2 -27.94 -152.06 -180.00 5 | CA_167 C_167 N_168 CA_168  torsion
+5.12 -0.45 -2.14 -2.59 0.2 | CG_169 CB_169 CD1_169 CD2_169   chiral
+14.7618 -0.365 0.365 0 0.095 | CD_141    plane
+44.8033 167 0 omega= -152.06    omega
+5.74462 11 A 75 CLEU:0.07:-55.14:175.25:Allowed:General 0.9993     rama
+99 122 A 122 FLEU:0.17:0.0:335.2:75.0:::OUTLIER:OUTLIER 1     rota
+23.2324 144 for_holton :F:val: A: 144 : 0.241: -29.26: 0.17:F:       CBdev
+weighted energy (wE): 97.9526
+1.2 0.2 5.80379 24.2 18.9 31.2 5.12 14.7618 332.06 5.74462 99 23.2324     0.523218 0.258537 0.378081 1.10764 0.155734 0.0780201 2.92827 0.716395 1.22705 1.84328   /home/dev/as/validate/Ta67568_b2o_rev_mask_w256_S0019/we_whole/holton
+116.1 97.9526 7.75 10.52 n/d n/d n/d 0 1.2 0.2 5.80379 24.2 18.9 31.2 5.12 14.7618 332.06 5.74462 99 23.2324 0.523218 0.258537 0.378081 1.10764 0.155734 0.0780201 2.92827 0.716395 1.22705 1.84328 /home/dev/as/validate/Ta67568_b2o_rev_mask_w256_S0019/we_whole/holton  n/d n/d 

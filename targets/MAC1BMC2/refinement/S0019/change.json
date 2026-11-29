@@ -1,0 +1,47 @@
+{
+ "argv": "arms/refine.json",
+ "cand_input": "/home/dev/runs/hr/Ta67568_b2o_rev_mask_w256/trajectory/S0018/model.pdb",
+ "cand_input_sha256": "5c462b76c3e31406e77f3211b79e3fc191a0c3720dcc4c7cd40773b18bf78c1e",
+ "ctrl_input": "/home/dev/runs/hr/Ta67568_b2o_rev_mask_w256/trajectory/S0018/model.pdb",
+ "ctrl_input_sha256": "5c462b76c3e31406e77f3211b79e3fc191a0c3720dcc4c7cd40773b18bf78c1e",
+ "ctrl_options": {
+  "standing": {
+   "by": "referee",
+   "mask": true,
+   "nonbonded_weight": 512,
+   "occupancies": "none",
+   "since": "S0017",
+   "utc": "2026-11-25T07:10:38Z"
+  }
+ },
+ "description": "20 macro-cycles against 10",
+ "kind": "improving",
+ "metaparams_sha256": "d9f298715e1487d9099c3f3e6682f460ab6f0c130681c220ca43862f104997c6",
+ "model_after": "/home/dev/runs/hr/Ta67568_b2o_rev_mask_w256/trajectory/S0019/model.pdb",
+ "model_after_sha256": "5addfca28d11ca8d7125bd05356ebe8315492d4387ee0989376bd315f294f233",
+ "model_before_sha256": "5c462b76c3e31406e77f3211b79e3fc191a0c3720dcc4c7cd40773b18bf78c1e",
+ "parent": "S0018",
+ "prepare": {},
+ "refine_options": {
+  "mc": 20,
+  "standing": {
+   "by": "referee",
+   "mask": true,
+   "nonbonded_weight": 512,
+   "occupancies": "none",
+   "since": "S0017",
+   "utc": "2026-11-25T07:10:38Z"
+  }
+ },
+ "retry": false,
+ "seeds": [
+  1,
+  2,
+  3
+ ],
+ "stage": "refinement",
+ "step": "S0019",
+ "tool": "refine_step",
+ "utc": "2026-11-25T12:16:37Z",
+ "worker": "refinement"
+}

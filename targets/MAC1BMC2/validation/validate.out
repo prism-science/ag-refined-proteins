@@ -1,0 +1,21 @@
+[2026-11-25T12:17:27Z] model /home/dev/runs/hr/Ta67568_b2o_rev_mask_w256/trajectory/S0019/model.pdb (5addfca28d11ca8d); data /home/dev/runs/hr/Ta67568_b2o_rev_mask_w256/prep/data_flags.mtz
+[2026-11-25T12:17:27Z] 1. phenix.model_vs_data
+[2026-11-25T12:17:47Z] 2. whole model: clashscore both ways, Ramachandran and rotamer lists
+[2026-11-25T12:20:08Z] 3. each conformer alone, its letter removed (phenix.ramalyze and phenix.rotalyze count conformer A only when letters are there)
+conformers written: ABCDEF
+[2026-11-25T12:20:30Z] 4. the fit of each residue: phenix.real_space_correlation (2mFo-DFc against Fc, each residue and each conformer)
+[2026-11-25T12:21:28Z] 5. summary
+R-work 0.0775 R-free 0.1052 (114634 work, 6119 free reflections, 88.434 to 1.1 A)
+whole model: clashscore 0.2 with the model's hydrogens, 5.13 with hydrogens placed again
+  conformer A: Ramachandran favored 93.35 % outliers 0.3 % (331 residues) | rotamer outliers 2.53 % | clashscore 0.2 / 1.78 | C-beta 0 | bonds 0.0079 angles 1.12 | MolProbity score 1.32
+  conformer B: Ramachandran favored 96.68 % outliers 0.0 % (331 residues) | rotamer outliers 2.53 % | clashscore 0.2 / 2.56 | C-beta 0 | bonds 0.0079 angles 1.12 | MolProbity score 1.09
+  conformer C: Ramachandran favored 94.86 % outliers 0.0 % (331 residues) | rotamer outliers 2.89 % | clashscore 0.2 / 2.17 | C-beta 0 | bonds 0.0078 angles 1.11 | MolProbity score 1.28
+  conformer D: Ramachandran favored 96.37 % outliers 0.0 % (331 residues) | rotamer outliers 1.81 % | clashscore 0.2 / 1.58 | C-beta 0 | bonds 0.0076 angles 1.09 | MolProbity score 1.01
+  conformer E: Ramachandran favored 95.47 % outliers 0.0 % (331 residues) | rotamer outliers 1.44 % | clashscore 0.2 / 1.97 | C-beta 0 | bonds 0.008 angles 1.12 | MolProbity score 1.01
+  conformer F: Ramachandran favored 95.77 % outliers 0.0 % (331 residues) | rotamer outliers 1.08 % | clashscore 0.2 / 1.38 | C-beta 0 | bonds 0.0078 angles 1.11 | MolProbity score 0.9
+Ramachandran outliers, residue: number of conformers: {'B130 GLY': 1}
+rotamer outliers in 3 or more conformers: {'A169 LEU': 6}
+Asn/Gln/His that reduce wants flipped, residue: number of conformers: {'B20 ASN': 1, 'A58 ASN': 1, 'A107 GLN': 2, 'A159 ASN': 1, 'A72 ASN': 2, 'B58 ASN': 2}
+atoms without H: {'protein': 14863, 'water': 2191, 'other': 0} | residues with one conformer: A169,A4,A5,B1,B168,B169,B2,B3 | waters: {'n_records': 2191, 'sum_of_occupancies': 380.8, 'records_at_or_below_0.02': 0, 'records_above_0.25': 10} | B: {'protein': 14.62, 'water': 29.53}
+map correlation: overall 0.9306 | protein residues: mean 0.9852, median 0.9882, below 0.8: 0 of 335 (conformer rows below 0.8: 0 of 1970) | lowest: A4 ASN 0.8722, B169 LEU 0.9121, A169 LEU 0.914, B1 SER 0.915, B2 MET 0.9357 | waters below 0.8: 477 of 2191
+[2026-11-25T12:21:28Z] VALIDATE_DONE

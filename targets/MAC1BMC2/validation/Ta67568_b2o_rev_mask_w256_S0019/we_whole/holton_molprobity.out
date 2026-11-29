@@ -1,0 +1,266 @@
+
+=============================== Model properties ==============================
+
+   Number of:
+     all atoms      : 31970
+     H or D atoms   : 14916
+     chains         : 3
+     a.a. residues  : 335
+     nucleotides    : 0
+     water          : 2191
+     other (ligands): 0
+   Ligands: None
+
+============================= Geometry restraints =============================
+
+
+                        ----------Bond lengths----------                       
+
+  atoms                 ideal   model   delta   sigma   slack  residual   deviation
+   B 169  LEU  CB
+   B 169  LEU  CG          1.53     1.43     0.10  2.00e-02  2.42e+01   4.9*sigma
+   B 169  LEU  C
+   B 169  LEU  O           1.23     1.14     0.09  2.00e-02  2.07e+01   4.5*sigma
+   B   2  MET  C
+   B   3  VAL  N           1.33     1.27     0.06  1.40e-02  1.73e+01   4.2*sigma
+
+  Min. delta:    0.000 (Z=  0.000)
+  Max. delta:    0.098 (Z=  4.920)
+  Mean delta:    0.010 (Z=  0.439)
+
+                        ----------Bond angles----------                        
+
+  atoms                   ideal    model    delta   sigma  residual   deviation
+   B 167 FSER  C
+   B 168  PHE  N
+   B 168  PHE  CA        121.70   113.14     8.56  1.80e+00  2.26e+01   4.8*sigma
+   A 144 FVAL  N
+   A 144 FVAL  CA
+   A 144 FVAL  CB        111.50   103.81     7.69  1.70e+00  2.05e+01   4.5*sigma
+
+  Min. delta:    0.000 (Z=  0.000)
+  Max. delta:   11.380 (Z=  4.753)
+  Mean delta:    1.399 (Z=  0.688)
+
+                      ----------Dihedral angles----------                      
+
+  atoms                   ideal    model    delta   sigma  residual   deviation
+   B 167 FSER  CA
+   B 167 FSER  C
+   B 168  PHE  N
+   B 168  PHE  CA        180.00  -152.06   -27.94  5.00e+00  3.12e+01   5.6*sigma
+   A 124 DALA  CA
+   A 124 DALA  C
+   A 125 DPRO  N
+   A 125 DPRO  CA        180.00   156.17    23.83  5.00e+00  2.27e+01   4.8*sigma
+   A 122 ALEU  CA
+   A 122 ALEU  C
+   A 123 ALEU  N
+   A 123 ALEU  CA        180.00   156.45    23.55  5.00e+00  2.22e+01   4.7*sigma
+   B 167 ASER  CA
+   B 167 ASER  C
+   B 168  PHE  N
+   B 168  PHE  CA        180.00  -156.97   -23.03  5.00e+00  2.12e+01   4.6*sigma
+   B 132 BPHE  CA
+   B 132 BPHE  C
+   B 133 BGLY  N
+   B 133 BGLY  CA        180.00   157.92    22.08  5.00e+00  1.95e+01   4.4*sigma
+   A  39 EALA  CA
+   A  39 EALA  C
+   A  40 EASN  N
+   A  40 EASN  CA        180.00   158.74    21.26  5.00e+00  1.81e+01   4.3*sigma
+   A 124 CALA  CA
+   A 124 CALA  C
+   A 125 CPRO  N
+   A 125 CPRO  CA        180.00   158.89    21.11  5.00e+00  1.78e+01   4.2*sigma
+   B  74 FPRO  CA
+   B  74 FPRO  C
+   B  75 FLEU  N
+   B  75 FLEU  CA        180.00   159.08    20.92  5.00e+00  1.75e+01   4.2*sigma
+   A  39 CALA  CA
+   A  39 CALA  C
+   A  40 CASN  N
+   A  40 CASN  CA        180.00   159.38    20.62  5.00e+00  1.70e+01   4.1*sigma
+   A  34 CVAL  CA
+   A  34 CVAL  C
+   A  35 CVAL  N
+   A  35 CVAL  CA        180.00   159.47    20.53  5.00e+00  1.69e+01   4.1*sigma
+   B  39 BALA  CA
+   B  39 BALA  C
+   B  40 BASN  N
+   B  40 BASN  CA        180.00   159.60    20.40  5.00e+00  1.67e+01   4.1*sigma
+   A 132 FPHE  CA
+   A 132 FPHE  C
+   A 133 FGLY  N
+   A 133 FGLY  CA        180.00   159.62    20.38  5.00e+00  1.66e+01   4.1*sigma
+   B 132 FPHE  CA
+   B 132 FPHE  C
+   B 133 FGLY  N
+   B 133 FGLY  CA        180.00   159.64    20.36  5.00e+00  1.66e+01   4.1*sigma
+
+  Min. delta:    0.000 (Z=  0.000)
+  Max. delta:   86.353 (Z=  5.589)
+  Mean delta:   13.490 (Z=  1.118)
+
+                       ----------Chiral volumes----------                      
+
+  All restrained atoms within 4.0 sigma of ideal values.
+
+  Min. delta:    0.000
+  Max. delta:    0.452
+  Mean delta:    0.079
+
+                       ----------Planar groups----------                       
+
+  All restrained atoms within 4.0 sigma of ideal values.
+
+  Min. delta:    0.000
+  Max. delta:    0.151
+  Mean delta:    0.008
+
+============================= Hydrogen validation =============================
+
+
+                ----------H/D atoms in the input model----------               
+
+  Total number of hydrogen atoms : 14916
+  Total number of deuterium atoms: 0
+  Number of H atoms (protein)    : 14916
+  Number of D atoms (protein)    : 0
+  Number of H atoms (water)      : 0
+  Number of D atoms (water)      : 0
+  Number of H atoms (other)      : 0
+  Number of D atoms (other)      : 0
+
+                      ----------Water molecules----------                      
+
+  Number of water                            : 2191
+  Number of water with 0 H (or D)            : 10
+  Number of water with 1 H (or D)            : 0
+  Number of water with 2 H (or D)            : 0
+  Number of water in alternative conformation: 2181
+  Number of water without oxygen atom        : 0
+
+             ----------H (or D) atoms with occupancy < 1----------             
+
+  pdb=" H1  SER B   1 " with occupancy 0.6
+  pdb=" H2  SER B   1 " with occupancy 0.6
+  pdb=" H3  SER B   1 " with occupancy 0.6
+  pdb=" HA  SER B   1 " with occupancy 0.6
+  pdb=" HB2 SER B   1 " with occupancy 0.6
+  pdb=" HB3 SER B   1 " with occupancy 0.6
+  pdb=" HG  SER B   1 " with occupancy 0.6
+  pdb=" HA  MET B   2 " with occupancy 0.67
+  pdb=" HB2 MET B   2 " with occupancy 0.67
+  pdb=" HB3 MET B   2 " with occupancy 0.67
+  pdb=" HG2 MET B   2 " with occupancy 0.67
+  pdb=" HG3 MET B   2 " with occupancy 0.67
+  pdb=" HE1 MET B   2 " with occupancy 0.67
+  pdb=" HE2 MET B   2 " with occupancy 0.67
+  pdb=" HE3 MET B   2 " with occupancy 0.67
+  pdb=" HA  ASN A   4 " with occupancy 0.71
+  pdb=" HB2 ASN A   4 " with occupancy 0.71
+  pdb=" HB3 ASN A   4 " with occupancy 0.71
+  pdb="HD21 ASN A   4 " with occupancy 0.71
+  pdb="HD22 ASN A   4 " with occupancy 0.71
+  pdb=" HG  LEU A 169 " with occupancy 0.41
+  pdb="HD11 LEU A 169 " with occupancy 0.41
+  pdb="HD12 LEU A 169 " with occupancy 0.41
+  pdb="HD13 LEU A 169 " with occupancy 0.41
+  pdb="HD21 LEU A 169 " with occupancy 0.41
+  pdb="HD22 LEU A 169 " with occupancy 0.41
+  pdb="HD23 LEU A 169 " with occupancy 0.41
+
+                    ----------MISSING H or D atoms----------                   
+
+  MET B   2  conformer  : H 
+  ASN B   4  conformer C, E : H 
+  SER B   5  conformer F : H 
+  HIS B  45  conformer A : HD1 
+  HIS B  45  conformer B : HD1 
+  HIS B  45  conformer C : HD1 
+  HIS B  45  conformer D : HE2 
+  HIS B  45  conformer E : HD1 
+  HIS B  45  conformer F : HD1 
+  HIS B  86  conformer A, B, C, D, E, F : HD1 
+  HIS B  91  conformer A, B, C, D, E, F : HD1 
+  HIS B  94  conformer A, B, C, D, E, F : HD1 
+  ILE B 106  conformer C : H 
+  HIS B 119  conformer A, B, C, D, E, F : HD1 
+  HIS B 138  conformer A, B, C, D, E, F : HD1 
+  LEU B 140  conformer A, B, C, D, E, F : H 
+  VAL B 144  conformer C, E, F : H 
+  ASN A   4  conformer  : H 
+  SER A   5  conformer  : HB2, HG, HB3 
+  LYS A  31  conformer A, B, C, D, E, F : HB2, HG2, HD2, HE2, HZ1, HZ2, HZ3, HB3, HG3, HD3, HE3 
+  HIS A  45  conformer A, B, C, D, E, F : HD1 
+  SER A  65  conformer C, D, E, F : H 
+  HIS A  86  conformer A, B, C, D, E, F : HD1 
+  HIS A  91  conformer A, B, C, D, E, F : HD1 
+  HIS A  94  conformer A, B, C, D, E, F : HD1 
+  GLY A  97  conformer A, B, E : H 
+  HIS A 119  conformer A, B, C, D, E, F : HD1 
+  HIS A 138  conformer A, B, C, D, E, F : HD1 
+
+============================ Molprobity validation ============================
+
+
+  Geometry Restraints Library: GeoStd + Monomer Library
+  Deviations from Ideal Values - rmsd, rmsZ for bonds and angles.
+    Bond      :  0.007   0.098  30058  Z= 0.312
+    Angle     :  1.090  11.380  54500  Z= 0.478
+    Chirality :  0.079   0.452   2429
+    Planarity :  0.006   0.122   4573
+    Dihedral  : 13.794  86.353  10498
+    Min Nonbonded Distance : 1.786
+  
+  Molprobity Statistics.
+    All-atom Clashscore : 0.20
+    Ramachandran Plot:
+      Outliers :  0.30 %
+      Allowed  :  6.34 %
+      Favored  : 93.35 %
+    Rotamer:
+      Outliers :  1.78 %
+      Allowed  :  3.81 %
+      Favored  : 94.41 %
+    Cbeta Deviations :  0.00 %
+    Peptide Plane:
+      Cis-proline     : 0.00 %
+      Cis-general     : 0.00 %
+      Twisted Proline : 0.00 %
+      Twisted General : 0.00 %
+  
+  Rama-Z values with (uncertainties):
+  Interpretation: poor |Rama-Z| > 3; suspicious 2 < |Rama-Z| < 3; good |Rama-Z| < 2.
+  Scores below are scaled independently, so they are not related in a simple way.
+    whole: -3.09 (0.15), residues: 1981
+    helix: -2.32 (0.13), residues: 780
+    sheet: -1.85 (0.23), residues: 384
+    loop : -1.61 (0.19), residues: 817
+  
+  Max deviation from planes:
+     Type  MaxDev  MeanDev LineInFile
+   PHE   0.049   0.019   PHE B 168 
+  
+
+
+  Max deviation from planes (no H):
+     Type  MaxDev  MeanDev LineInFile
+   PHE   0.032   0.015   PHE B 168 
+  
+  Details of bonding type rmsd
+    covalent geometry    : bond        0.00715 (30058)
+    covalent geometry    : angle       1.08955 (54500)
+
+=================================== Summary ===================================
+
+  Ramachandran outliers =   0.30 %
+                favored =  93.35 %
+  Rotamer outliers      =   1.78 %
+  C-beta deviations     =     0
+  Clashscore            =   0.20
+  RMS(bonds)            =   0.0072
+  RMS(angles)           =   1.09
+  MolProbity score      =   1.20
+  Refinement program    = PHENIX

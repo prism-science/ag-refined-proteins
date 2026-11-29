@@ -1,0 +1,14 @@
+our chain A on deposited chain A: CA RMSD 0.369 A over 166 residues, all-atom 0.867 A; median per-residue 0.368 A
+   residues within 0.25 / 0.5 / 1.0 A: 46 / 117 / 139 of 166
+   closest of our conformers to the deposited first conformer: median 0.220 A; within 0.5 / 1.0 A: 149 / 160 of 166
+   largest differences: LYS76 4.62, LYS102 2.38, GLN107 2.22, PHE156 2.18, LYS29 2.08, LYS158 1.99, ASN150 1.80, GLN118 1.63
+   heterogeneity: {'deposited_residues_with_altlocs': 41, 'residues_compared': 166, 'mean_spread_at_deposited_altlocs': 0.63, 'mean_spread_elsewhere': 0.397, 'auc': 0.773}
+our chain B on deposited chain B: CA RMSD 0.337 A over 169 residues, all-atom 0.904 A; median per-residue 0.364 A
+   residues within 0.25 / 0.5 / 1.0 A: 42 / 109 / 145 of 169
+   closest of our conformers to the deposited first conformer: median 0.204 A; within 0.5 / 1.0 A: 149 / 160 of 169
+   largest differences: ARG141 3.93, GLN107 2.92, LYS102 2.58, LYS163 2.55, LYS90 2.53, LYS55 2.19, LYS158 2.13, TYR42 1.94
+   heterogeneity: {'deposited_residues_with_altlocs': 39, 'residues_compared': 169, 'mean_spread_at_deposited_altlocs': 0.625, 'mean_spread_elsewhere': 0.388, 'auc': 0.689}
+content: ours {'polymer_residues': 335, 'waters': 2191, 'residues_with_altlocs': 327, 'cell': [88.434, 88.434, 39.957, 90.0, 90.0, 90.0], 'space_group': 'P 43', 'path': '/home/dev/runs/hr/Ta67568_b2o_rev_mask_w256/trajectory/S0019/model.pdb'} | deposited {'polymer_residues': 338, 'waters': 745, 'residues_with_altlocs': 80, 'cell': [88.72, 88.72, 39.68, 90.0, 90.0, 90.0], 'space_group': 'P 43', 'path': '/home/dev/as/answer/7KQO.cif'}
+cell (88.72, 88.72, 39.68, 90, 90, 90) -> (88.4341, 88.4341, 39.9568, 90, 90, 90)
+CROSS_OK deposited_7KQO -> chess_20251105 :: Final R-work = 0.2226, R-free = 0.2179
+REFINE_OK chess_20251105 deposited_7KQO_r1 :: Final R-work = 0.1073, R-free = 0.1144 :: start Start R-work = 0.2226, R-free = 0.2174

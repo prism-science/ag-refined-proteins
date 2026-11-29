@@ -1,0 +1,194 @@
+Starting phenix.clashscore
+on Wed Nov 25 12:17:59 2026 by root
+===============================================================================
+
+Processing files:
+-------------------------------------------------------------------------------
+
+  Found model, /home/dev/runs/hr/Ta67568_b2o_rev_mask_w256/trajectory/S0019/model.pdb
+
+Processing PHIL parameters:
+-------------------------------------------------------------------------------
+
+  Adding command-line PHIL:
+  -------------------------
+    keep_hydrogens=False
+    nuclear=False
+
+Final processed PHIL parameters:
+-------------------------------------------------------------------------------
+  data_manager {
+    model {
+      file = "/home/dev/runs/hr/Ta67568_b2o_rev_mask_w256/trajectory/S0019/model.pdb"
+    }
+    default_model = "/home/dev/runs/hr/Ta67568_b2o_rev_mask_w256/trajectory/S0019/model.pdb"
+  }
+
+
+Starting job
+===============================================================================
+
+Using electron cloud x-H distances and vdW radii
+
+Adding H/D atoms with reduce...
+
+Bad Clashes >= 0.4 Angstrom:
+ B  45 DHIS  HE1  B  65 DSER  HG  :0.968
+ A  45 EHIS  HE1  A  65 ESER  HG  :0.927
+ A  45 FHIS  HE1  A  65 FSER  HG  :0.893
+ A  45 BHIS  HE1  A  65 BSER  HG  :0.885
+ B  45 CHIS  HE1  B  65 CSER  HG  :0.846
+ B  45 BHIS  HE1  B  65 BSER  HG  :0.842
+ B  45 DHIS  CE1  B  65 DSER  HG  :0.825
+ B  37 AASN HD21  B  50 AALA  HA  :0.819
+ A  45 BHIS  H    A  62 BGLN HE22 :0.800
+ A  45 FHIS  CE1  A  65 FSER  HG  :0.795
+ A 113 FTYR  HH   A 139 FSER  HG  :0.788
+ A  45 DHIS  H    A  62 DGLN HE22 :0.783
+ A  37 BASN HD21  A  50 BALA  HA  :0.777
+ A  37 DASN HD21  A  50 DALA  HA  :0.761
+ A  45 DHIS  HE1  A  65 DSER  HG  :0.753
+ B 113 DTYR  HH   B 139 DSER  HG  :0.741
+ B  45 DHIS  H    B  62 DGLN HE22 :0.736
+ A  45 EHIS  CE1  A  65 ESER  HG  :0.734
+ B 113 ATYR  HH   B 139 ASER  HG  :0.733
+ B  45 CHIS  CE1  B  65 CSER  HG  :0.719
+ B  45 BHIS  CE1  B  65 BSER  HG  :0.700
+ A  45 DHIS  CE1  A  65 DSER  HG  :0.687
+ A  54 BASN HD22  A  61 BMET  HB3 :0.669
+ B  45 AHIS  H    B  62 AGLN HE22 :0.660
+ A  45 AHIS  H    A  62 AGLN HE22 :0.638
+ B 147 CVAL HG11  B 151 CVAL  CG1 :0.635
+ A 113 BTYR  HH   A 139 BSER  HG  :0.634
+ B  92 DCYS  HG   B  94 DHIS  CE1 :0.625
+ B  45 CHIS  H    B  62 CGLN HE22 :0.624
+ B  45 CHIS  HD2  z 214 CHOH  O   :0.622
+ B  54 DASN HD22  B  61 DMET  HB3 :0.612
+ A  45 EHIS  H    A  62 EGLN HE22 :0.608
+ A  45 BHIS  CE1  A  65 BSER  HG  :0.592
+ A  54 AASN HD22  A  61 AMET  HB3 :0.591
+ A  54 EASN HD22  A  61 EMET  HB3 :0.589
+ B  53 ELEU HD22  B  88 ELEU HD13 :0.585
+ A  37 FASN HD21  A  50 FALA  HA  :0.567
+ A  92 CCYS  HG   A  94 CHIS  CE1 :0.562
+ A  16 BVAL HG13  A 151 BVAL  CG1 :0.558
+ B  13 FTHR HG21  B 144 FVAL  CG2 :0.552
+ B  37 EASN HD21  B  50 EALA  HA  :0.552
+ A  37 AASN HD21  A  50 AALA  HA  :0.547
+ A  53 ELEU HD22  A  88 ELEU HD13 :0.547
+ B  54 AASN HD22  B  61 AMET  HB3 :0.539
+ A 100 CVAL  CG2  A 106 CILE HD13 :0.539
+ A  45 AHIS  H    A  62 AGLN  NE2 :0.539
+ B 147 CVAL HG11  B 151 CVAL HG11 :0.538
+ A  75 CLEU HD23  A  96 CVAL HG23 :0.537
+ B  23 AILE HG21  B  49 AVAL HG13 :0.536
+ B  37 BASN HD21  B  50 BALA  HB2 :0.533
+ B  54 FASN HD22  B  61 FMET  HB3 :0.533
+ B  45 CHIS  H    B  62 CGLN  NE2 :0.533
+ A  37 BASN HD22  A  53 BLEU HD12 :0.529
+ B  37 BASN HD21  B  50 BALA  CB  :0.527
+ A  37 EASN HD21  A  50 EALA  HA  :0.524
+ B  13 FTHR HG21  B 144 FVAL HG21 :0.519
+ B  45 EHIS  CD2  z 216 EHOH  O   :0.519
+ A  45 BHIS  N    A  62 BGLN HE22 :0.519
+ B  77 CVAL HG23  z 688 CHOH  O   :0.513
+ B  41 CVAL HG13  B  96 CVAL HG11 :0.511
+ A 113 CTYR  HH   A 139 CSER  HG  :0.509
+ B  13 ATHR HG21  B 144 AVAL HG13 :0.508
+ B  54 FASN HD21  B  59 FASN  HA  :0.506
+ B  45 CHIS  N    B  62 CGLN HE22 :0.506
+ A  81 ACYS  HG   A  94 AHIS  HB2 :0.500
+ A  54 DASN HD22  A  61 DMET  HB3 :0.498
+ A  92 FCYS  HG   A  94 FHIS  CE1 :0.498
+ B  37 BASN HD21  B  50 BALA  CA  :0.495
+ A  16 BVAL HG13  A 151 BVAL HG13 :0.495
+ A  37 AASN HD21  A  50 AALA  CA  :0.492
+ B 136 DPRO  HB2  B 164 DLEU HD21 :0.491
+ A 109 DLEU HD11  A 127 DLEU  HB2 :0.491
+ B  37 BASN HD21  B  50 BALA  HA  :0.488
+ A  45 BHIS  CD2  z 177 BHOH  O   :0.485
+ B  92 FCYS  HG   B  94 FHIS  CE1 :0.484
+ A  37 BASN HD21  A  50 BALA  CA  :0.484
+ A  38 DALA  HB1  z 221 DHOH  O   :0.483
+ B  45 DHIS  HE1  B  65 DSER  OG  :0.483
+ A  37 FASN  ND2  A  50 FALA  HA  :0.480
+ A  54 FASN HD22  A  61 FMET  HB3 :0.480
+ A  98 CPRO  HG2  A 106 CILE HD12 :0.479
+ A  45 AHIS  N    A  62 AGLN HE22 :0.478
+ A 136 FPRO  CG   A 160 FLEU HD11 :0.477
+ A   5  SER  CB   A  30 AVAL HG13 :0.475
+ B  37 FASN HD21  B  50 FALA  CA  :0.472
+ B  37 FASN HD21  B  50 FALA  HA  :0.472
+ A  37 FASN HD21  A  50 FALA  CA  :0.472
+ A  92 ACYS  HG   A  94 AHIS  CE1 :0.470
+ A 136 FPRO  HG2  A 160 FLEU HD11 :0.464
+ B  13 BTHR HG21  B 144 BVAL HG13 :0.460
+ A  53 DLEU HD22  A  88 DLEU HD13 :0.457
+ B   3  VAL  HB   z 575 DHOH  O   :0.454
+ A  92 ECYS  HG   A  94 EHIS  CE1 :0.454
+ A  37 BASN  OD1  A  94 BHIS  HD2 :0.447
+ A  13 ETHR HG21  A 144 EVAL HG13 :0.446
+ B  45 AHIS  CD2  z 212 AHOH  O   :0.445
+ B 124 BALA  HB3  B 153 BLEU HD23 :0.445
+ B   9 BTYR  HB3  B  17 BTYR  HB3 :0.444
+ A 140 ELEU HD22  A 164 ELEU HD22 :0.444
+ B  24 EVAL HG22  B  53 ELEU HD23 :0.443
+ B  36 FVAL HG21  B 116 FPHE  CE1 :0.443
+ A  54 CASN HD22  A  61 CMET  HB3 :0.443
+ B  18 BILE HD11  B 155 BVAL HG21 :0.442
+ A 100 BVAL HG21  A 134 BALA  HB2 :0.441
+ A  13 ATHR HG21  A 144 AVAL  CG1 :0.440
+ A  54 DASN  ND2  A  61 DMET  HB3 :0.439
+ B  93 ALEU  HG   B  95 AVAL HG23 :0.438
+ B  45 EHIS  HA   B  50 EALA  HB1 :0.437
+ A 128 BSER  O    A 134 BALA  HB3 :0.437
+ B  45 FHIS  CD2  B  50 FALA  HB1 :0.436
+ B  45 DHIS  CD2  z 215 DHOH  O   :0.433
+ B  69 DILE HD12  B  74 DPRO  HA  :0.433
+ B   6 BPHE  CE1  B  30 BVAL HG11 :0.432
+ B  45 AHIS  HE1  B  65 ASER  OG  :0.432
+ A  37 DASN HD22  A  53 DLEU HD12 :0.431
+ B 109 DLEU HD11  B 127 DLEU  HB2 :0.430
+ B  11 CLYS  HZ1  B  14 CASP  HA  :0.429
+ A  45 AHIS  CD2  z 176 AHOH  O   :0.429
+ B 137 AILE HD11  B 167 ASER  OG  :0.426
+ B  80 CSER  HB3  B  95 CVAL HG22 :0.425
+ B  54 AASN HD21  B  59 AASN  HA  :0.424
+ A   9 CTYR  HB3  A  17 CTYR  HB3 :0.424
+ A  16 FVAL HG22  A 151 FVAL  CG1 :0.423
+ A  37 EASN HD21  A  50 EALA  CA  :0.422
+ A  37 DASN HD21  A  50 DALA  CA  :0.422
+ A  54 AASN  ND2  A  62 AGLN  H   :0.420
+ B  27 EALA  HB1  B  88 ELEU  O   :0.416
+ A   9 ETYR  HB3  A  17 ETYR  HB3 :0.416
+ B  13 ETHR HG21  B 144 EVAL  CG1 :0.415
+ B   9 ATYR  HB3  B  17 ATYR  HB3 :0.414
+ B  33 ATHR HG23  B  90 ALYS  HD3 :0.414
+ B 137 FILE HD12  z1285 FHOH  O   :0.413
+ A  45 DHIS  H    A  62 DGLN  NE2 :0.413
+ B 128 BSER  O    B 134 BALA  HB3 :0.412
+ A  37 BASN  ND2  A  53 BLEU HD12 :0.412
+ B  54 CASN HD22  B  61 CMET  HB3 :0.411
+ B  45 FHIS  HE2  B  94 FHIS  CD2 :0.411
+ B  45 CHIS  CD2  z 214 CHOH  O   :0.409
+ A  37 BASN  ND2  A  50 BALA  HA  :0.409
+ A  54 FASN HD21  A  59 FASN  HA  :0.408
+ B  75 BLEU HD21  B  80 BSER  C   :0.406
+ A 140 CLEU HD23  z 442 CHOH  O   :0.406
+ B 158 CLYS  HZ2  B 162 CASP  CG  :0.405
+ B  54 CASN  ND2  B  62 CGLN  H   :0.403
+ A  37 EASN HD22  A  38 EALA  H   :0.403
+ B   9 ETYR  HB3  B  17 ETYR  HB3 :0.402
+ B  16 BVAL HG11  B 144 BVAL HG22 :0.402
+ B  37 FASN  ND2  B  50 FALA  HA  :0.402
+ B  16 DVAL HG13  B 151 DVAL HG13 :0.400
+ B 100 AVAL HG21  B 106 AILE HD12 :0.400
+ A  38 BALA  HB1  A 132 BPHE  CZ  :0.400
+ A  37 DASN  ND2  A  50 DALA  HA  :0.400
+ A  45 CHIS  HE1  A  65 CSER  OG  :0.400
+clashscore = 5.13
+
+===============================================================================
+Job complete
+usr+sys time: 13.95 seconds
+wall clock time: 2 minutes 19.87 seconds (139.87 seconds total)

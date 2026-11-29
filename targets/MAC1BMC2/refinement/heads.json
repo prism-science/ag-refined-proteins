@@ -1,0 +1,137 @@
+{
+ "branches": {
+  "rev": {
+   "budget_left": 4,
+   "decisions": [
+    {
+     "decision": "ACCEPT",
+     "reasons": [
+      "R-free 0.1108 against 0.1178, -33 sigma, seeds 0.1107 to 0.1109",
+      "R-work 0.0885 against 0.0908 with 640 fewer atoms, gap 0.0222 against 0.0270",
+      "tallest peak 8.0 against 10.7 sigma, residues next to a peak of 8 sigma or more 0 against 3",
+      "atoms beyond 3.5 sigma: summed excess 18 against 31 (-42 %), worst 7.0 against 9.9",
+      "clashscore 9.5 against 12.6",
+      "faded atoms 2 against 10.7, and 62 atom groups left that count with their conformers",
+      "the four junctions are whole: C-N 1.30 to 1.34 A in all six conformers, bond max 0.08 A, twisted peptides 1 against 6",
+      "the gate refuses on two counts (peaks 65 against 55.3 + 2, flags 18 against 14.7 + 2): the 17 new residues are weak (3.8 to 6.1 sigma), 8 of them at the edit or within 4 A of it, and a count does not weigh height",
+      "the rise is not a sigma rescale: matched peaks far from the edit are 1.00 times the control (n 24)",
+      "new negative density at the reverted side chains is the cost: A5 OG -6.1, A169 CD1 -5.7 sigma"
+     ],
+     "step": "S0005",
+     "utc": "2026-11-23T06:34:21Z"
+    },
+    {
+     "decision": "ACCEPT",
+     "reasons": [
+      "clashscore 2.9 against 10.3 (-72 %), under 5",
+      "R-free 0.1118 against 0.1118, -0.7 sigma against the control: on the repaired model the weight 128 costs nothing (it cost +1.2 sigma before the revert)",
+      "gap 0.0249 against 0.0255",
+      "faded atoms 0.3 against 1.3, residues next to peaks 60.7 against 63, flags 18 against 18",
+      "every peptide bond whole in three seeds, bond max z 4.5",
+      "R-free is 0.0010 (9 sigma) above the parent 0.1108 in both arms: that is the drift of one more round of refinement, not the clash term",
+      "the drift goes with the water occupancies (sum 337 to 370, waters above 0.5: 149 to 195, protein mean B the same) and thin is the lever for it"
+     ],
+     "step": "S0006",
+     "utc": "2026-11-23T09:58:29Z"
+    },
+    {
+     "decision": "ACCEPT",
+     "reasons": [
+      "R-free 0.1041 against 0.1050, -7.3 sigma, the three seeds (0.1040 to 0.1043) below every control seed (0.1049 to 0.1051), lower in both halves of the free set (-0.0012 and -0.0006)",
+      "R-work 0.0788 against 0.0791, gap 0.0254 against 0.0259",
+      "by shell, as the harness scores (default mask), the gain sits at 1.5 to 1.1 A: R-free -0.0012 to -0.0026 with R-work down by the same amounts, in both free halves, and at 3.5 to 1.7 A (-0.0009 to -0.0013)",
+      "below 5 A the candidate is not better in R-work (0.1846 against 0.1826) and its R-free there (-0.0026 on 70 reflections) has the halves at -0.0056 and +0.0008: the loss below 5 A is not given back as the harness scores",
+      "scored with the mask optimised as well (shrink radius 1.4 A in place of 0.9), R-work below 5 A goes 0.1845 to 0.1733 for the parent model itself: about 0.011 of the 0.029 lost at thin, and the candidate is still 0.0006 below the control (0.1038 against 0.1044)",
+      "faded atoms 17 against 9.7 is a threshold crossing again: all 16 were above 2.5 times in the parent (median 2.98, and the parent has 10 above 3 already), most at B45, B129 and B130, with the B of the high conformers +4 %",
+      "flagged residues 12.3 against 13.3, peaks 24 against 24, clashscore 1.75 against 1.54"
+     ],
+     "step": "S0010",
+     "utc": "2026-11-23T18:50:29Z"
+    },
+    {
+     "decision": "ACCEPT",
+     "reasons": [
+      "the chemistry fix holds on the head: in all three seeds conformers A and B of Asn B4 have chi2 -58 and -68 (C to F: -24 to -57), OD1 takes the hydrogen bond of N of Thr33 (2.94 and 3.08 A) and ND2 gives one to OG1 of Thr33 (2.77 and 2.80 A)",
+      "in the control A and B keep chi2 +125 and +114 with neither bond",
+      "R-free 0.1043 against 0.1043, -0.7 sigma (halves -0.0002 and +0.0001), R-work 0.0783 against 0.0784",
+      "faded atoms 24.3 against 24.7, flagged residues 10.3 against 10.0, peaks 22.3 against 22.0, clashscore 1.6 against 1.5: nothing else moves",
+      "the gate has no check that reads a hydrogen bond",
+      "a note for the line: faded atoms are 24 in both arms against 16 in the parent, about 8 more with each round, so b-to-occ stays the last edit"
+     ],
+     "step": "S0011",
+     "utc": "2026-11-23T22:08:09Z"
+    },
+    {
+     "decision": "ACCEPT",
+     "reasons": [
+      "the R9 rule for clash 256 is met: wE 130.4 against 183.2 (-29 %), clashes 24 against 49",
+      "robust R-free 0.1011 against 0.1012 (-0.00009)",
+      "flags 10 against 10",
+      "deepest point -6.77 against -6.82",
+      "faded atoms 31 against 31",
+      "the main line of CHESS 11/05 moves to this fork",
+      "it starts from S0011, so the A169 rotamer is applied again on it"
+     ],
+     "step": "S0012",
+     "utc": "2026-11-24T02:04:02Z"
+    },
+    {
+     "decision": "ACCEPT",
+     "reasons": [
+      "the R9 checks pass: chi1 -168 in all seeds (within 25 degrees of -155), the tp rotamer in place of the outlier",
+      "no peak on A169 in any seed, and CD1 sits 0.49 A from the old CD2 place",
+      "CD2 at -5.1 sigma against CD1 at -5.4 in the control: not worse",
+      "robust R-free 0.1018 against 0.1016 (+0.0002, under 2 sigma), stock equal",
+      "rotamer outliers 31 against 33",
+      "wE 130.4 against 127.0 (+2.7 %, inside the noise of one seed per arm)"
+     ],
+     "step": "S0013",
+     "utc": "2026-11-24T15:13:53Z"
+    },
+    {
+     "decision": "ACCEPT",
+     "reasons": [
+      "four of the five R11 checks pass and one fails narrowly: occupancies within 0.05 over the seeds (A4 0.70 to 0.73, A5 OG 0.03 to 0.04, A169 beyond CB 0.41, B1 0.60 to 0.63, B2 0.67 to 0.69)",
+      "B1 0.62 is not above B2 0.68",
+      "no atom of A4, A5, A169 or B1 worse than in the control (the control has OG of A5 at -5.4, CD2 of A169 at -4.8, OG of B1 at -4.8",
+      "the candidate flags only A169, at C -4.4) and B2 is not flagged (SD -6.7 in the control)",
+      "the failed check: B of B1 falls 17 % (34 to 28), over my line of 15 %, so the occupancy of B1 carries an uncertainty of about 0.1",
+      "the others fall 6 to 13 %",
+      "robust R-free 0.1014 against 0.1018 (-0.00042), flags 6 against 9.7, deepest point -4.9 against -6.9 sigma, wE 126.2 against 131.5 (-4 %)"
+     ],
+     "step": "S0014",
+     "utc": "2026-11-24T19:36:18Z"
+    },
+    {
+     "decision": "ACCEPT",
+     "reasons": [
+      "my clash rule is met on the main fork, as on the side fork in R12: wE 98.4 against 118.0 (-17 %), clashes 7 against 17, clashscore 0.24 against 0.57",
+      "robust R-free 0.1019 against 0.1018 (+0.00005)",
+      "flags 6 against 6",
+      "deepest point -4.74 against -4.65 (0.09 sigma deeper)",
+      "faded atoms 46 against 46",
+      "the cost is in the restraints as before: angle RMSD 1.082 against 1.039, R-work +0.0004",
+      "512 becomes the standing weight"
+     ],
+     "step": "S0017",
+     "utc": "2026-11-25T07:10:38Z"
+    }
+   ],
+   "goal": "near to deposition: chain ends in density, clashscore under 5, no fat waters, no faded conformers, no strong difference density on protein",
+   "head": "S0017",
+   "in_force": "S0017",
+   "start": "S0003",
+   "status": "open",
+   "steps": [
+    "S0005",
+    "S0006",
+    "S0010",
+    "S0011",
+    "S0012",
+    "S0013",
+    "S0014",
+    "S0017"
+   ]
+  }
+ }
+}

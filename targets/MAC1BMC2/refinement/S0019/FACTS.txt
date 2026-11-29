@@ -1,0 +1,1 @@
+S0019 2026-11-25T12:16:37Z refinement refine_step parent S0018 | 20 macro-cycles against 10 | R-free 0.10542 -> 0.10484 (-5.4 sigma) R-work 0.07699 -> 0.07734 gap -0.0009 clash 0.2 rota 1.8 % | atoms 31970 waters 2191 altlocs ABCDEF anisou 14863 | ACCEPT

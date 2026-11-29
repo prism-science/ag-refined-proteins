@@ -1,0 +1,862 @@
+-------------------------------------------------------------------------------
+Initialization, inputs
+**********************
+  silent = False
+  write_geo_file = True
+  file_name = None
+  show_states = False
+  restraints = None
+  restraints_directory = None
+  output_file_name_prefix = /home/dev/as/validate/Ta67568_b2o_rev_mask_w256_S0019/we/E/tmp_
+  directory = None
+  job_title = None
+  fix_rotamer_outliers = True
+  allow_allowed_rotamers = True
+  stop_for_unknowns = false
+  pdb_interpretation {
+    restraints_library {
+      cdl = True
+      include_modified_amino_acid_in_cdl = False
+      mcl = True
+      cis_pro_eh99 = True
+      omega_cdl = False
+      cdl_nucleotides {
+        enable = False
+        esd = *phenix csd
+        factor = 2.0
+      }
+      cdl_svl = False
+      rdl = False
+      rdl_selection = *all TRP
+      hpdl = False
+      ddw {
+        enable = False
+        bond_weighting = True
+        angle_weighting = False
+      }
+      user_supplied {
+        path = None
+        action = *pre post
+      }
+    }
+    sort_atoms = True
+    use_ncs_to_build_restraints = True
+    show_restraints_histograms = True
+    flip_symmetric_amino_acids = True
+    superpose_ideal_ligand = *None all SF4 F3S DVT
+    disable_uc_volume_vs_n_atoms_check = False
+    allow_polymer_cross_special_position = False
+    correct_hydrogens = True
+    secondary_structure {
+      protein {
+        enabled = True
+        search_method = *ksdssp from_ca cablam
+        distance_ideal_n_o = 2.9
+        distance_cut_n_o = 3.5
+        remove_outliers = True
+        restrain_hbond_angles = True
+        helix {
+          serial_number = None
+          helix_identifier = None
+          enabled = True
+          selection = None
+          helix_type = *alpha pi 3_10 unknown
+          sigma = 0.05
+          slack = 0
+          top_out = False
+          angle_sigma_scale = 1
+          angle_sigma_set = None
+          hbond {
+            donor = None
+            acceptor = None
+          }
+        }
+        sheet {
+          enabled = True
+          first_strand = None
+          sheet_id = None
+          strand {
+            selection = None
+            sense = parallel antiparallel *unknown
+            bond_start_current = None
+            bond_start_previous = None
+          }
+          sigma = 0.05
+          slack = 0
+          top_out = False
+          angle_sigma_scale = 1
+          angle_sigma_set = None
+          hbond {
+            donor = None
+            acceptor = None
+          }
+        }
+      }
+      nucleic_acid {
+        enabled = True
+        hbond_distance_cutoff = 3.4
+        scale_bonds_sigma = 1.
+        base_pair {
+          enabled = True
+          base1 = None
+          base2 = None
+          saenger_class = 0
+          restrain_planarity = False
+          planarity_sigma = 0.176
+          restrain_hbonds = True
+          restrain_hb_angles = True
+          restrain_parallelity = True
+          parallelity_target = 0
+          parallelity_sigma = 0.0335
+        }
+        stacking_pair {
+          enabled = True
+          base1 = None
+          base2 = None
+          angle = 0
+          sigma = 0.027
+        }
+      }
+      ss_by_chain = True
+      from_ca_conservative = False
+      max_rmsd = 1
+      use_representative_chains = True
+      max_representative_chains = 100
+      enabled = False
+    }
+    c_beta_restraints = True
+    reference_coordinate_restraints {
+      enabled = False
+      exclude_outliers = True
+      selection = all
+      sigma = 0.2
+      limit = 1.0
+      top_out = False
+      reference_is_average_alt_confs = False
+    }
+    automatic_restraints {
+      side_chain_parallelity = False
+    }
+    automatic_linking {
+      link_all = False
+      link_none = False
+      link_metals = Auto
+      link_residues = True
+      link_amino_acid_rna_dna = False
+      link_carbohydrates = True
+      link_ligands = True
+      link_small_molecules = False
+      metal_coordination_cutoff = 3.0
+      amino_acid_bond_cutoff = 1.9
+      inter_residue_bond_cutoff = 2.2
+      buffer_for_second_row_elements = 0.5
+      carbohydrate_bond_cutoff = 1.99
+      ligand_bond_cutoff = 1.99
+      small_molecule_bond_cutoff = 1.98
+      exclude_hydrogens_from_bonding_decisions = False
+    }
+    include_in_automatic_linking {
+      selection_1 = None
+      selection_2 = None
+      bond_cutoff = 4.5
+    }
+    exclude_from_automatic_linking {
+      selection_1 = None
+      selection_2 = None
+    }
+    use_neutron_distances = False
+    apply_cis_trans_specification {
+      cis_trans_mod = cis *trans
+      residue_selection = None
+    }
+    apply_cif_restraints {
+      restraints_file_name = None
+      residue_selection = None
+    }
+    apply_cif_modification {
+      data_mod = None
+      residue_selection = None
+    }
+    apply_cif_link {
+      data_link = None
+      residue_selection_1 = None
+      residue_selection_2 = None
+    }
+    disulfide_bond_exclusions_selection_string = None
+    exclusion_distance_cutoff = 3
+    link_distance_cutoff = 3
+    disulfide_distance_cutoff = 3
+    add_angle_and_dihedral_restraints_for_disulfides = True
+    dihedral_function_type = *determined_by_sign_of_periodicity \
+                             all_sinusoidal all_harmonic
+    chir_volume_esd = 0.2
+    peptide_link {
+      ramachandran_restraints = False
+      cis_threshold = 45
+      apply_all_trans = False
+      discard_omega = False
+      discard_psi_phi = True
+      apply_peptide_plane = False
+      omega_esd_override_value = None
+      rama_weight = 1.0
+      scale_allowed = 1.0
+      rama_potential = *oldfield emsley
+      oldfield {
+        esd = 10.0
+        weight_scale = 1.0
+        dist_weight_max = 10.0
+        weight = None
+        plot_cutoff = 0.027
+      }
+      rama_selection = None
+      restrain_rama_outliers = True
+      restrain_rama_allowed = True
+      restrain_allowed_outliers_with_emsley = False
+    }
+    ramachandran_plot_restraints {
+      enabled = False
+      favored = *oldfield emsley emsley8k phi_psi_2
+      allowed = *oldfield emsley emsley8k phi_psi_2
+      outlier = *oldfield emsley emsley8k phi_psi_2
+      selection = None
+      inject_emsley8k_into_oldfield_favored = True
+      oldfield {
+        weight = 0.
+        weight_scale = 0.01
+        distance_weight_min = 2.0
+        distance_weight_max = 10.0
+        plot_cutoff = 0.027
+      }
+      emsley {
+        weight = 1.0
+        scale_allowed = 1.0
+      }
+      emsley8k {
+        weight_favored = 5.0
+        weight_allowed = 10.0
+        weight_outlier = 10.0
+      }
+      phi_psi_2 {
+        favored_strategy = *closest highest_probability random \
+                           weighted_random
+        allowed_strategy = *closest highest_probability random \
+                           weighted_random
+        outlier_strategy = *closest highest_probability random \
+                           weighted_random
+      }
+    }
+    max_reasonable_bond_distance = 50.0
+    nonbonded_distance_cutoff = None
+    default_vdw_distance = 1
+    min_vdw_distance = 1
+    nonbonded_buffer = 1
+    nonbonded_weight = None
+    const_shrink_donor_acceptor = 0.6
+    vdw_1_4_factor = 0.8
+    min_distance_sym_equiv = 0.5
+    custom_nonbonded_symmetry_exclusions = None
+    translate_cns_dna_rna_residue_names = None
+    proceed_with_excessive_length_bonds = False
+    rna_sugar_pucker_analysis {
+      bond_min_distance = 1.2
+      bond_max_distance = 1.8
+      epsilon_range_min = 155.0
+      epsilon_range_max = 310.0
+      delta_range_2p_min = 129.0
+      delta_range_2p_max = 162.0
+      delta_range_3p_min = 65.0
+      delta_range_3p_max = 104.0
+      p_distance_c1p_outbound_line_2p_max = 2.9
+      o3p_distance_c1p_outbound_line_2p_max = 2.4
+      bond_detection_distance_tolerance = 0.5
+      enable = True
+    }
+    show_histogram_slots {
+      bond_lengths = 5
+      nonbonded_interaction_distances = 5
+      bond_angle_deviations_from_ideal = 5
+      dihedral_angle_deviations_from_ideal = 5
+      chiral_volume_deviations_from_ideal = 5
+    }
+    show_max_items {
+      not_linked = 5
+      bond_restraints_sorted_by_residual = 5
+      nonbonded_interactions_sorted_by_model_distance = 5
+      bond_angle_restraints_sorted_by_residual = 5
+      dihedral_angle_restraints_sorted_by_residual = 3
+      chirality_restraints_sorted_by_residual = 3
+      planarity_restraints_sorted_by_residual = 3
+      residues_with_excluded_nonbonded_symmetry_interactions = 12
+      fatal_problem_max_lines = 10
+    }
+    ncs_group {
+      reference = None
+      selection = None
+    }
+    ncs_search {
+      enabled = False
+      exclude_selection = "element H or element D or water"
+      chain_similarity_threshold = 0.85
+      chain_max_rmsd = 2.
+      residue_match_radius = 4.0
+      try_shortcuts = False
+      minimum_number_of_atoms_in_copy = 3
+      validate_user_supplied_groups = True
+    }
+    clash_guard {
+      nonbonded_distance_threshold = 0.5
+      max_number_of_distances_below_threshold = 100
+      max_fraction_of_distances_below_threshold = 0.1
+    }
+  }
+  geometry_restraints {
+    edits {
+      excessive_bond_distance_limit = 10
+      bond {
+        action = *add delete change
+        atom_selection_1 = None
+        atom_selection_2 = None
+        symmetry_operation = None
+        distance_ideal = None
+        sigma = None
+        slack = None
+        limit = -1.0
+        top_out = False
+      }
+      angle {
+        action = *add delete change
+        atom_selection_1 = None
+        atom_selection_2 = None
+        atom_selection_3 = None
+        angle_ideal = None
+        sigma = None
+      }
+      dihedral {
+        action = *add delete change
+        atom_selection_1 = None
+        atom_selection_2 = None
+        atom_selection_3 = None
+        atom_selection_4 = None
+        angle_ideal = None
+        alt_angle_ideals = None
+        sigma = None
+        periodicity = 1
+      }
+      planarity {
+        action = *add delete change
+        atom_selection = None
+        sigma = None
+      }
+      parallelity {
+        action = *add delete change
+        atom_selection_1 = None
+        atom_selection_2 = None
+        sigma = 0.027
+        target_angle_deg = 0
+      }
+    }
+    remove {
+      angles = None
+      dihedrals = None
+      chiralities = None
+      planarities = None
+      parallelities = None
+    }
+  }
+  reference_model {
+    enabled = False
+    file = None
+    use_starting_model_as_reference = False
+    sigma = 1.0
+    limit = 15.0
+    hydrogens = False
+    main_chain = True
+    side_chain = True
+    fix_outliers = True
+    strict_rotamer_matching = False
+    auto_shutoff_for_ncs = False
+    secondary_structure_only = False
+    reference_group {
+      reference = None
+      selection = None
+      file_name = None
+    }
+    search_options {
+      exclude_selection = "element H or element D or water"
+      chain_similarity_threshold = 0.85
+      chain_max_rmsd = 100.
+      residue_match_radius = 1000
+      try_shortcuts = False
+      minimum_number_of_atoms_in_copy = 3
+      validate_user_supplied_groups = True
+    }
+  }
+  selection = all
+  minimization {
+    max_iterations = 500
+    macro_cycles = 0
+    alternate_nonbonded_off_on = False
+    rmsd_bonds_termination_cutoff = 0
+    rmsd_angles_termination_cutoff = 0
+    grms_termination_cutoff = 0
+    correct_special_position_tolerance = 1.0
+    riding_h = True
+    move {
+      bond = True
+      nonbonded = True
+      angle = True
+      dihedral = True
+      chirality = True
+      planarity = True
+      parallelity = True
+    }
+  }
+  amber {
+    use_amber = False
+    topology_file_name = None
+    coordinate_file_name = None
+    order_file_name = None
+    wxc_factor = 1.
+    restraint_wt = 0.
+    restraintmask = ''
+    reference_file_name = ''
+    bellymask = ''
+    qmmask = ''
+    qmcharge = 0
+    netcdf_trajectory_file_name = ''
+    print_amber_energies = False
+  }
+  qi {
+    working_directory = None
+    qm_restraints {
+      selection = None
+      run_in_macro_cycles = *first_only first_and_last all last_only test
+      buffer = 3.5
+      specific_atom_charges {
+        atom_selection = None
+        charge = None
+      }
+      specific_atom_multiplicities {
+        atom_selection = None
+        multiplicity = None
+      }
+      ignore_lack_of_h_on_ligand = False
+      capping_groups = True
+      cleanup = all *most None
+      calculate = *in_situ_opt starting_energy final_energy starting_strain \
+                  final_strain starting_bound final_bound starting_binding \
+                  final_binding gradients
+      write_files = *restraints pdb_core pdb_buffer pdb_final_core \
+                    pdb_final_buffer
+      protein_optimisation_freeze = *all None main_chain main_chain_to_beta \
+                                    main_chain_to_delta torsions
+      remove_water = False
+      restraints_filename = Auto
+      ignore_x_h_distance_protein = False
+      freeze_specific_atoms {
+        atom_selection = None
+      }
+      include_nearest_neighbours_in_optimisation = False
+      include_inter_residue_restraints = False
+      do_not_update_restraints = False
+      buffer_selection = None
+      package {
+        program = *mopac test
+        charge = Auto
+        multiplicity = Auto
+        method = Auto
+        basis_set = Auto
+        solvent_model = None
+        nproc = 1
+        read_output_to_skip_opt_if_available = False
+        ignore_input_differences = False
+        view_output = None
+      }
+    }
+    qm_gradients {
+      selection = None
+      run_in_macro_cycles = first_only first_and_last *all last_only test
+      buffer = 3.5
+      specific_atom_charges {
+        atom_selection = None
+        charge = None
+      }
+      specific_atom_multiplicities {
+        atom_selection = None
+        multiplicity = None
+      }
+      ignore_lack_of_h_on_ligand = False
+      capping_groups = True
+      cleanup = all *most None
+      package {
+        program = *mopac test
+        charge = Auto
+        multiplicity = Auto
+        method = Auto
+        basis_set = Auto
+        solvent_model = None
+        nproc = 1
+        read_output_to_skip_opt_if_available = False
+        ignore_input_differences = False
+        view_output = None
+      }
+    }
+  }
+-------------------------------------------------------------------------------
+Processing inputs
+*****************
+
+  Symmetric amino acids flipped. Time to flip 1 residue(s): 0.00s
+
+  Monomer Library directory:
+    "/programs/x86_64-linux/phenix/2.1-6048/lib/python3.9/site-packages/chem_data/mon_lib"
+  Total number of atoms: 5429
+  Number of models: 1
+  Model: ""
+    Number of chains: 3
+    Chain: "B"
+      Number of atoms: 2564
+      Number of conformers: 1
+      Conformer: ""
+        Number of residues, atoms: 169, 2564
+          Classifications: {'peptide': 169}
+          Modifications used: {'NH3': 1}
+          Link IDs: {'PTRANS': 5, 'TRANS': 163}
+    Chain: "A"
+      Number of atoms: 2500
+      Number of conformers: 1
+      Conformer: ""
+        Number of residues, atoms: 166, 2500
+          Classifications: {'peptide': 166}
+          Link IDs: {'PTRANS': 5, 'TRANS': 160}
+          Unresolved non-hydrogen bonds: 5
+          Unresolved non-hydrogen angles: 5
+          Unresolved non-hydrogen dihedrals: 5
+    Chain: "z"
+      Number of atoms: 365
+      Number of conformers: 1
+      Conformer: ""
+        Number of residues, atoms: 365, 365
+          Classifications: {'water': 365}
+          Link IDs: {None: 364}
+  Time building chain proxies: 0.57, per 1000 atoms: 0.10
+  Number of scatterers: 5429
+  At special positions: 0
+  Unit cell: (88.434, 88.434, 39.957, 90, 90, 90)
+  Space group: P 43 (No. 78)
+  Number of sites at special positions: 0
+  Number of scattering types: 5
+    Type Number    sf(0)
+     S       9     16.00
+     O     844      8.00
+     N     434      7.00
+     C    1606      6.00
+     H    2536      1.00
+    sf(0) = scattering factor at diffraction angle 0.
+
+  Number of disulfides: simple=0, symmetry=0
+
+  Automatic linking
+    Parameters for automatic linking
+      Linking & cutoffs
+        Metal                : Auto  - 3.00
+        Amino acid           : True  - 1.90
+        Carbohydrate         : True  - 1.99
+        Ligands              : True  - 1.99
+        Small molecules      : False - 1.98
+        Amino acid - RNA/DNA : False
+      
+  Number of custom bonds: simple=0, symmetry=0
+  Time building additional restraints: 0.19
+  Conformation dependent library (CDL) restraints added in 66.0 milliseconds
+  
+  Adding C-beta torsion restraints...
+  Number of C-beta restraints generated:  618
+
+  Time building geometry restraints manager: 0.28 seconds
+
+  NOTE: a complete listing of the restraints can be obtained by requesting
+        output of .geo file.
+
+  Histogram of bond lengths:
+        0.84 -     1.03: 2530
+        1.03 -     1.23: 106
+        1.23 -     1.43: 955
+        1.43 -     1.62: 1505
+        1.62 -     1.82: 12
+  Bond restraints: 5108
+  Sorted by residual:
+  bond pdb=" CB  LEU B 169 "
+       pdb=" CG  LEU B 169 "
+    ideal  model  delta    sigma   weight residual
+    1.530  1.432  0.098 2.00e-02 2.50e+03 2.42e+01
+  bond pdb=" C   LEU B 169 "
+       pdb=" O   LEU B 169 "
+    ideal  model  delta    sigma   weight residual
+    1.231  1.140  0.091 2.00e-02 2.50e+03 2.07e+01
+  bond pdb=" C   MET B   2 "
+       pdb=" N   VAL B   3 "
+    ideal  model  delta    sigma   weight residual
+    1.332  1.271  0.061 1.39e-02 5.18e+03 1.91e+01
+  bond pdb=" CG  LEU B 169 "
+       pdb=" CD1 LEU B 169 "
+    ideal  model  delta    sigma   weight residual
+    1.521  1.424  0.097 3.30e-02 9.18e+02 8.57e+00
+  bond pdb=" C   PHE B 168 "
+       pdb=" N   LEU B 169 "
+    ideal  model  delta    sigma   weight residual
+    1.329  1.289  0.040 1.40e-02 5.10e+03 8.15e+00
+  ... (remaining 5103 not shown)
+
+  Histogram of bond angle deviations from ideal:
+        0.00 -     2.28: 8874
+        2.28 -     4.55: 359
+        4.55 -     6.83: 20
+        6.83 -     9.10: 1
+        9.10 -    11.38: 1
+  Bond angle restraints: 9255
+  Sorted by residual:
+  angle pdb=" CA  LEU B 169 "
+        pdb=" C   LEU B 169 "
+        pdb=" O   LEU B 169 "
+      ideal   model   delta    sigma   weight residual
+     120.80  115.07    5.73 1.70e+00 3.46e-01 1.13e+01
+  angle pdb=" CA  LEU A 169 "
+        pdb=" CB  LEU A 169 "
+        pdb=" CG  LEU A 169 "
+      ideal   model   delta    sigma   weight residual
+     116.30  127.68  -11.38 3.50e+00 8.16e-02 1.06e+01
+  angle pdb=" N   ALA A 124 "
+        pdb=" CA  ALA A 124 "
+        pdb=" C   ALA A 124 "
+      ideal   model   delta    sigma   weight residual
+     108.23  113.42   -5.19 1.62e+00 3.81e-01 1.03e+01
+  angle pdb=" CA  PHE A 116 "
+        pdb=" CB  PHE A 116 "
+        pdb=" CG  PHE A 116 "
+      ideal   model   delta    sigma   weight residual
+     113.80  117.00   -3.20 1.00e+00 1.00e+00 1.02e+01
+  angle pdb=" CA  PHE B 116 "
+        pdb=" CB  PHE B 116 "
+        pdb=" CG  PHE B 116 "
+      ideal   model   delta    sigma   weight residual
+     113.80  116.60   -2.80 1.00e+00 1.00e+00 7.84e+00
+  ... (remaining 9250 not shown)
+
+  Histogram of dihedral angle deviations from ideal:
+        0.00 -    15.03: 2085
+       15.03 -    30.06: 210
+       30.06 -    45.10: 61
+       45.10 -    60.13: 36
+       60.13 -    75.16: 4
+  Dihedral angle restraints: 2396
+    sinusoidal: 1289
+      harmonic: 1107
+  Sorted by residual:
+  dihedral pdb=" CA  ALA A  39 "
+           pdb=" C   ALA A  39 "
+           pdb=" N   ASN A  40 "
+           pdb=" CA  ASN A  40 "
+      ideal   model   delta  harmonic     sigma   weight residual
+     180.00  158.74   21.26     0      5.00e+00 4.00e-02 1.81e+01
+  dihedral pdb=" CA  LEU B  12 "
+           pdb=" C   LEU B  12 "
+           pdb=" N   THR B  13 "
+           pdb=" CA  THR B  13 "
+      ideal   model   delta  harmonic     sigma   weight residual
+     180.00  161.27   18.73     0      5.00e+00 4.00e-02 1.40e+01
+  dihedral pdb=" CA  HIS B  91 "
+           pdb=" C   HIS B  91 "
+           pdb=" N   CYS B  92 "
+           pdb=" CA  CYS B  92 "
+      ideal   model   delta  harmonic     sigma   weight residual
+     180.00  161.64   18.36     0      5.00e+00 4.00e-02 1.35e+01
+  ... (remaining 2393 not shown)
+
+  Histogram of chiral volume deviations from ideal:
+       0.000 -    0.091: 316
+       0.091 -    0.181: 79
+       0.181 -    0.271: 14
+       0.271 -    0.362: 4
+       0.362 -    0.452: 1
+  Chirality restraints: 414
+  Sorted by residual:
+  chirality pdb=" CG  LEU B 169 "
+            pdb=" CB  LEU B 169 "
+            pdb=" CD1 LEU B 169 "
+            pdb=" CD2 LEU B 169 "
+    both_signs  ideal   model   delta    sigma   weight residual
+      False     -2.59   -2.14   -0.45 2.00e-01 2.50e+01 5.12e+00
+  chirality pdb=" CB  THR B  57 "
+            pdb=" CA  THR B  57 "
+            pdb=" OG1 THR B  57 "
+            pdb=" CG2 THR B  57 "
+    both_signs  ideal   model   delta    sigma   weight residual
+      False      2.55    2.19    0.36 2.00e-01 2.50e+01 3.24e+00
+  chirality pdb=" CA  LEU A  43 "
+            pdb=" N   LEU A  43 "
+            pdb=" C   LEU A  43 "
+            pdb=" CB  LEU A  43 "
+    both_signs  ideal   model   delta    sigma   weight residual
+      False      2.51    2.21    0.30 2.00e-01 2.50e+01 2.25e+00
+  ... (remaining 411 not shown)
+
+  Planarity restraints: 768
+  Sorted by residual:
+                                 delta    sigma   weight rms_deltas residual
+  plane pdb=" CB  PHE B 168 "    0.034 2.00e-02 2.50e+03   3.59e-02 3.87e+01
+        pdb=" CG  PHE B 168 "   -0.006 2.00e-02 2.50e+03
+        pdb=" CD1 PHE B 168 "   -0.015 2.00e-02 2.50e+03
+        pdb=" CD2 PHE B 168 "    0.004 2.00e-02 2.50e+03
+        pdb=" CE1 PHE B 168 "   -0.005 2.00e-02 2.50e+03
+        pdb=" CE2 PHE B 168 "   -0.023 2.00e-02 2.50e+03
+        pdb=" CZ  PHE B 168 "    0.025 2.00e-02 2.50e+03
+        pdb=" HD1 PHE B 168 "   -0.027 2.00e-02 2.50e+03
+        pdb=" HD2 PHE B 168 "    0.027 2.00e-02 2.50e+03
+        pdb=" HE1 PHE B 168 "   -0.019 2.00e-02 2.50e+03
+        pdb=" HE2 PHE B 168 "   -0.071 2.00e-02 2.50e+03
+        pdb=" HZ  PHE B 168 "    0.077 2.00e-02 2.50e+03
+                                 delta    sigma   weight rms_deltas residual
+  plane pdb=" CB  PHE A 132 "    0.014 2.00e-02 2.50e+03   2.60e-02 2.03e+01
+        pdb=" CG  PHE A 132 "    0.032 2.00e-02 2.50e+03
+        pdb=" CD1 PHE A 132 "   -0.002 2.00e-02 2.50e+03
+        pdb=" CD2 PHE A 132 "   -0.006 2.00e-02 2.50e+03
+        pdb=" CE1 PHE A 132 "    0.008 2.00e-02 2.50e+03
+        pdb=" CE2 PHE A 132 "    0.012 2.00e-02 2.50e+03
+        pdb=" CZ  PHE A 132 "   -0.010 2.00e-02 2.50e+03
+        pdb=" HD1 PHE A 132 "   -0.032 2.00e-02 2.50e+03
+        pdb=" HD2 PHE A 132 "   -0.044 2.00e-02 2.50e+03
+        pdb=" HE1 PHE A 132 "    0.027 2.00e-02 2.50e+03
+        pdb=" HE2 PHE A 132 "    0.039 2.00e-02 2.50e+03
+        pdb=" HZ  PHE A 132 "   -0.037 2.00e-02 2.50e+03
+                                 delta    sigma   weight rms_deltas residual
+  plane pdb=" CA  MET B   2 "    0.020 2.00e-02 2.50e+03   4.13e-02 1.71e+01
+        pdb=" C   MET B   2 "   -0.071 2.00e-02 2.50e+03
+        pdb=" O   MET B   2 "    0.027 2.00e-02 2.50e+03
+        pdb=" N   VAL B   3 "    0.025 2.00e-02 2.50e+03
+  ... (remaining 765 not shown)
+
+  Histogram of nonbonded interaction distances:
+        1.83 -     2.39: 2375
+        2.39 -     2.94: 13049
+        2.94 -     3.49: 15891
+        3.49 -     4.05: 22640
+        4.05 -     4.60: 32212
+  Nonbonded interactions: 86167
+  Sorted by model distance:
+  nonbonded pdb=" HA  ASN B  58 "
+            pdb="HD22 ASN B  58 "
+     model   vdw
+     1.833 2.270
+  nonbonded pdb=" HH  TYR B 113 "
+            pdb=" H   LEU B 127 "
+     model   vdw
+     1.879 2.100
+  nonbonded pdb=" HG1 THR B  13 "
+            pdb=" H   ASN B  15 "
+     model   vdw
+     1.923 2.100
+  nonbonded pdb=" HZ2 LYS B 110 "
+            pdb=" HG1 THR B 146 "
+     model   vdw
+     1.974 2.100
+  nonbonded pdb="HH21 ARG B 148 "
+            pdb=" HG  SER A 111 "
+     model   vdw
+     1.983 2.100
+  ... (remaining 86162 not shown)
+
+  NOTE: a complete listing of the restraints can be obtained by requesting
+        output of .geo file.
+-------------------------------------------------------------------------------
+Atom selection
+**************
+  selected 5429 atoms out of total 5429
+-------------------------------------------------------------------------------
+Geometry Restraints
+*******************
+-------------------------------------------------------------------------------
+Setup riding H
+**************
+-------------------------------------------------------------------------------
+Minimization
+************
+    target: 5391.61
+      bond_residual_sum (n=5108): 795.391
+      nonbonded_residual_sum (n=86171): 310.708
+      angle_residual_sum (n=9255): 1925.32
+      dihedral_residual_sum (n=2396): 1907.58
+      chirality_residual_sum (n=414): 77.5904
+      planarity_residual_sum (n=768): 375.026
+      parallelity_residual_sum (n=0): 0
+-------------------------------------------------------------------------------
+Write PDB file
+**************
+min,max,mean shift from start:  0.000  0.107  0.000
+  output file name: /home/dev/as/validate/Ta67568_b2o_rev_mask_w256_S0019/we/E/tmp_.pdb
+  output file name: /home/dev/as/validate/Ta67568_b2o_rev_mask_w256_S0019/we/E/tmp_.cif
+-------------------------------------------------------------------------------
+Write GEO file
+**************
+-------------------------------------------------------------------------------
+Model statistics
+****************
+
+Geometry Restraints Library: GeoStd + Monomer Library + CDL v1.2
+Deviations from Ideal Values - rmsd, rmsZ for bonds and angles.
+  Bond      :  0.011   0.098   2572  Z= 0.556
+  Angle     :  1.151  11.380   3495  Z= 0.646
+  Chirality :  0.087   0.452    414
+  Planarity :  0.008   0.074    451
+  Dihedral  : 13.450  75.160    913
+  Min Nonbonded Distance : 2.472
+
+Molprobity Statistics.
+  All-atom Clashscore : 1.97
+  Ramachandran Plot:
+    Outliers :  0.00 %
+    Allowed  :  4.53 %
+    Favored  : 95.47 %
+  Rotamer:
+    Outliers :  1.44 %
+    Allowed  :  3.25 %
+    Favored  : 95.31 %
+  Cbeta Deviations :  0.00 %
+  Peptide Plane:
+    Cis-proline     : 0.00 %
+    Cis-general     : 0.00 %
+    Twisted Proline : 0.00 %
+    Twisted General : 0.00 %
+
+Rama-Z values with (uncertainties):
+Interpretation: poor |Rama-Z| > 3; suspicious 2 < |Rama-Z| < 3; good |Rama-Z| < 2.
+Scores below are scaled independently, so they are not related in a simple way.
+  whole: -3.68 (0.36), residues: 331
+  helix: -2.85 (0.30), residues: 130
+  sheet: -2.66 (0.49), residues: 69
+  loop : -1.52 (0.47), residues: 132
+
+Max deviation from planes:
+   Type  MaxDev  MeanDev LineInFile
+ ARG   0.010   0.003   ARG B 141 
+ TYR   0.030   0.007   TYR A 113 
+ PHE   0.035   0.008   PHE A 116 
+ HIS   0.020   0.005   HIS B  91 
+
+Details of bonding type rmsd
+  covalent geometry    : bond        0.01102 ( 2572)
+  covalent geometry    : angle       1.15150 ( 3495)
+-------------------------------------------------------------------------------
+Detailed timing
+***************
+  Initialization, inputs:   0.210
+  Processing inputs:        1.960
+  Atom selection:           0.010
+  Geometry Restraints:      0.000
+  Setup riding H:           0.170
+  Minimization:             0.580
+  Write PDB file:           3.900
+  Write GEO file:           1.920
+  Model statistics:         3.550
+  Sum of individual times: 12.300
+Overall runtime: 12.310  

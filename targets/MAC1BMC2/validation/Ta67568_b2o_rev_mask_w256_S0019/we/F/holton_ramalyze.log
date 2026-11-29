@@ -1,0 +1,335 @@
+residue:score%:phi:psi:evaluation:type
+ A   5  SER:57.94:-88.06:-1.34:Favored:General
+ A   6  PHE:28.88:-76.16:125.29:Favored:General
+ A   7  SER:52.25:-125.92:131.79:Favored:General
+ A   8  GLY:59.00:90.72:13.80:Favored:Glycine
+ A   9  TYR:28.19:-79.65:155.16:Favored:General
+ A  10  LEU:35.76:-91.92:124.07:Favored:General
+ A  11  LYS:18.44:-74.39:119.33:Favored:General
+ A  12  LEU:16.18:-85.23:-40.84:Favored:General
+ A  13  THR:4.65:-141.27:-176.26:Favored:General
+ A  14  ASP:39.61:-54.99:-26.83:Favored:General
+ A  15  ASN:2.51:-139.76:15.32:Favored:General
+ A  16  VAL:56.06:-129.17:122.38:Favored:Isoleucine or valine
+ A  17  TYR:50.22:-124.52:144.24:Favored:General
+ A  18  ILE:20.26:-140.89:151.29:Favored:Isoleucine or valine
+ A  19  LYS:20.43:-156.33:145.39:Favored:General
+ A  20  ASN:17.33:-76.20:116.89:Favored:General
+ A  21  ALA:7.97:-166.59:151.79:Favored:General
+ A  22  ASP:24.06:-79.71:120.47:Favored:General
+ A  23  ILE:55.72:-59.85:-34.38:Favored:Isoleucine or valine
+ A  24  VAL:42.42:-56.78:-53.41:Favored:Isoleucine or valine
+ A  25  GLU:84.08:-60.32:-38.56:Favored:General
+ A  26  GLU:88.84:-65.12:-44.41:Favored:General
+ A  27  ALA:80.31:-56.34:-45.59:Favored:General
+ A  28  LYS:76.18:-59.41:-49.86:Favored:General
+ A  29  LYS:98.15:-60.66:-42.99:Favored:General
+ A  30  VAL:9.34:-98.29:-40.36:Favored:Isoleucine or valine
+ A  31  LYS:5.46:58.52:60.67:Favored:Pre-proline
+ A  32  PRO:41.60:-70.37:162.65:Favored:Trans-proline
+ A  33  THR:69.21:-56.96:-35.50:Favored:General
+ A  34  VAL:11.69:-145.02:128.54:Favored:Isoleucine or valine
+ A  35  VAL:11.06:-105.49:147.55:Favored:Isoleucine or valine
+ A  36  VAL:38.47:-103.01:112.99:Favored:Isoleucine or valine
+ A  37  ASN:32.27:-80.65:144.49:Favored:General
+ A  38  ALA:7.55:-87.96:88.12:Favored:General
+ A  39  ALA:7.56:-84.77:178.66:Favored:General
+ A  40  ASN:9.72:-130.29:174.56:Favored:General
+ A  41  VAL:23.32:-68.34:-18.39:Favored:Isoleucine or valine
+ A  42  TYR:43.02:-100.55:3.81:Favored:General
+ A  43  LEU:13.04:46.39:44.70:Favored:General
+ A  44  LYS:9.68:-94.52:96.76:Favored:General
+ A  45  HIS:10.15:-84.64:76.83:Favored:General
+ A  46  GLY:25.53:-98.29:-18.72:Favored:Glycine
+ A  47  GLY:41.61:171.74:-168.51:Favored:Glycine
+ A  48  GLY:18.78:51.82:-143.56:Favored:Glycine
+ A  49  VAL:49.92:-57.34:-52.97:Favored:Isoleucine or valine
+ A  50  ALA:72.34:-56.80:-50.44:Favored:General
+ A  51  GLY:61.65:-55.23:-36.13:Favored:Glycine
+ A  52  ALA:69.55:-68.32:-46.68:Favored:General
+ A  53  LEU:82.71:-60.00:-38.46:Favored:General
+ A  54  ASN:55.65:-74.23:-43.79:Favored:General
+ A  55  LYS:71.77:-59.26:-34.04:Favored:General
+ A  56  ALA:68.21:-57.90:-32.93:Favored:General
+ A  57  THR:34.27:-90.93:8.61:Favored:General
+ A  58  ASN:26.22:57.14:35.40:Favored:General
+ A  59  ASN:1.28:81.80:4.54:Allowed:General
+ A  60  ALA:99.52:-63.12:-42.41:Favored:General
+ A  61  MET:84.72:-57.56:-43.77:Favored:General
+ A  62  GLN:79.22:-66.74:-45.26:Favored:General
+ A  63  VAL:84.82:-63.48:-39.30:Favored:Isoleucine or valine
+ A  64  GLU:81.93:-60.99:-48.41:Favored:General
+ A  65  SER:65.99:-53.45:-41.31:Favored:General
+ A  66  ASP:64.75:-72.09:-30.09:Favored:General
+ A  67  ASP:99.32:-63.09:-41.05:Favored:General
+ A  68  TYR:77.13:-68.70:-35.40:Favored:General
+ A  69  ILE:17.68:-79.51:-36.41:Favored:Isoleucine or valine
+ A  70  ALA:80.28:-61.12:-36.65:Favored:General
+ A  71  THR:7.60:-85.37:-50.08:Favored:General
+ A  72  ASN:15.16:-99.81:-22.89:Favored:General
+ A  73  GLY:41.28:92.54:177.87:Favored:Glycine
+ A  74  PRO:32.70:-77.14:154.38:Favored:Trans-proline
+ A  75  LEU:2.32:-71.31:-179.15:Favored:General
+ A  76  LYS:24.67:-113.09:155.57:Favored:General
+ A  77  VAL:21.60:-57.23:134.60:Favored:Isoleucine or valine
+ A  78  GLY:84.01:88.11:-6.06:Favored:Glycine
+ A  79  GLY:32.75:-94.25:173.29:Favored:Glycine
+ A  80  SER:15.39:-146.43:171.20:Favored:General
+ A  81  CYS:15.35:-161.12:148.68:Favored:General
+ A  82  VAL:33.43:-93.06:133.68:Favored:Isoleucine or valine
+ A  83  LEU:6.79:-144.09:-179.90:Favored:General
+ A  84  SER:34.56:-58.35:146.44:Favored:General
+ A  85  GLY:79.51:-85.13:-9.77:Favored:Glycine
+ A  86  HIS:1.30:55.84:-135.46:Allowed:General
+ A  87  ASN:3.07:-84.27:16.37:Favored:General
+ A  88  LEU:3.22:-109.88:-48.36:Favored:General
+ A  89  ALA:6.54:-151.17:-178.29:Favored:General
+ A  90  LYS:48.70:-77.49:-38.61:Favored:General
+ A  91  HIS:39.96:-136.97:160.09:Favored:General
+ A  92  CYS:22.28:-120.99:114.97:Favored:General
+ A  93  LEU:25.88:-82.94:120.58:Favored:General
+ A  94  HIS:19.35:-103.46:108.20:Favored:General
+ A  95  VAL:53.60:-117.76:136.85:Favored:Isoleucine or valine
+ A  96  VAL:1.52:-107.38:90.52:Allowed:Isoleucine or valine
+ A  97  GLY:47.18:-68.75:166.02:Favored:Glycine
+ A  98  PRO:64.14:-70.62:151.41:Favored:Trans-proline
+ A  99  ASN:14.54:-117.08:107.46:Favored:General
+ A 100  VAL:46.10:-65.78:-29.16:Favored:Isoleucine or valine
+ A 101  ASN:66.51:-65.65:-20.99:Favored:General
+ A 102  LYS:31.43:-92.09:9.92:Favored:General
+ A 103  GLY:62.77:64.13:18.57:Favored:Glycine
+ A 104  GLU:31.89:-72.40:160.71:Favored:General
+ A 105  ASP:19.23:-81.38:113.09:Favored:General
+ A 106  ILE:26.99:-63.23:-20.90:Favored:Isoleucine or valine
+ A 107  GLN:51.01:-51.40:-37.96:Favored:General
+ A 108  LEU:34.27:-70.73:-6.02:Favored:General
+ A 109  LEU:71.85:-66.61:-31.27:Favored:General
+ A 110  LYS:94.60:-64.91:-40.13:Favored:General
+ A 111  SER:94.74:-64.37:-39.88:Favored:General
+ A 112  ALA:90.92:-64.23:-44.74:Favored:General
+ A 113  TYR:76.47:-62.32:-34.36:Favored:General
+ A 114  GLU:58.93:-55.69:-29.16:Favored:General
+ A 115  ASN:66.98:-60.95:-25.69:Favored:General
+ A 116  PHE:71.71:-60.84:-32.31:Favored:General
+ A 117  ASN:13.29:-60.93:-13.04:Favored:General
+ A 118  GLN:39.47:-85.25:3.44:Favored:General
+ A 119  HIS:16.99:-136.80:120.24:Favored:General
+ A 120  GLU:64.51:-66.60:-16.89:Favored:General
+ A 121  VAL:0.52:-164.11:130.30:Allowed:Isoleucine or valine
+ A 122  LEU:38.53:-142.96:149.57:Favored:General
+ A 123  LEU:30.37:-95.05:140.17:Favored:General
+ A 124  ALA:29.14:-158.35:157.68:Favored:Pre-proline
+ A 125  PRO:1.32:-90.05:-177.35:Allowed:Trans-proline
+ A 126  LEU:29.05:-80.37:124.64:Favored:General
+ A 127  LEU:57.45:-66.65:142.43:Favored:General
+ A 128  SER:9.17:67.63:13.11:Favored:General
+ A 129  ALA:15.39:-80.40:171.18:Favored:General
+ A 130  GLY:29.35:69.59:-137.74:Favored:Glycine
+ A 131  ILE:13.16:-63.03:-13.98:Favored:Isoleucine or valine
+ A 132  PHE:57.12:-76.40:-8.43:Favored:General
+ A 133  GLY:72.01:92.49:-11.48:Favored:Glycine
+ A 134  ALA:16.02:-83.45:168.97:Favored:General
+ A 135  ASP:65.95:-77.39:117.52:Favored:Pre-proline
+ A 136  PRO:54.64:-65.50:-26.59:Favored:Trans-proline
+ A 137  ILE:93.39:-59.55:-46.05:Favored:Isoleucine or valine
+ A 138  HIS:96.12:-63.37:-40.02:Favored:General
+ A 139  SER:98.65:-62.23:-41.70:Favored:General
+ A 140  LEU:97.31:-62.06:-40.89:Favored:General
+ A 141  ARG:85.48:-66.25:-43.81:Favored:General
+ A 142  VAL:86.96:-58.79:-48.17:Favored:Isoleucine or valine
+ A 143  CYS:71.96:-59.23:-50.97:Favored:General
+ A 144  VAL:24.93:-69.30:-21.32:Favored:Isoleucine or valine
+ A 145  ASP:30.62:-84.37:-22.12:Favored:General
+ A 146  THR:5.78:-109.26:-37.40:Favored:General
+ A 147  VAL:14.71:-85.75:141.28:Favored:Isoleucine or valine
+ A 148  ARG:2.55:-134.62:-4.81:Favored:General
+ A 149  THR:6.95:-95.79:174.46:Favored:General
+ A 150  ASN:37.74:-78.24:133.22:Favored:General
+ A 151  VAL:7.44:-135.64:107.50:Favored:Isoleucine or valine
+ A 152  TYR:40.68:-96.96:123.45:Favored:General
+ A 153  LEU:23.25:-115.86:113.36:Favored:General
+ A 154  ALA:31.50:-90.05:138.46:Favored:General
+ A 155  VAL:24.38:-128.49:111.68:Favored:Isoleucine or valine
+ A 156  PHE:97.23:-62.65:-44.06:Favored:General
+ A 157  ASP:21.31:-86.49:112.22:Favored:General
+ A 158  LYS:69.31:-64.80:-28.06:Favored:General
+ A 159  ASN:61.83:-72.96:-27.43:Favored:General
+ A 160  LEU:18.44:-77.36:-48.00:Favored:General
+ A 161  TYR:38.35:-48.72:-44.53:Favored:General
+ A 162  ASP:91.51:-60.47:-40.51:Favored:General
+ A 163  LYS:20.51:-63.64:-55.83:Favored:General
+ A 164  LEU:67.77:-58.76:-51.95:Favored:General
+ A 165  VAL:93.08:-59.74:-46.83:Favored:Isoleucine or valine
+ A 166  SER:95.98:-60.41:-42.45:Favored:General
+ A 167  SER:16.93:-100.15:19.17:Favored:General
+ A 168  PHE:37.61:-78.07:143.19:Favored:General
+ B   2  MET:6.35:-125.52:100.17:Favored:General
+ B   3  VAL:24.97:-121.41:157.47:Favored:Isoleucine or valine
+ B   4  ASN:25.32:58.29:36.04:Favored:General
+ B   5  SER:3.52:-94.23:67.07:Favored:General
+ B   6  PHE:44.41:-70.51:152.06:Favored:General
+ B   7  SER:5.53:-163.20:136.11:Favored:General
+ B   8  GLY:13.53:86.92:32.83:Favored:Glycine
+ B   9  TYR:23.21:-107.47:153.17:Favored:General
+ B  10  LEU:44.93:-99.30:125.35:Favored:General
+ B  11  LYS:11.25:-81.40:103.57:Favored:General
+ B  12  LEU:67.52:-71.51:-42.82:Favored:General
+ B  13  THR:1.52:-143.53:-162.83:Allowed:General
+ B  14  ASP:66.79:-55.74:-36.00:Favored:General
+ B  15  ASN:1.82:-137.99:-3.25:Allowed:General
+ B  16  VAL:68.00:-111.46:128.38:Favored:Isoleucine or valine
+ B  17  TYR:35.49:-121.68:155.29:Favored:General
+ B  18  ILE:7.03:-150.52:133.57:Favored:Isoleucine or valine
+ B  19  LYS:50.43:-128.78:150.14:Favored:General
+ B  20  ASN:15.58:-83.36:107.00:Favored:General
+ B  21  ALA:8.18:-167.51:154.20:Favored:General
+ B  22  ASP:31.16:-71.46:127.01:Favored:General
+ B  23  ILE:58.13:-68.19:-32.97:Favored:Isoleucine or valine
+ B  24  VAL:81.65:-68.99:-43.96:Favored:Isoleucine or valine
+ B  25  GLU:78.38:-58.88:-38.24:Favored:General
+ B  26  GLU:82.60:-67.57:-42.42:Favored:General
+ B  27  ALA:66.35:-55.42:-36.32:Favored:General
+ B  28  LYS:42.21:-79.53:-31.97:Favored:General
+ B  29  LYS:47.69:-81.47:-17.73:Favored:General
+ B  30  VAL:2.36:-109.79:-30.71:Favored:Isoleucine or valine
+ B  31  LYS:7.33:48.85:65.27:Favored:Pre-proline
+ B  32  PRO:82.56:-66.31:151.78:Favored:Trans-proline
+ B  33  THR:1.17:-53.10:-63.36:Allowed:General
+ B  34  VAL:47.24:-114.03:137.45:Favored:Isoleucine or valine
+ B  35  VAL:46.15:-120.31:115.10:Favored:Isoleucine or valine
+ B  36  VAL:33.91:-70.46:131.81:Favored:Isoleucine or valine
+ B  37  ASN:24.21:-97.86:147.65:Favored:General
+ B  38  ALA:4.68:-93.09:76.18:Favored:General
+ B  39  ALA:7.01:-90.86:175.37:Favored:General
+ B  40  ASN:3.37:-117.99:-177.88:Favored:General
+ B  41  VAL:82.23:-65.11:-38.24:Favored:Isoleucine or valine
+ B  42  TYR:29.68:-95.86:12.58:Favored:General
+ B  43  LEU:23.48:50.15:41.22:Favored:General
+ B  44  LYS:27.37:-96.96:115.40:Favored:General
+ B  45  HIS:3.60:-98.29:86.21:Favored:General
+ B  46  GLY:0.58:-112.68:-71.43:Allowed:Glycine
+ B  47  GLY:31.00:-84.13:155.06:Favored:Glycine
+ B  48  GLY:49.26:57.21:-129.30:Favored:Glycine
+ B  49  VAL:91.93:-65.64:-45.53:Favored:Isoleucine or valine
+ B  50  ALA:94.88:-63.33:-44.45:Favored:General
+ B  51  GLY:92.29:-57.00:-41.21:Favored:Glycine
+ B  52  ALA:70.84:-71.08:-34.09:Favored:General
+ B  53  LEU:93.44:-65.55:-40.96:Favored:General
+ B  54  ASN:71.74:-71.30:-38.63:Favored:General
+ B  55  LYS:76.86:-58.51:-38.04:Favored:General
+ B  56  ALA:80.07:-60.24:-37.34:Favored:General
+ B  57  THR:45.34:-83.34:0.56:Favored:General
+ B  58  ASN:31.67:52.83:43.30:Favored:General
+ B  59  ASN:0.76:84.25:3.88:Allowed:General
+ B  60  ALA:72.05:-62.21:-31.51:Favored:General
+ B  61  MET:51.44:-77.32:-37.98:Favored:General
+ B  62  GLN:75.50:-70.05:-37.26:Favored:General
+ B  63  VAL:62.19:-57.60:-52.06:Favored:Isoleucine or valine
+ B  64  GLU:77.18:-60.75:-35.75:Favored:General
+ B  65  SER:66.17:-70.41:-45.31:Favored:General
+ B  66  ASP:79.26:-57.84:-40.10:Favored:General
+ B  67  ASP:74.77:-60.17:-50.16:Favored:General
+ B  68  TYR:80.94:-58.77:-39.41:Favored:General
+ B  69  ILE:91.89:-66.16:-43.81:Favored:Isoleucine or valine
+ B  70  ALA:94.38:-60.67:-41.09:Favored:General
+ B  71  THR:66.19:-73.34:-36.53:Favored:General
+ B  72  ASN:12.12:-117.78:1.17:Favored:General
+ B  73  GLY:5.65:60.30:-172.82:Favored:Glycine
+ B  74  PRO:57.90:-71.03:148.92:Favored:Trans-proline
+ B  75  LEU:26.07:-66.95:160.57:Favored:General
+ B  76  LYS:29.22:-103.26:145.92:Favored:General
+ B  77  VAL:3.97:-58.88:119.83:Favored:Isoleucine or valine
+ B  78  GLY:11.04:119.13:-14.80:Favored:Glycine
+ B  79  GLY:21.89:-107.10:178.10:Favored:Glycine
+ B  80  SER:6.09:-138.90:-179.87:Favored:General
+ B  81  CYS:30.90:-154.20:152.90:Favored:General
+ B  82  VAL:27.32:-108.75:109.17:Favored:Isoleucine or valine
+ B  83  LEU:1.21:-123.41:-164.41:Allowed:General
+ B  84  SER:34.25:-79.82:143.60:Favored:General
+ B  85  GLY:76.31:-83.68:-13.12:Favored:Glycine
+ B  86  HIS:0.53:60.27:-143.49:Allowed:General
+ B  87  ASN:59.14:-72.31:-9.94:Favored:General
+ B  88  LEU:3.60:-78.06:-57.80:Favored:General
+ B  89  ALA:7.15:-144.21:179.56:Favored:General
+ B  90  LYS:63.36:-68.97:-48.35:Favored:General
+ B  91  HIS:50.41:-136.26:152.14:Favored:General
+ B  92  CYS:56.53:-116.19:132.91:Favored:General
+ B  93  LEU:18.46:-105.88:107.46:Favored:General
+ B  94  HIS:14.14:-90.20:101.42:Favored:General
+ B  95  VAL:10.83:-99.99:145.39:Favored:Isoleucine or valine
+ B  96  VAL:1.24:-118.99:88.55:Allowed:Isoleucine or valine
+ B  97  GLY:46.74:-79.48:161.58:Favored:Glycine
+ B  98  PRO:61.71:-65.31:139.86:Favored:Trans-proline
+ B  99  ASN:12.94:-109.67:104.00:Favored:General
+ B 100  VAL:23.18:-69.48:-19.38:Favored:Isoleucine or valine
+ B 101  ASN:64.79:-70.33:-27.98:Favored:General
+ B 102  LYS:22.58:-91.66:11.99:Favored:General
+ B 103  GLY:96.73:65.32:40.77:Favored:Glycine
+ B 104  GLU:12.67:-99.39:163.09:Favored:General
+ B 105  ASP:22.24:-76.07:121.06:Favored:General
+ B 106  ILE:23.02:-70.21:-20.64:Favored:Isoleucine or valine
+ B 107  GLN:63.48:-57.44:-28.62:Favored:General
+ B 108  LEU:50.49:-69.18:-8.96:Favored:General
+ B 109  LEU:90.31:-66.20:-40.33:Favored:General
+ B 110  LYS:89.90:-63.11:-38.11:Favored:General
+ B 111  SER:86.16:-58.27:-46.37:Favored:General
+ B 112  ALA:75.51:-55.10:-46.24:Favored:General
+ B 113  TYR:68.79:-68.10:-29.78:Favored:General
+ B 114  GLU:67.94:-63.03:-24.49:Favored:General
+ B 115  ASN:69.73:-61.91:-28.74:Favored:General
+ B 116  PHE:67.82:-57.55:-33.14:Favored:General
+ B 117  ASN:20.64:-64.82:-9.44:Favored:General
+ B 118  GLN:35.99:-86.13:4.98:Favored:General
+ B 119  HIS:47.84:-132.20:138.09:Favored:General
+ B 120  GLU:89.46:-63.58:-45.65:Favored:General
+ B 121  VAL:13.26:-147.69:134.45:Favored:Isoleucine or valine
+ B 122  LEU:50.40:-127.71:147.99:Favored:General
+ B 123  LEU:24.48:-112.67:112.74:Favored:General
+ B 124  ALA:59.49:-136.53:147.36:Favored:Pre-proline
+ B 125  PRO:18.62:-81.78:158.00:Favored:Trans-proline
+ B 126  LEU:11.02:-56.10:122.15:Favored:General
+ B 127  LEU:46.14:-73.82:142.63:Favored:General
+ B 128  SER:9.07:64.71:14.41:Favored:General
+ B 129  ALA:27.03:-74.22:164.10:Favored:General
+ B 130  GLY:9.98:69.37:-120.12:Favored:Glycine
+ B 131  ILE:3.39:-66.95:-5.30:Favored:Isoleucine or valine
+ B 132  PHE:49.91:-96.33:-0.16:Favored:General
+ B 133  GLY:84.06:77.55:4.04:Favored:Glycine
+ B 134  ALA:25.96:-96.62:145.21:Favored:General
+ B 135  ASP:69.38:-59.13:123.40:Favored:Pre-proline
+ B 136  PRO:36.81:-68.48:-24.02:Favored:Trans-proline
+ B 137  ILE:89.00:-66.39:-41.55:Favored:Isoleucine or valine
+ B 138  HIS:84.62:-59.36:-47.65:Favored:General
+ B 139  SER:76.11:-62.49:-34.06:Favored:General
+ B 140  LEU:90.32:-66.15:-40.13:Favored:General
+ B 141  ARG:79.20:-60.99:-49.00:Favored:General
+ B 142  VAL:53.95:-54.96:-51.39:Favored:Isoleucine or valine
+ B 143  CYS:0.96:-46.67:-63.65:Allowed:General
+ B 144  VAL:38.84:-59.25:-28.27:Favored:Isoleucine or valine
+ B 145  ASP:32.58:-83.62:-21.29:Favored:General
+ B 146  THR:10.89:-108.06:-25.94:Favored:General
+ B 147  VAL:44.55:-94.30:129.45:Favored:Isoleucine or valine
+ B 148  ARG:10.08:-120.05:-4.28:Favored:General
+ B 149  THR:2.22:-95.26:-170.63:Favored:General
+ B 150  ASN:21.45:-100.45:109.31:Favored:General
+ B 151  VAL:48.70:-119.28:115.74:Favored:Isoleucine or valine
+ B 152  TYR:33.94:-89.91:123.55:Favored:General
+ B 153  LEU:46.58:-109.75:122.04:Favored:General
+ B 154  ALA:39.33:-101.69:119.79:Favored:General
+ B 155  VAL:68.33:-115.71:121.91:Favored:Isoleucine or valine
+ B 156  PHE:24.27:-69.76:-52.56:Favored:General
+ B 157  ASP:25.38:-86.26:117.93:Favored:General
+ B 158  LYS:14.84:-49.17:-34.60:Favored:General
+ B 159  ASN:71.89:-70.89:-34.76:Favored:General
+ B 160  LEU:63.39:-74.44:-36.98:Favored:General
+ B 161  TYR:12.71:-55.21:-57.21:Favored:General
+ B 162  ASP:75.38:-60.87:-34.93:Favored:General
+ B 163  LYS:75.86:-66.25:-33.49:Favored:General
+ B 164  LEU:36.27:-74.40:-47.06:Favored:General
+ B 165  VAL:79.68:-65.07:-37.22:Favored:Isoleucine or valine
+ B 166  SER:52.75:-78.89:-19.08:Favored:General
+ B 167  SER:64.95:-68.22:-24.65:Favored:General
+ B 168  PHE:42.87:-77.47:-40.50:Favored:General
+SUMMARY: 317 Favored, 14 Allowed, 0 Outlier out of 331 residues (altloc A where applicable)
+SUMMARY: 0.00% outliers (Goal: < 0.2%)
+SUMMARY: 95.77% favored (Goal: > 98%)

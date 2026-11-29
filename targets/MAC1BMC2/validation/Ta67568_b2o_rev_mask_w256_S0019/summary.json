@@ -1,0 +1,477 @@
+{
+ "model": "/home/dev/runs/hr/Ta67568_b2o_rev_mask_w256/trajectory/S0019/model.pdb",
+ "model_vs_data": {
+  "r_work": 0.0775,
+  "r_free": 0.1052,
+  "resolution_low": 88.434,
+  "resolution_high": 1.1,
+  "completeness": 0.962361,
+  "n_reflections": 120759,
+  "n_work": 114634,
+  "n_free": 6119,
+  "space_group": "P 43 (No. 78)",
+  "f_obs_outliers": 6,
+  "shells": [
+   {
+    "d_max": 44.217,
+    "d_min": 12.519,
+    "completeness_pct": 96.0,
+    "n_work": 91,
+    "n_free": 5,
+    "r_work": 0.3386
+   },
+   {
+    "d_max": 12.506,
+    "d_min": 9.826,
+    "completeness_pct": 97.0,
+    "n_work": 92,
+    "n_free": 5,
+    "r_work": 0.2039
+   },
+   {
+    "d_max": 9.821,
+    "d_min": 7.713,
+    "completeness_pct": 97.16,
+    "n_work": 193,
+    "n_free": 12,
+    "r_work": 0.2378
+   },
+   {
+    "d_max": 7.684,
+    "d_min": 6.058,
+    "completeness_pct": 99.27,
+    "n_work": 388,
+    "n_free": 19,
+    "r_work": 0.1802
+   },
+   {
+    "d_max": 6.055,
+    "d_min": 4.758,
+    "completeness_pct": 98.57,
+    "n_work": 786,
+    "n_free": 43,
+    "r_work": 0.1215
+   },
+   {
+    "d_max": 4.754,
+    "d_min": 3.734,
+    "completeness_pct": 98.17,
+    "n_work": 1574,
+    "n_free": 87,
+    "r_work": 0.0905
+   },
+   {
+    "d_max": 3.731,
+    "d_min": 2.932,
+    "completeness_pct": 98.34,
+    "n_work": 3264,
+    "n_free": 169,
+    "r_work": 0.0862
+   },
+   {
+    "d_max": 2.932,
+    "d_min": 2.303,
+    "completeness_pct": 98.39,
+    "n_work": 6674,
+    "n_free": 354,
+    "r_work": 0.08
+   },
+   {
+    "d_max": 2.303,
+    "d_min": 1.808,
+    "completeness_pct": 98.46,
+    "n_work": 13644,
+    "n_free": 737,
+    "r_work": 0.0588
+   },
+   {
+    "d_max": 1.808,
+    "d_min": 1.42,
+    "completeness_pct": 98.32,
+    "n_work": 28057,
+    "n_free": 1500,
+    "r_work": 0.0533
+   },
+   {
+    "d_max": 1.42,
+    "d_min": 1.1,
+    "completeness_pct": 94.37,
+    "n_work": 59871,
+    "n_free": 3188,
+    "r_work": 0.0769
+   }
+  ]
+ },
+ "whole_model": {
+  "clashscore_hydrogens_kept": 0.2,
+  "clashscore_hydrogens_placed_again": 5.13
+ },
+ "each_conformer": {
+  "A": {
+   "ramachandran_outliers_pct": 0.3,
+   "ramachandran_favored_pct": 93.35,
+   "ramachandran_n_residues": 331,
+   "ramachandran_outlier_residues": [
+    "B130 GLY"
+   ],
+   "rotamer_outliers_pct": 2.53,
+   "rotamer_outlier_residues": [
+    "B13 THR",
+    "B106 ILE",
+    "B111 SER",
+    "A58 ASN",
+    "A75 LEU",
+    "A101 ASN",
+    "A169 LEU"
+   ],
+   "clashscore_hydrogens_kept": 0.2,
+   "clashscore_hydrogens_placed_again": 1.78,
+   "cbeta_deviations": 0,
+   "rms_bonds": 0.0079,
+   "rms_angles": 1.12,
+   "molprobity_score": 1.32,
+   "cis_or_twisted_peptides": [],
+   "flips_wanted": [
+    "B20 ASN"
+   ]
+  },
+  "B": {
+   "ramachandran_outliers_pct": 0.0,
+   "ramachandran_favored_pct": 96.68,
+   "ramachandran_n_residues": 331,
+   "ramachandran_outlier_residues": [],
+   "rotamer_outliers_pct": 2.53,
+   "rotamer_outlier_residues": [
+    "B5 SER",
+    "B10 LEU",
+    "B75 LEU",
+    "B121 VAL",
+    "A126 LEU",
+    "A159 ASN",
+    "A169 LEU"
+   ],
+   "clashscore_hydrogens_kept": 0.2,
+   "clashscore_hydrogens_placed_again": 2.56,
+   "cbeta_deviations": 0,
+   "rms_bonds": 0.0079,
+   "rms_angles": 1.12,
+   "molprobity_score": 1.09,
+   "cis_or_twisted_peptides": [],
+   "flips_wanted": [
+    "A58 ASN",
+    "A107 GLN",
+    "A159 ASN"
+   ]
+  },
+  "C": {
+   "ramachandran_outliers_pct": 0.0,
+   "ramachandran_favored_pct": 94.86,
+   "ramachandran_n_residues": 331,
+   "ramachandran_outlier_residues": [],
+   "rotamer_outliers_pct": 2.89,
+   "rotamer_outlier_residues": [
+    "B75 LEU",
+    "B122 LEU",
+    "B151 VAL",
+    "A7 SER",
+    "A75 LEU",
+    "A76 LYS",
+    "A122 LEU",
+    "A169 LEU"
+   ],
+   "clashscore_hydrogens_kept": 0.2,
+   "clashscore_hydrogens_placed_again": 2.17,
+   "cbeta_deviations": 0,
+   "rms_bonds": 0.0078,
+   "rms_angles": 1.11,
+   "molprobity_score": 1.28,
+   "cis_or_twisted_peptides": [],
+   "flips_wanted": [
+    "A72 ASN"
+   ]
+  },
+  "D": {
+   "ramachandran_outliers_pct": 0.0,
+   "ramachandran_favored_pct": 96.37,
+   "ramachandran_n_residues": 331,
+   "ramachandran_outlier_residues": [],
+   "rotamer_outliers_pct": 1.81,
+   "rotamer_outlier_residues": [
+    "B22 ASP",
+    "B76 LYS",
+    "A7 SER",
+    "A151 VAL",
+    "A169 LEU"
+   ],
+   "clashscore_hydrogens_kept": 0.2,
+   "clashscore_hydrogens_placed_again": 1.58,
+   "cbeta_deviations": 0,
+   "rms_bonds": 0.0076,
+   "rms_angles": 1.09,
+   "molprobity_score": 1.01,
+   "cis_or_twisted_peptides": [],
+   "flips_wanted": []
+  },
+  "E": {
+   "ramachandran_outliers_pct": 0.0,
+   "ramachandran_favored_pct": 95.47,
+   "ramachandran_n_residues": 331,
+   "ramachandran_outlier_residues": [],
+   "rotamer_outliers_pct": 1.44,
+   "rotamer_outlier_residues": [
+    "B122 LEU",
+    "B141 ARG",
+    "A59 ASN",
+    "A169 LEU"
+   ],
+   "clashscore_hydrogens_kept": 0.2,
+   "clashscore_hydrogens_placed_again": 1.97,
+   "cbeta_deviations": 0,
+   "rms_bonds": 0.008,
+   "rms_angles": 1.12,
+   "molprobity_score": 1.01,
+   "cis_or_twisted_peptides": [],
+   "flips_wanted": [
+    "B58 ASN"
+   ]
+  },
+  "F": {
+   "ramachandran_outliers_pct": 0.0,
+   "ramachandran_favored_pct": 95.77,
+   "ramachandran_n_residues": 331,
+   "ramachandran_outlier_residues": [],
+   "rotamer_outliers_pct": 1.08,
+   "rotamer_outlier_residues": [
+    "A122 LEU",
+    "A144 VAL",
+    "A169 LEU"
+   ],
+   "clashscore_hydrogens_kept": 0.2,
+   "clashscore_hydrogens_placed_again": 1.38,
+   "cbeta_deviations": 0,
+   "rms_bonds": 0.0078,
+   "rms_angles": 1.11,
+   "molprobity_score": 0.9,
+   "cis_or_twisted_peptides": [],
+   "flips_wanted": [
+    "A72 ASN",
+    "A107 GLN",
+    "B58 ASN"
+   ]
+  }
+ },
+ "counts": {
+  "unit_cell": {
+   "a": 88.434,
+   "b": 88.434,
+   "c": 39.957,
+   "alpha": 90.0,
+   "beta": 90.0,
+   "gamma": 90.0,
+   "space_group": "P 43"
+  },
+  "altloc_letters": "ABCDEF",
+  "non_hydrogen_atom_records": {
+   "protein": 14863,
+   "water": 2191,
+   "other": 0
+  },
+  "hydrogen_atom_records": {
+   "protein": 14916,
+   "water": 0,
+   "other": 0
+  },
+  "chains": {
+   "A": {
+    "first": 4,
+    "last": 169,
+    "n_residues": 166
+   },
+   "B": {
+    "first": 1,
+    "last": 169,
+    "n_residues": 169
+   }
+  },
+  "residues_one_conformer": [
+   "A169",
+   "A4",
+   "A5",
+   "B1",
+   "B168",
+   "B169",
+   "B2",
+   "B3"
+  ],
+  "n_residues_with_conformers": 327,
+  "b_factor": {
+   "protein": {
+    "n": 14863,
+    "mean": 14.62,
+    "median": 13.81,
+    "min": 5.35,
+    "max": 52.91
+   },
+   "water": {
+    "n": 2191,
+    "mean": 29.53,
+    "median": 23.07,
+    "min": 5.32,
+    "max": 212.04
+   }
+  },
+  "waters": {
+   "n_records": 2191,
+   "sum_of_occupancies": 380.8,
+   "records_at_or_below_0.02": 0,
+   "records_above_0.25": 10
+  }
+ },
+ "map_correlation": {
+  "overall_map_cc": 0.9306,
+  "protein_rows": 1970,
+  "protein_rows_below_0.8": [],
+  "protein_residues": 335,
+  "protein_residues_below_0.8": [],
+  "protein_residues_lowest_10": [
+   [
+    "A4 ASN",
+    0.8722
+   ],
+   [
+    "B169 LEU",
+    0.9121
+   ],
+   [
+    "A169 LEU",
+    0.914
+   ],
+   [
+    "B1 SER",
+    0.915
+   ],
+   [
+    "B2 MET",
+    0.9357
+   ],
+   [
+    "A168 PHE",
+    0.9545
+   ],
+   [
+    "B102 LYS",
+    0.9594
+   ],
+   [
+    "A29 LYS",
+    0.9594
+   ],
+   [
+    "B103 GLY",
+    0.9604
+   ],
+   [
+    "B101 ASN",
+    0.9642
+   ]
+  ],
+  "protein_residue_cc_mean": 0.9852,
+  "protein_residue_cc_median": 0.9882,
+  "water_rows": 2191,
+  "water_rows_below_0.8": 477,
+  "water_cc_median": 0.9311
+ },
+ "over_conformers": {
+  "ramachandran_outliers_pct": {
+   "mean": 0.05,
+   "min": 0.0,
+   "max": 0.3,
+   "n": 6
+  },
+  "ramachandran_favored_pct": {
+   "mean": 95.417,
+   "min": 93.35,
+   "max": 96.68,
+   "n": 6
+  },
+  "rotamer_outliers_pct": {
+   "mean": 2.047,
+   "min": 1.08,
+   "max": 2.89,
+   "n": 6
+  },
+  "clashscore_hydrogens_kept": {
+   "mean": 0.2,
+   "min": 0.2,
+   "max": 0.2,
+   "n": 6
+  },
+  "clashscore_hydrogens_placed_again": {
+   "mean": 1.907,
+   "min": 1.38,
+   "max": 2.56,
+   "n": 6
+  },
+  "cbeta_deviations": {
+   "mean": 0,
+   "min": 0,
+   "max": 0,
+   "n": 6
+  },
+  "rms_bonds": {
+   "mean": 0.008,
+   "min": 0.0076,
+   "max": 0.008,
+   "n": 6
+  },
+  "rms_angles": {
+   "mean": 1.112,
+   "min": 1.09,
+   "max": 1.12,
+   "n": 6
+  },
+  "molprobity_score": {
+   "mean": 1.102,
+   "min": 0.9,
+   "max": 1.32,
+   "n": 6
+  },
+  "ramachandran_outlier_residues": {
+   "B130 GLY": 1
+  },
+  "rotamer_outlier_residues": {
+   "B13 THR": 1,
+   "B106 ILE": 1,
+   "B111 SER": 1,
+   "A58 ASN": 1,
+   "A75 LEU": 2,
+   "A101 ASN": 1,
+   "A169 LEU": 6,
+   "B5 SER": 1,
+   "B10 LEU": 1,
+   "B75 LEU": 2,
+   "B121 VAL": 1,
+   "A126 LEU": 1,
+   "A159 ASN": 1,
+   "B122 LEU": 2,
+   "B151 VAL": 1,
+   "A7 SER": 2,
+   "A76 LYS": 1,
+   "A122 LEU": 2,
+   "B22 ASP": 1,
+   "B76 LYS": 1,
+   "A151 VAL": 1,
+   "B141 ARG": 1,
+   "A59 ASN": 1,
+   "A144 VAL": 1
+  },
+  "flips_wanted": {
+   "B20 ASN": 1,
+   "A58 ASN": 1,
+   "A107 GLN": 2,
+   "A159 ASN": 1,
+   "A72 ASN": 2,
+   "B58 ASN": 2
+  }
+ }
+}

@@ -1,0 +1,258 @@
+{
+ "ours": {
+  "polymer_residues": 335,
+  "waters": 2191,
+  "residues_with_altlocs": 327,
+  "cell": [
+   88.434,
+   88.434,
+   39.957,
+   90.0,
+   90.0,
+   90.0
+  ],
+  "space_group": "P 43",
+  "path": "/home/dev/runs/hr/Ta67568_b2o_rev_mask_w256/trajectory/S0019/model.pdb"
+ },
+ "deposited": {
+  "polymer_residues": 338,
+  "waters": 745,
+  "residues_with_altlocs": 80,
+  "cell": [
+   88.72,
+   88.72,
+   39.68,
+   90.0,
+   90.0,
+   90.0
+  ],
+  "space_group": "P 43",
+  "path": "/home/dev/as/answer/7KQO.cif"
+ },
+ "pairs": [
+  {
+   "ours": "B",
+   "deposited": "A",
+   "ca_rmsd": 1.912,
+   "n_ca": 169,
+   "all_atom_rmsd": 2.062,
+   "n_atoms": 1277
+  },
+  {
+   "ours": "B",
+   "deposited": "B",
+   "ca_rmsd": 0.337,
+   "n_ca": 169,
+   "all_atom_rmsd": 0.904,
+   "n_atoms": 1277
+  },
+  {
+   "ours": "A",
+   "deposited": "A",
+   "ca_rmsd": 0.369,
+   "n_ca": 166,
+   "all_atom_rmsd": 0.867,
+   "n_atoms": 1251
+  },
+  {
+   "ours": "A",
+   "deposited": "B",
+   "ca_rmsd": 0.584,
+   "n_ca": 166,
+   "all_atom_rmsd": 1.104,
+   "n_atoms": 1251
+  }
+ ],
+ "best": {
+  "A": {
+   "ours": "A",
+   "deposited": "A",
+   "ca_rmsd": 0.369,
+   "n_ca": 166,
+   "all_atom_rmsd": 0.867,
+   "n_atoms": 1251,
+   "worst_residues": [
+    {
+     "rmsd": 4.62,
+     "deposited": "LYS76",
+     "ours": "LYS76"
+    },
+    {
+     "rmsd": 2.38,
+     "deposited": "LYS102",
+     "ours": "LYS102"
+    },
+    {
+     "rmsd": 2.22,
+     "deposited": "GLN107",
+     "ours": "GLN107"
+    },
+    {
+     "rmsd": 2.18,
+     "deposited": "PHE156",
+     "ours": "PHE156"
+    },
+    {
+     "rmsd": 2.08,
+     "deposited": "LYS29",
+     "ours": "LYS29"
+    },
+    {
+     "rmsd": 1.99,
+     "deposited": "LYS158",
+     "ours": "LYS158"
+    },
+    {
+     "rmsd": 1.8,
+     "deposited": "ASN150",
+     "ours": "ASN150"
+    },
+    {
+     "rmsd": 1.63,
+     "deposited": "GLN118",
+     "ours": "GLN118"
+    },
+    {
+     "rmsd": 1.63,
+     "deposited": "ASN101",
+     "ours": "ASN101"
+    },
+    {
+     "rmsd": 1.57,
+     "deposited": "GLU120",
+     "ours": "GLU120"
+    },
+    {
+     "rmsd": 1.52,
+     "deposited": "GLY103",
+     "ours": "GLY103"
+    },
+    {
+     "rmsd": 1.48,
+     "deposited": "VAL100",
+     "ours": "VAL100"
+    }
+   ],
+   "median_residue_rmsd": 0.368,
+   "closest_conformer": {
+    "median": 0.22,
+    "within_0.5A": 149,
+    "within_1.0A": 160,
+    "of": 166
+   },
+   "residues_within": {
+    "0.25A": 46,
+    "0.5A": 117,
+    "1.0A": 139,
+    "of": 166
+   },
+   "heterogeneity": {
+    "deposited_residues_with_altlocs": 41,
+    "residues_compared": 166,
+    "mean_spread_at_deposited_altlocs": 0.63,
+    "mean_spread_elsewhere": 0.397,
+    "auc": 0.773
+   }
+  },
+  "B": {
+   "ours": "B",
+   "deposited": "B",
+   "ca_rmsd": 0.337,
+   "n_ca": 169,
+   "all_atom_rmsd": 0.904,
+   "n_atoms": 1277,
+   "worst_residues": [
+    {
+     "rmsd": 3.93,
+     "deposited": "ARG141",
+     "ours": "ARG141"
+    },
+    {
+     "rmsd": 2.92,
+     "deposited": "GLN107",
+     "ours": "GLN107"
+    },
+    {
+     "rmsd": 2.58,
+     "deposited": "LYS102",
+     "ours": "LYS102"
+    },
+    {
+     "rmsd": 2.55,
+     "deposited": "LYS163",
+     "ours": "LYS163"
+    },
+    {
+     "rmsd": 2.53,
+     "deposited": "LYS90",
+     "ours": "LYS90"
+    },
+    {
+     "rmsd": 2.19,
+     "deposited": "LYS55",
+     "ours": "LYS55"
+    },
+    {
+     "rmsd": 2.13,
+     "deposited": "LYS158",
+     "ours": "LYS158"
+    },
+    {
+     "rmsd": 1.94,
+     "deposited": "TYR42",
+     "ours": "TYR42"
+    },
+    {
+     "rmsd": 1.76,
+     "deposited": "ILE131",
+     "ours": "ILE131"
+    },
+    {
+     "rmsd": 1.7,
+     "deposited": "GLN118",
+     "ours": "GLN118"
+    },
+    {
+     "rmsd": 1.66,
+     "deposited": "LYS76",
+     "ours": "LYS76"
+    },
+    {
+     "rmsd": 1.55,
+     "deposited": "ASN101",
+     "ours": "ASN101"
+    }
+   ],
+   "median_residue_rmsd": 0.364,
+   "closest_conformer": {
+    "median": 0.204,
+    "within_0.5A": 149,
+    "within_1.0A": 160,
+    "of": 169
+   },
+   "residues_within": {
+    "0.25A": 42,
+    "0.5A": 109,
+    "1.0A": 145,
+    "of": 169
+   },
+   "heterogeneity": {
+    "deposited_residues_with_altlocs": 39,
+    "residues_compared": 169,
+    "mean_spread_at_deposited_altlocs": 0.625,
+    "mean_spread_elsewhere": 0.388,
+    "auc": 0.689
+   }
+  }
+ },
+ "assignment": [
+  [
+   "A",
+   "A"
+  ],
+  [
+   "B",
+   "B"
+  ]
+ ]
+}

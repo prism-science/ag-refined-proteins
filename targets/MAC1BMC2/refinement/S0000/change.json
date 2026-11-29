@@ -1,0 +1,15 @@
+{
+ "argv": null,
+ "description": "deposited model, anonymised, scored on the run's working data",
+ "label": "deposited",
+ "metaparams_sha256": "46fd6ed55ec19f4ef9c09929a6097d671135d28f0f035668eabc100adc8da775",
+ "model_after": "/home/dev/runs/hr/Ta67568/trajectory/S0000/model.pdb",
+ "model_after_sha256": "fb11cbe4b03fb4597dff704c43de21fc1830a176764b06e36a67898fc6d4d788",
+ "model_before_sha256": null,
+ "parent": null,
+ "stage": "preprocessing",
+ "step": "S0000",
+ "tool": "fetch",
+ "utc": "2026-11-22T18:53:29Z",
+ "worker": "preprocessing"
+}

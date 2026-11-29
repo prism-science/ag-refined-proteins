@@ -1,0 +1,9 @@
+[2026-11-25T12:17:26Z] model /home/dev/runs/hr/Ta67568_b2o_rev_mask_w256/trajectory/S0019/model.pdb (5addfca28d11ca8d)
+[2026-11-25T12:17:27Z] 1. validation
+[2026-11-25T12:21:28Z] 2. wE of each conformer
+[2026-11-25T12:22:08Z] 3. wE of the whole model
+[2026-11-25T12:29:49Z] 4. start-independent R
+[2026-11-25T12:30:29Z] 5. entry data
+CHESS 2025-11-05 Ta67568_b2o_rev_mask_w256 S0019: R-work 0.0775 R-free 0.1052 | wE whole 97.9526, conformers mean 74.4 | 24 steps in the history
+[2026-11-25T12:30:29Z] 6. picture
+[2026-11-25T12:30:32Z] FINALIZE_DONE

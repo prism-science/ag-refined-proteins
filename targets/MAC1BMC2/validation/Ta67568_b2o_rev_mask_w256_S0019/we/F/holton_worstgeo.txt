@@ -1,0 +1,163 @@
+TORSION 31.2 -27.94 -152.06 -180.00 5 |  CA  _ SER  B  167  -  C   _ SER  B  167  -  N   _ PHE  B  168  -  CA  _ PHE  B  168 
+BOND 24.2 0.098 1.432 1.530 0.02 |  CB  _ LEU  B  169  -  CG  _ LEU  B  169 
+BOND 20.7 0.091 1.140 1.231 0.02 |  C   _ LEU  B  169  -  O   _ LEU  B  169 
+BOND 19.1 0.061 1.271 1.332 0.0139 |  C   _ MET  B    2  -  N   _ VAL  B    3 
+ANGLE 18.9 7.44 113.14 120.58 1.71 |  C   _ SER  B  167  -  N   _ PHE  B  168  -  CA  _ PHE  B  168 
+TORSION 17.5 20.92 159.08 180.00 5 |  CA  _ PRO  B   74  -  C   _ PRO  B   74  -  N   _ LEU  B   75  -  CA  _ LEU  B   75 
+TORSION 16.6 20.36 159.64 180.00 5 |  CA  _ PHE  B  132  -  C   _ PHE  B  132  -  N   _ GLY  B  133  -  CA  _ GLY  B  133 
+TORSION 16.6 20.38 159.62 180.00 5 |  CA  _ PHE  A  132  -  C   _ PHE  A  132  -  N   _ GLY  A  133  -  CA  _ GLY  A  133 
+PLANE 15.21 -0.078 0.078 0 0.02 |  HZ  _ PHE  B  168 
+TORSION 15.2 19.49 160.51 180.00 5 |  CA  _ VAL  A   34  -  C   _ VAL  A   34  -  N   _ VAL  A   35  -  CA  _ VAL  A   35 
+TORSION 14.7 19.2 160.80 180.00 5 |  CA  _ LYS  A   19  -  C   _ LYS  A   19  -  N   _ ASN  A   20  -  CA  _ ASN  A   20 
+TORSION 14.6 -19.13 -160.87 -180.00 5 |  CA  _ HIS  A   45  -  C   _ HIS  A   45  -  N   _ GLY  A   46  -  CA  _ GLY  A   46 
+PLANE 13.3225 0.073 -0.073 0 0.02 |  HE2 _ PHE  B  168 
+TORSION 13.3 18.2 161.80 180.00 5 |  CA  _ ALA  A  124  -  C   _ ALA  A  124  -  N   _ PRO  A  125  -  CA  _ PRO  A  125 
+TORSION 13.3 18.24 161.76 180.00 5 |  CA  _ ARG  A  148  -  C   _ ARG  A  148  -  N   _ THR  A  149  -  CA  _ THR  A  149 
+TORSION 13.1 341.92 -161.92 180.00 5 |  CA  _ LEU  B   88  -  C   _ LEU  B   88  -  N   _ ALA  B   89  -  CA  _ ALA  B   89 
+PLANE 12.6025 0.071 -0.071 0 0.02 |  C   _ MET  B    2 
+TORSION 12.6 -17.77 -162.23 -180.00 5 |  CA  _ LYS  B   44  -  C   _ LYS  B   44  -  N   _ HIS  B   45  -  CA  _ HIS  B   45 
+ANGLE 12.1 -3.47 117.27 113.80 1 |  CA  _ PHE  A  116  -  CB  _ PHE  A  116  -  CG  _ PHE  A  116 
+ANGLE 11.9 7.24 103.81 111.05 2.1 |  N   _ VAL  A  144  -  CA  _ VAL  A  144  -  CB  _ VAL  A  144 
+TORSION 11.7 17.08 162.92 180.00 5 |  CA  _ ALA  B  124  -  C   _ ALA  B  124  -  N   _ PRO  B  125  -  CA  _ PRO  B  125 
+ANGLE 11.5 5.4 104.81 110.21 1.59 |  N   _ ASP  A  157  -  CA  _ ASP  A  157  -  CB  _ ASP  A  157 
+ANGLE 11.3 5.73 115.07 120.80 1.7 |  CA  _ LEU  B  169  -  C   _ LEU  B  169  -  O   _ LEU  B  169 
+TORSION 11.2 16.76 163.24 180.00 5 |  CA  _ VAL  B   34  -  C   _ VAL  B   34  -  N   _ VAL  B   35  -  CA  _ VAL  B   35 
+TORSION 11.1 16.66 163.34 180.00 5 |  CA  _ ALA  A   39  -  C   _ ALA  A   39  -  N   _ ASN  A   40  -  CA  _ ASN  A   40 
+TORSION 10.8 16.47 163.53 180.00 5 |  CA  _ ALA  B  129  -  C   _ ALA  B  129  -  N   _ GLY  B  130  -  CA  _ GLY  B  130 
+ANGLE 10.6 -11.38 127.68 116.30 3.5 |  CA  _ LEU  A  169  -  CB  _ LEU  A  169  -  CG  _ LEU  A  169 
+TORSION 10.5 -16.22 -163.78 -180.00 5 |  CA  _ THR  B   71  -  C   _ THR  B   71  -  N   _ ASN  B   72  -  CA  _ ASN  B   72 
+TORSION 10.5 16.19 163.81 180.00 5 |  CA  _ VAL  B   36  -  C   _ VAL  B   36  -  N   _ ASN  B   37  -  CA  _ ASN  B   37 
+TORSION 10.4 -16.12 -163.88 -180.00 5 |  CA  _ LYS  A   29  -  C   _ LYS  A   29  -  N   _ VAL  A   30  -  CA  _ VAL  A   30 
+TORSION 10.4 16.13 163.87 180.00 5 |  CA  _ SER  A   80  -  C   _ SER  A   80  -  N   _ CYS  A   81  -  CA  _ CYS  A   81 
+TORSION 10.4 16.15 163.85 180.00 5 |  CA  _ PRO  B   32  -  C   _ PRO  B   32  -  N   _ THR  B   33  -  CA  _ THR  B   33 
+TORSION 10.2 15.94 164.06 180.00 5 |  CA  _ TYR  A    9  -  C   _ TYR  A    9  -  N   _ LEU  A   10  -  CA  _ LEU  A   10 
+TORSION 9.48 59.21 120.79 180.00 15 |  CG  _ LYS  B   11  -  CD  _ LYS  B   11  -  CE  _ LYS  B   11  -  NZ  _ LYS  B   11 
+TORSION 9.45 83.47 -83.47 0.00 30 |  CB  _ GLU  B   26  -  CG  _ GLU  B   26  -  CD  _ GLU  B   26  -  OE1 _ GLU  B   26 
+TORSION 9.39 -15.32 -164.68 -180.00 5 |  CA  _ LEU  B  123  -  C   _ LEU  B  123  -  N   _ ALA  B  124  -  CA  _ ALA  B  124 
+TORSION 9.23 -53.77 -126.23 -180.00 15 |  CB  _ LYS  A  163  -  CG  _ LYS  A  163  -  CD  _ LYS  A  163  -  CE  _ LYS  A  163 
+TORSION 9.21 15.18 164.82 180.00 5 |  CA  _ ALA  A   21  -  C   _ ALA  A   21  -  N   _ ASP  A   22  -  CA  _ ASP  A   22 
+TORSION 9.07 -81.37 81.37 0.00 30 |  CB  _ GLU  A   26  -  CG  _ GLU  A   26  -  CD  _ GLU  A   26  -  OE1 _ GLU  A   26 
+TORSION 8.77 14.81 165.19 180.00 5 |  CA  _ SER  B  166  -  C   _ SER  B  166  -  N   _ SER  B  167  -  CA  _ SER  B  167 
+TORSION 8.75 14.79 165.21 180.00 5 |  CA  _ LYS  B   19  -  C   _ LYS  B   19  -  N   _ ASN  B   20  -  CA  _ ASN  B   20 
+BOND 8.57 0.097 1.424 1.521 0.033 |  CG  _ LEU  B  169  -  CD1 _ LEU  B  169 
+TORSION 8.48 -47.39 -132.61 -180.00 15 |  N   _ ASN  B   59  -  CA  _ ASN  B   59  -  CB  _ ASN  B   59  -  CG  _ ASN  B   59 
+TORSION 8.27 7.19 115.61 122.80 2.5 |  N   _ ASP  A  157  -  C   _ ASP  A  157  -  CA  _ ASP  A  157  -  CB  _ ASP  A  157 
+TORSION 8.25 314.1 -134.10 180.00 15 |  N   _ ASN  A   59  -  CA  _ ASN  A   59  -  CB  _ ASN  A   59  -  CG  _ ASN  A   59 
+BOND 8.15 0.04 1.289 1.329 0.014 |  C   _ PHE  B  168  -  N   _ LEU  B  169 
+TORSION 8.04 14.18 165.82 180.00 5 |  CA  _ LEU  A  122  -  C   _ LEU  A  122  -  N   _ LEU  A  123  -  CA  _ LEU  A  123 
+TORSION 7.93 14.08 165.92 180.00 5 |  CA  _ SER  A    7  -  C   _ SER  A    7  -  N   _ GLY  A    8  -  CA  _ GLY  A    8 
+TORSION 7.85 -14.01 -165.99 -180.00 5 |  CA  _ ASN  B   40  -  C   _ ASN  B   40  -  N   _ VAL  B   41  -  CA  _ VAL  B   41 
+TORSION 7.6 -6.89 129.69 122.80 2.5 |  N   _ ASN  A   59  -  C   _ ASN  A   59  -  CA  _ ASN  A   59  -  CB  _ ASN  A   59 
+TORSION 7.57 13.76 166.24 180.00 5 |  CA  _ HIS  A   91  -  C   _ HIS  A   91  -  N   _ CYS  A   92  -  CA  _ CYS  A   92 
+ANGLE 7.44 -2.73 116.53 113.80 1 |  CA  _ PHE  B  116  -  CB  _ PHE  B  116  -  CG  _ PHE  B  116 
+TORSION 7.35 -41.12 101.12 60.00 15 |  N   _ VAL  A  144  -  CA  _ VAL  A  144  -  CB  _ VAL  A  144  -  CG1 _ VAL  A  144 
+TORSION 7.35 -41.14 101.14 60.00 15 |  CA  _ LEU  A  169  -  CB  _ LEU  A  169  -  CG  _ LEU  A  169  -  CD1 _ LEU  A  169 
+TORSION 7.33 13.53 166.47 180.00 5 |  CA  _ SER  B   80  -  C   _ SER  B   80  -  N   _ CYS  B   81  -  CA  _ CYS  B   81 
+TORSION 7.3 -13.51 -166.49 -180.00 5 |  CA  _ ASP  B   14  -  C   _ ASP  B   14  -  N   _ ASN  B   15  -  CA  _ ASN  B   15 
+TORSION 7.3 13.51 166.49 180.00 5 |  CA  _ VAL  A   36  -  C   _ VAL  A   36  -  N   _ ASN  A   37  -  CA  _ ASN  A   37 
+TORSION 7.12 13.35 166.65 180.00 5 |  CA  _ ALA  B   89  -  C   _ ALA  B   89  -  N   _ LYS  B   90  -  CA  _ LYS  B   90 
+ANGLE 7.11 4.11 107.06 111.17 1.54 |  C   _ MET  B    2  -  CA  _ MET  B    2  -  CB  _ MET  B    2 
+TORSION 7.05 -6.64 -115.96 -122.60 2.5 |  C   _ HIS  A   91  -  N   _ HIS  A   91  -  CA  _ HIS  A   91  -  CB  _ HIS  A   91 
+TORSION 6.77 13.01 166.99 180.00 5 |  CA  _ LEU  B  122  -  C   _ LEU  B  122  -  N   _ LEU  B  123  -  CA  _ LEU  B  123 
+TORSION 6.73 12.97 167.03 180.00 5 |  CA  _ PRO  B  125  -  C   _ PRO  B  125  -  N   _ LEU  B  126  -  CA  _ LEU  B  126 
+TORSION 6.65 12.89 167.11 180.00 5 |  CA  _ ALA  B   21  -  C   _ ALA  B   21  -  N   _ ASP  B   22  -  CA  _ ASP  B   22 
+TORSION 6.62 -37.77 97.77 60.00 15 |  CA  _ LEU  B  122  -  CB  _ LEU  B  122  -  CG  _ LEU  B  122  -  CD1 _ LEU  B  122 
+BOND 6.52 0.059 1.443 1.502 0.023 |  CB  _ PHE  B  168  -  CG  _ PHE  B  168 
+TORSION 6.49 -6.37 129.17 122.80 2.5 |  N   _ SER  A  128  -  C   _ SER  A  128  -  CA  _ SER  A  128  -  CB  _ SER  A  128 
+TORSION 6.46 12.71 167.29 180.00 5 |  CA  _ GLY  B   47  -  C   _ GLY  B   47  -  N   _ GLY  B   48  -  CA  _ GLY  B   48 
+TORSION 6.43 -36.94 -143.06 -180.00 15 |  CA  _ LYS  B  102  -  CB  _ LYS  B  102  -  CG  _ LYS  B  102  -  CD  _ LYS  B  102 
+TORSION 6.33 -36.51 -143.49 -180.00 15 |  CG  _ LYS  B   90  -  CD  _ LYS  B   90  -  CE  _ LYS  B   90  -  NZ  _ LYS  B   90 
+BOND 6.19 0.082 1.439 1.521 0.033 |  CG  _ LEU  B  169  -  CD2 _ LEU  B  169 
+ANGLE 6.16 -2.75 122.99 120.24 1.11 |  CA  _ PHE  B  168  -  C   _ PHE  B  168  -  O   _ PHE  B  168 
+TORSION 6.16 347.59 -167.59 180.00 5 |  CA  _ TYR  A  152  -  C   _ TYR  A  152  -  N   _ LEU  A  153  -  CA  _ LEU  A  153 
+TORSION 6.13 6.19 -128.79 -122.60 2.5 |  C   _ SER  A  128  -  N   _ SER  A  128  -  CA  _ SER  A  128  -  CB  _ SER  A  128 
+TORSION 6.07 12.32 167.68 180.00 5 |  CA  _ SER  A   84  -  C   _ SER  A   84  -  N   _ GLY  A   85  -  CA  _ GLY  A   85 
+ANGLE 6.06 3 109.54 112.54 1.22 |  N   _ SER  B  167  -  CA  _ SER  B  167  -  C   _ SER  B  167 
+TORSION 6.01 -35.19 -24.81 -60.00 15 |  N   _ LEU  A  122  -  CA  _ LEU  A  122  -  CB  _ LEU  A  122  -  CG  _ LEU  A  122 
+TORSION 5.84 6.04 -128.64 -122.60 2.5 |  C   _ HIS  A   86  -  N   _ HIS  A   86  -  CA  _ HIS  A   86  -  CB  _ HIS  A   86 
+BOND 5.8 0.048 1.482 1.530 0.02 |  CA  _ LEU  B  169  -  CB  _ LEU  B  169 
+TORSION 5.8 -6.02 -116.58 -122.60 2.5 |  C   _ LEU  B  122  -  N   _ LEU  B  122  -  CA  _ LEU  B  122  -  CB  _ LEU  B  122 
+ANGLE 5.75 3.38 114.10 117.48 1.41 |  CA  _ PHE  B  168  -  C   _ PHE  B  168  -  N   _ LEU  B  169 
+TORSION 5.75 43.81 -133.81 -90.00 20 |  CA  _ ASN  B   20  -  CB  _ ASN  B   20  -  CG  _ ASN  B   20  -  OD1 _ ASN  B   20 
+TORSION 5.69 348.07 -168.07 180.00 5 |  CA  _ ASP  A  145  -  C   _ ASP  A  145  -  N   _ THR  A  146  -  CA  _ THR  A  146 
+ANGLE 5.64 -5.46 116.76 111.30 2.3 |  CG  _ LYS  A   76  -  CD  _ LYS  A   76  -  CE  _ LYS  A   76 
+TORSION 5.64 -33.63 -146.37 -180.00 15 |  CG  _ LYS  B  163  -  CD  _ LYS  B  163  -  CE  _ LYS  B  163  -  NZ  _ LYS  B  163 
+ANGLE 5.61 3.79 118.47 122.26 1.6 |  C   _ LEU  A  123  -  N   _ ALA  A  124  -  CA  _ ALA  A  124 
+ANGLE 5.6 -3.55 126.49 122.94 1.5 |  C   _ VAL  A   16  -  N   _ TYR  A   17  -  CA  _ TYR  A   17 
+BOND 5.59 0.071 1.449 1.520 0.03 |  CB  _ MET  B    2  -  CG  _ MET  B    2 
+TORSION 5.57 -11.8 -168.20 -180.00 5 |  CA  _ LEU  A   88  -  C   _ LEU  A   88  -  N   _ ALA  A   89  -  CA  _ ALA  A   89 
+TORSION 5.56 -33.32 -146.68 -180.00 15 |  CA  _ GLU  B  120  -  CB  _ GLU  B  120  -  CG  _ GLU  B  120  -  CD  _ GLU  B  120 
+ANGLE 5.55 -5.35 117.12 111.77 2.27 |  C   _ VAL  A  144  -  CA  _ VAL  A  144  -  CB  _ VAL  A  144 
+TORSION 5.53 -11.75 -168.25 -180.00 5 |  CA  _ THR  B  146  -  C   _ THR  B  146  -  N   _ VAL  B  147  -  CA  _ VAL  B  147 
+ANGLE 5.52 -2.68 113.09 110.41 1.14 |  C   _ VAL  A  151  -  CA  _ VAL  A  151  -  CB  _ VAL  A  151 
+ANGLE 5.47 -3.16 125.46 122.30 1.35 |  C   _ VAL  B  151  -  N   _ TYR  B  152  -  CA  _ TYR  B  152 
+ANGLE 5.37 6.95 102.05 109.00 3 |  C   _ VAL  A  144  -  CA  _ VAL  A  144  -  HA  _ VAL  A  144 
+TORSION 5.31 32.3 27.70 60.00 15 |  CB  _ ARG  A  141  -  CG  _ ARG  A  141  -  CD  _ ARG  A  141  -  NE  _ ARG  A  141 
+TORSION 5.31 86.35 -86.35 0.00 30 |  CB  _ GLN  A  107  -  CG  _ GLN  A  107  -  CD  _ GLN  A  107  -  OE1 _ GLN  A  107 
+TORSION 5.28 -84.46 84.46 0.00 30 |  CB  _ GLN  B   62  -  CG  _ GLN  B   62  -  CD  _ GLN  B   62  -  OE1 _ GLN  B   62 
+TORSION 5.26 -83.37 83.37 0.00 30 |  CB  _ GLN  A   62  -  CG  _ GLN  A   62  -  CD  _ GLN  A   62  -  OE1 _ GLN  A   62 
+TORSION 5.26 83.1 -83.10 -0.00 30 |  CE1 _ TYR  B    9  -  CZ  _ TYR  B    9  -  OH  _ TYR  B    9  -  HH  _ TYR  B    9 
+TORSION 5.23 5.72 117.08 122.80 2.5 |  N   _ LEU  A  169  -  C   _ LEU  A  169  -  CA  _ LEU  A  169  -  CB  _ LEU  A  169 
+ANGLE 5.2 -3.19 124.14 120.95 1.4 |  C   _ ALA  B   21  -  N   _ ASP  B   22  -  CA  _ ASP  B   22 
+ANGLE 5.18 3.87 108.73 112.60 1.7 |  CB  _ GLN  A   62  -  CG  _ GLN  A   62  -  CD  _ GLN  A   62 
+TORSION 5.13 -5.66 -116.94 -122.60 2.5 |  C   _ LEU  A  169  -  N   _ LEU  A  169  -  CA  _ LEU  A  169  -  CB  _ LEU  A  169 
+TORSION 5.13 11.32 168.68 180.00 5 |  CA  _ LYS  A   11  -  C   _ LYS  A   11  -  N   _ LEU  A   12  -  CA  _ LEU  A   12 
+CHIR 5.12 -0.45 -2.14 -2.59 0.2 |  CG  _ LEU  B  169  -  CB  _ LEU  B  169  -  CD1 _ LEU  B  169  -  CD2 _ LEU  B  169 
+TORSION 5.12 -11.31 -168.69 -180.00 5 |  CA  _ GLY  A   47  -  C   _ GLY  A   47  -  N   _ GLY  A   48  -  CA  _ GLY  A   48 
+ANGLE 5.11 4.97 105.10 110.07 2.2 |  C   _ HIS  A   91  -  CA  _ HIS  A   91  -  CB  _ HIS  A   91 
+TORSION 5.11 31.51 148.49 180.00 15 |  CA  _ GLU  A  104  -  CB  _ GLU  A  104  -  CG  _ GLU  A  104  -  CD  _ GLU  A  104 
+TORSION 5.11 5.65 -127.65 -122.00 2.5 |  C   _ ILE  A   18  -  N   _ ILE  A   18  -  CA  _ ILE  A   18  -  CB  _ ILE  A   18 
+BOND 5.09 -0.068 1.588 1.520 0.03 |  CG  _ LYS  A   76  -  CD  _ LYS  A   76 
+ANGLE 5.07 -4.5 118.60 114.10 2 |  CA  _ LYS  A   76  -  CB  _ LYS  A   76  -  CG  _ LYS  A   76 
+TORSION 5.06 -11.25 -168.75 -180.00 5 |  CA  _ PHE  B  116  -  C   _ PHE  B  116  -  N   _ ASN  B  117  -  CA  _ ASN  B  117 
+TORSION 5.04 -11.22 -168.78 -180.00 5 |  CA  _ GLU  A  104  -  C   _ GLU  A  104  -  N   _ ASP  A  105  -  CA  _ ASP  A  105 
+TORSION 5.04 -11.22 -168.78 -180.00 5 |  CA  _ VAL  A   95  -  C   _ VAL  A   95  -  N   _ VAL  A   96  -  CA  _ VAL  A   96 
+ANGLE 5.02 2.24 111.56 113.80 1 |  CA  _ HIS  A  119  -  CB  _ HIS  A  119  -  CG  _ HIS  A  119 
+TORSION 5.01 328.9 -148.90 180.00 15 |  CA  _ LEU  B   53  -  CB  _ LEU  B   53  -  CG  _ LEU  B   53  -  CD1 _ LEU  B   53 
+TORSION 5 -11.18 -168.82 -180.00 5 |  CA  _ SER  A  166  -  C   _ SER  A  166  -  N   _ SER  A  167  -  CA  _ SER  A  167 
+TORSION 5 31.03 148.97 180.00 15 |  CA  _ LEU  B  164  -  CB  _ LEU  B  164  -  CG  _ LEU  B  164  -  CD1 _ LEU  B  164 
+ANGLE 4.99 4.13 106.50 110.63 1.85 |  C   _ PHE  B  116  -  CA  _ PHE  B  116  -  CB  _ PHE  B  116 
+BOND 4.93 0.028 1.495 1.523 0.0127 |  CA  _ VAL  B    3  -  C   _ VAL  B    3 
+TORSION 4.9 -5.54 -117.06 -122.60 2.5 |  C   _ HIS  B   91  -  N   _ HIS  B   91  -  CA  _ HIS  B   91  -  CB  _ HIS  B   91 
+TORSION 4.9 348.93 -168.93 180.00 5 |  CA  _ GLY  B   48  -  C   _ GLY  B   48  -  N   _ VAL  B   49  -  CA  _ VAL  B   49 
+TORSION 4.87 -30.52 90.52 60.00 15 |  CA  _ LEU  B   75  -  CB  _ LEU  B   75  -  CG  _ LEU  B   75  -  CD1 _ LEU  B   75 
+TORSION 4.85 -11.01 -168.99 -180.00 5 |  CA  _ LYS  A   44  -  C   _ LYS  A   44  -  N   _ HIS  A   45  -  CA  _ HIS  A   45 
+TORSION 4.85 30.43 29.57 60.00 15 |  CB  _ MET  B    2  -  CG  _ MET  B    2  -  SD  _ MET  B    2  -  CE  _ MET  B    2 
+TORSION 4.82 -39.33 19.33 -20.00 20 |  CA  _ PHE  B  116  -  CB  _ PHE  B  116  -  CG  _ PHE  B  116  -  CD1 _ PHE  B  116 
+TORSION 4.82 71.88 -71.88 0.00 30 |  CB  _ GLN  B  107  -  CG  _ GLN  B  107  -  CD  _ GLN  B  107  -  OE1 _ GLN  B  107 
+TORSION 4.75 10.9 169.10 180.00 5 |  CA  _ LEU  B   75  -  C   _ LEU  B   75  -  N   _ LYS  B   76  -  CA  _ LYS  B   76 
+TORSION 4.68 -10.82 -169.18 -180.00 5 |  CA  _ VAL  B  155  -  C   _ VAL  B  155  -  N   _ PHE  B  156  -  CA  _ PHE  B  156 
+TORSION 4.68 349.18 -169.18 180.00 5 |  CA  _ HIS  A  119  -  C   _ HIS  A  119  -  N   _ GLU  A  120  -  CA  _ GLU  A  120 
+TORSION 4.67 -5.4 -115.30 -120.70 2.5 |  C   _ PRO  A  125  -  N   _ PRO  A  125  -  CA  _ PRO  A  125  -  CB  _ PRO  A  125 
+TORSION 4.67 5.4 117.40 122.80 2.5 |  N   _ ASP  B   22  -  C   _ ASP  B   22  -  CA  _ ASP  B   22  -  CB  _ ASP  B   22 
+TORSION 4.64 -10.77 -169.23 -180.00 5 |  CA  _ ASN  A  150  -  C   _ ASN  A  150  -  N   _ VAL  A  151  -  CA  _ VAL  A  151 
+TORSION 4.63 -10.76 -169.24 -180.00 5 |  CA  _ GLY  A   78  -  C   _ GLY  A   78  -  N   _ GLY  A   79  -  CA  _ GLY  A   79 
+BOND 4.61 -0.026 1.488 1.462 0.012 |  N   _ MET  B    2  -  CA  _ MET  B    2 
+TORSION 4.59 -29.39 89.39 60.00 15 |  CA  _ LEU  A   75  -  CB  _ LEU  A   75  -  CG  _ LEU  A   75  -  CD1 _ LEU  A   75 
+TORSION 4.55 10.67 169.33 180.00 5 |  CA  _ VAL  B  151  -  C   _ VAL  B  151  -  N   _ TYR  B  152  -  CA  _ TYR  B  152 
+ANGLE 4.48 6.35 103.65 110.00 3 |  N   _ VAL  A   41  -  CA  _ VAL  A   41  -  HA  _ VAL  A   41 
+TORSION 4.48 5.29 -127.29 -122.00 2.5 |  C   _ VAL  B  151  -  N   _ VAL  B  151  -  CA  _ VAL  B  151  -  CB  _ VAL  B  151 
+TORSION 4.43 -28.75 88.75 60.00 15 |  N   _ SER  B  167  -  CA  _ SER  B  167  -  CB  _ SER  B  167  -  OG  _ SER  B  167 
+PLANE 4.41 -0.042 0.042 0 0.02 |  CG  _ HIS  A  119 
+TORSION 4.39 -5.24 -117.36 -122.60 2.5 |  C   _ TYR  B   17  -  N   _ TYR  B   17  -  CA  _ TYR  B   17  -  CB  _ TYR  B   17 
+ANGLE 4.36 3.07 107.05 110.12 1.47 |  N   _ PHE  A  156  -  CA  _ PHE  A  156  -  CB  _ PHE  A  156 
+TORSION 4.36 -5.22 128.02 122.80 2.5 |  N   _ SER  B  128  -  C   _ SER  B  128  -  CA  _ SER  B  128  -  CB  _ SER  B  128 
+TORSION 4.34 349.58 -169.58 180.00 5 |  CA  _ GLN  B  118  -  C   _ GLN  B  118  -  N   _ HIS  B  119  -  CA  _ HIS  B  119 
+TORSION 4.29 10.35 169.65 180.00 5 |  CA  _ ASN  A   37  -  C   _ ASN  A   37  -  N   _ ALA  A   38  -  CA  _ ALA  A   38 
+TORSION 4.27 28.11 -88.11 -60.00 15 |  N   _ TYR  A  113  -  CA  _ TYR  A  113  -  CB  _ TYR  A  113  -  CG  _ TYR  A  113 
+TORSION 4.23 -5.14 -117.46 -122.60 2.5 |  C   _ MET  B    2  -  N   _ MET  B    2  -  CA  _ MET  B    2  -  CB  _ MET  B    2 
+ANGLE 4.22 -4.52 105.42 100.90 2.2 |  CG  _ MET  B    2  -  SD  _ MET  B    2  -  CE  _ MET  B    2 
+PLANE 4.2025 -0.041 0.041 0 0.02 |  CB  _ TYR  A    9 
+PLANE 4.2025 0.041 -0.041 0 0.02 |  HD1 _ TYR  A    9 
+ANGLE 4.16 3.47 107.03 110.50 1.7 |  N   _ LEU  B  169  -  CA  _ LEU  B  169  -  CB  _ LEU  B  169 
+ANGLE 4.14 3.01 119.57 122.58 1.48 |  C   _ TYR  A   17  -  N   _ ILE  A   18  -  CA  _ ILE  A   18 
+TORSION 4.12 -5.08 128.48 123.40 2.5 |  N   _ VAL  A   41  -  C   _ VAL  A   41  -  CA  _ VAL  A   41  -  CB  _ VAL  A   41 
+TORSION 4.11 27.45 -87.45 -60.00 15 |  N   _ ASP  B   14  -  CA  _ ASP  B   14  -  CB  _ ASP  B   14  -  CG  _ ASP  B   14 
+TORSION 4.1 10.12 169.88 180.00 5 |  CA  _ CYS  A   92  -  C   _ CYS  A   92  -  N   _ LEU  A   93  -  CA  _ LEU  A   93 
+TORSION 4.1 35.75 -125.75 -90.00 20 |  CA  _ ASN  A   20  -  CB  _ ASN  A   20  -  CG  _ ASN  A   20  -  OD1 _ ASN  A   20 
+TORSION 4.09 -27.37 -152.63 -180.00 15 |  CB  _ LYS  B   31  -  CG  _ LYS  B   31  -  CD  _ LYS  B   31  -  CE  _ LYS  B   31 
+TORSION 4.08 -5.05 127.85 122.80 2.5 |  N   _ LEU  A   43  -  C   _ LEU  A   43  -  CA  _ LEU  A   43  -  CB  _ LEU  A   43 
+ANGLE 4.07 -3.41 112.23 108.82 1.69 |  N   _ ALA  B  124  -  CA  _ ALA  B  124  -  C   _ ALA  B  124 
+TORSION 4.03 -10.04 -169.96 -180.00 5 |  CA  _ PHE  B  156  -  C   _ PHE  B  156  -  N   _ ASP  B  157  -  CA  _ ASP  B  157 
+ANGLE 4.02 -4.11 113.79 109.68 2.05 |  C   _ GLU  A  104  -  CA  _ GLU  A  104  -  CB  _ GLU  A  104 
+TORSION 4.02 -10.03 -169.97 -180.00 5 |  CA  _ ASN  A   40  -  C   _ ASN  A   40  -  N   _ VAL  A   41  -  CA  _ VAL  A   41 

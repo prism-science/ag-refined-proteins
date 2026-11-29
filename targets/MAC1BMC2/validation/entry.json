@@ -1,0 +1,915 @@
+{
+ "session": "chess_20251105",
+ "dataset": "CHESS 2025-11-05",
+ "run": "Ta67568_b2o_rev_mask_w256",
+ "step": "S0019",
+ "model_file": "/home/dev/runs/hr/Ta67568_b2o_rev_mask_w256/trajectory/S0019/model.pdb",
+ "by_referee": false,
+ "data_collection": {
+  "d_min": {
+   "overall": 1.1,
+   "low": 2.99,
+   "high": 1.1
+  },
+  "d_max": {
+   "overall": 88.43,
+   "low": 88.72,
+   "high": 1.12
+  },
+  "completeness": {
+   "overall": 97.9,
+   "low": 100.0,
+   "high": 82.2
+  },
+  "multiplicity": {
+   "overall": 45.7,
+   "low": 54.1,
+   "high": 14.0
+  },
+  "i_sigma": {
+   "overall": 31.7,
+   "low": 73.2,
+   "high": 3.7
+  },
+  "rmerge": {
+   "overall": 0.092,
+   "low": 0.089,
+   "high": 0.544
+  },
+  "rmeas": {
+   "overall": 0.093,
+   "low": 0.09,
+   "high": 0.564
+  },
+  "rpim": {
+   "overall": 0.013,
+   "low": 0.012,
+   "high": 0.147
+  },
+  "cc_half": {
+   "overall": 0.999,
+   "low": 0.998,
+   "high": 0.906
+  },
+  "wilson_b": {
+   "overall": 12.944,
+   "low": null,
+   "high": null
+  },
+  "observations": {
+   "overall": 5612698.0,
+   "low": 351504.0,
+   "high": 71327.0
+  },
+  "unique": {
+   "overall": 122787.0,
+   "low": 6502.0,
+   "high": 5113.0
+  },
+  "cell": [
+   88.4341,
+   88.4341,
+   39.9568,
+   90.0,
+   90.0,
+   90.0
+  ],
+  "wavelength": 0.8857,
+  "space_group": "P 43",
+  "crystals": [
+   "mac1_4",
+   "mac1_5"
+  ]
+ },
+ "refinement": {
+  "r_work": 0.0775,
+  "r_free": 0.1052,
+  "resolution_low": 88.434,
+  "resolution_high": 1.1,
+  "completeness": 0.962361,
+  "n_reflections": 120759,
+  "n_work": 114634,
+  "n_free": 6119,
+  "space_group": "P 43 (No. 78)",
+  "f_obs_outliers": 6,
+  "shells": [
+   {
+    "d_max": 44.217,
+    "d_min": 12.519,
+    "completeness_pct": 96.0,
+    "n_work": 91,
+    "n_free": 5,
+    "r_work": 0.3386
+   },
+   {
+    "d_max": 12.506,
+    "d_min": 9.826,
+    "completeness_pct": 97.0,
+    "n_work": 92,
+    "n_free": 5,
+    "r_work": 0.2039
+   },
+   {
+    "d_max": 9.821,
+    "d_min": 7.713,
+    "completeness_pct": 97.16,
+    "n_work": 193,
+    "n_free": 12,
+    "r_work": 0.2378
+   },
+   {
+    "d_max": 7.684,
+    "d_min": 6.058,
+    "completeness_pct": 99.27,
+    "n_work": 388,
+    "n_free": 19,
+    "r_work": 0.1802
+   },
+   {
+    "d_max": 6.055,
+    "d_min": 4.758,
+    "completeness_pct": 98.57,
+    "n_work": 786,
+    "n_free": 43,
+    "r_work": 0.1215
+   },
+   {
+    "d_max": 4.754,
+    "d_min": 3.734,
+    "completeness_pct": 98.17,
+    "n_work": 1574,
+    "n_free": 87,
+    "r_work": 0.0905
+   },
+   {
+    "d_max": 3.731,
+    "d_min": 2.932,
+    "completeness_pct": 98.34,
+    "n_work": 3264,
+    "n_free": 169,
+    "r_work": 0.0862
+   },
+   {
+    "d_max": 2.932,
+    "d_min": 2.303,
+    "completeness_pct": 98.39,
+    "n_work": 6674,
+    "n_free": 354,
+    "r_work": 0.08
+   },
+   {
+    "d_max": 2.303,
+    "d_min": 1.808,
+    "completeness_pct": 98.46,
+    "n_work": 13644,
+    "n_free": 737,
+    "r_work": 0.0588
+   },
+   {
+    "d_max": 1.808,
+    "d_min": 1.42,
+    "completeness_pct": 98.32,
+    "n_work": 28057,
+    "n_free": 1500,
+    "r_work": 0.0533
+   },
+   {
+    "d_max": 1.42,
+    "d_min": 1.1,
+    "completeness_pct": 94.37,
+    "n_work": 59871,
+    "n_free": 3188,
+    "r_work": 0.0769
+   }
+  ]
+ },
+ "harness_score": {
+  "r_work": 0.07733809428327026,
+  "r_free": 0.10483725201262571,
+  "clashscore": 0.2,
+  "bond_rmsd": 0.01,
+  "angle_rmsd": 1.08
+ },
+ "robust_scale": {
+  "r_work": 0.07203248358331212,
+  "r_free": 0.10139397115603559
+ },
+ "validation_whole": {
+  "clashscore_hydrogens_kept": 0.2,
+  "clashscore_hydrogens_placed_again": 5.13
+ },
+ "validation_conformers": {
+  "A": {
+   "ramachandran_outliers_pct": 0.3,
+   "ramachandran_favored_pct": 93.35,
+   "ramachandran_n_residues": 331,
+   "ramachandran_outlier_residues": [
+    "B130 GLY"
+   ],
+   "rotamer_outliers_pct": 2.53,
+   "rotamer_outlier_residues": [
+    "B13 THR",
+    "B106 ILE",
+    "B111 SER",
+    "A58 ASN",
+    "A75 LEU",
+    "A101 ASN",
+    "A169 LEU"
+   ],
+   "clashscore_hydrogens_kept": 0.2,
+   "clashscore_hydrogens_placed_again": 1.78,
+   "cbeta_deviations": 0,
+   "rms_bonds": 0.0079,
+   "rms_angles": 1.12,
+   "molprobity_score": 1.32,
+   "cis_or_twisted_peptides": [],
+   "flips_wanted": [
+    "B20 ASN"
+   ]
+  },
+  "B": {
+   "ramachandran_outliers_pct": 0.0,
+   "ramachandran_favored_pct": 96.68,
+   "ramachandran_n_residues": 331,
+   "ramachandran_outlier_residues": [],
+   "rotamer_outliers_pct": 2.53,
+   "rotamer_outlier_residues": [
+    "B5 SER",
+    "B10 LEU",
+    "B75 LEU",
+    "B121 VAL",
+    "A126 LEU",
+    "A159 ASN",
+    "A169 LEU"
+   ],
+   "clashscore_hydrogens_kept": 0.2,
+   "clashscore_hydrogens_placed_again": 2.56,
+   "cbeta_deviations": 0,
+   "rms_bonds": 0.0079,
+   "rms_angles": 1.12,
+   "molprobity_score": 1.09,
+   "cis_or_twisted_peptides": [],
+   "flips_wanted": [
+    "A58 ASN",
+    "A107 GLN",
+    "A159 ASN"
+   ]
+  },
+  "C": {
+   "ramachandran_outliers_pct": 0.0,
+   "ramachandran_favored_pct": 94.86,
+   "ramachandran_n_residues": 331,
+   "ramachandran_outlier_residues": [],
+   "rotamer_outliers_pct": 2.89,
+   "rotamer_outlier_residues": [
+    "B75 LEU",
+    "B122 LEU",
+    "B151 VAL",
+    "A7 SER",
+    "A75 LEU",
+    "A76 LYS",
+    "A122 LEU",
+    "A169 LEU"
+   ],
+   "clashscore_hydrogens_kept": 0.2,
+   "clashscore_hydrogens_placed_again": 2.17,
+   "cbeta_deviations": 0,
+   "rms_bonds": 0.0078,
+   "rms_angles": 1.11,
+   "molprobity_score": 1.28,
+   "cis_or_twisted_peptides": [],
+   "flips_wanted": [
+    "A72 ASN"
+   ]
+  },
+  "D": {
+   "ramachandran_outliers_pct": 0.0,
+   "ramachandran_favored_pct": 96.37,
+   "ramachandran_n_residues": 331,
+   "ramachandran_outlier_residues": [],
+   "rotamer_outliers_pct": 1.81,
+   "rotamer_outlier_residues": [
+    "B22 ASP",
+    "B76 LYS",
+    "A7 SER",
+    "A151 VAL",
+    "A169 LEU"
+   ],
+   "clashscore_hydrogens_kept": 0.2,
+   "clashscore_hydrogens_placed_again": 1.58,
+   "cbeta_deviations": 0,
+   "rms_bonds": 0.0076,
+   "rms_angles": 1.09,
+   "molprobity_score": 1.01,
+   "cis_or_twisted_peptides": [],
+   "flips_wanted": []
+  },
+  "E": {
+   "ramachandran_outliers_pct": 0.0,
+   "ramachandran_favored_pct": 95.47,
+   "ramachandran_n_residues": 331,
+   "ramachandran_outlier_residues": [],
+   "rotamer_outliers_pct": 1.44,
+   "rotamer_outlier_residues": [
+    "B122 LEU",
+    "B141 ARG",
+    "A59 ASN",
+    "A169 LEU"
+   ],
+   "clashscore_hydrogens_kept": 0.2,
+   "clashscore_hydrogens_placed_again": 1.97,
+   "cbeta_deviations": 0,
+   "rms_bonds": 0.008,
+   "rms_angles": 1.12,
+   "molprobity_score": 1.01,
+   "cis_or_twisted_peptides": [],
+   "flips_wanted": [
+    "B58 ASN"
+   ]
+  },
+  "F": {
+   "ramachandran_outliers_pct": 0.0,
+   "ramachandran_favored_pct": 95.77,
+   "ramachandran_n_residues": 331,
+   "ramachandran_outlier_residues": [],
+   "rotamer_outliers_pct": 1.08,
+   "rotamer_outlier_residues": [
+    "A122 LEU",
+    "A144 VAL",
+    "A169 LEU"
+   ],
+   "clashscore_hydrogens_kept": 0.2,
+   "clashscore_hydrogens_placed_again": 1.38,
+   "cbeta_deviations": 0,
+   "rms_bonds": 0.0078,
+   "rms_angles": 1.11,
+   "molprobity_score": 0.9,
+   "cis_or_twisted_peptides": [],
+   "flips_wanted": [
+    "A72 ASN",
+    "A107 GLN",
+    "B58 ASN"
+   ]
+  }
+ },
+ "validation_over_conformers": {
+  "ramachandran_outliers_pct": {
+   "mean": 0.05,
+   "min": 0.0,
+   "max": 0.3,
+   "n": 6
+  },
+  "ramachandran_favored_pct": {
+   "mean": 95.417,
+   "min": 93.35,
+   "max": 96.68,
+   "n": 6
+  },
+  "rotamer_outliers_pct": {
+   "mean": 2.047,
+   "min": 1.08,
+   "max": 2.89,
+   "n": 6
+  },
+  "clashscore_hydrogens_kept": {
+   "mean": 0.2,
+   "min": 0.2,
+   "max": 0.2,
+   "n": 6
+  },
+  "clashscore_hydrogens_placed_again": {
+   "mean": 1.907,
+   "min": 1.38,
+   "max": 2.56,
+   "n": 6
+  },
+  "cbeta_deviations": {
+   "mean": 0,
+   "min": 0,
+   "max": 0,
+   "n": 6
+  },
+  "rms_bonds": {
+   "mean": 0.008,
+   "min": 0.0076,
+   "max": 0.008,
+   "n": 6
+  },
+  "rms_angles": {
+   "mean": 1.112,
+   "min": 1.09,
+   "max": 1.12,
+   "n": 6
+  },
+  "molprobity_score": {
+   "mean": 1.102,
+   "min": 0.9,
+   "max": 1.32,
+   "n": 6
+  },
+  "ramachandran_outlier_residues": {
+   "B130 GLY": 1
+  },
+  "rotamer_outlier_residues": {
+   "B13 THR": 1,
+   "B106 ILE": 1,
+   "B111 SER": 1,
+   "A58 ASN": 1,
+   "A75 LEU": 2,
+   "A101 ASN": 1,
+   "A169 LEU": 6,
+   "B5 SER": 1,
+   "B10 LEU": 1,
+   "B75 LEU": 2,
+   "B121 VAL": 1,
+   "A126 LEU": 1,
+   "A159 ASN": 1,
+   "B122 LEU": 2,
+   "B151 VAL": 1,
+   "A7 SER": 2,
+   "A76 LYS": 1,
+   "A122 LEU": 2,
+   "B22 ASP": 1,
+   "B76 LYS": 1,
+   "A151 VAL": 1,
+   "B141 ARG": 1,
+   "A59 ASN": 1,
+   "A144 VAL": 1
+  },
+  "flips_wanted": {
+   "B20 ASN": 1,
+   "A58 ASN": 1,
+   "A107 GLN": 2,
+   "A159 ASN": 1,
+   "A72 ASN": 2,
+   "B58 ASN": 2
+  }
+ },
+ "map_correlation": {
+  "overall_map_cc": 0.9306,
+  "protein_rows": 1970,
+  "protein_rows_below_0.8": [],
+  "protein_residues": 335,
+  "protein_residues_below_0.8": [],
+  "protein_residues_lowest_10": [
+   [
+    "A4 ASN",
+    0.8722
+   ],
+   [
+    "B169 LEU",
+    0.9121
+   ],
+   [
+    "A169 LEU",
+    0.914
+   ],
+   [
+    "B1 SER",
+    0.915
+   ],
+   [
+    "B2 MET",
+    0.9357
+   ],
+   [
+    "A168 PHE",
+    0.9545
+   ],
+   [
+    "B102 LYS",
+    0.9594
+   ],
+   [
+    "A29 LYS",
+    0.9594
+   ],
+   [
+    "B103 GLY",
+    0.9604
+   ],
+   [
+    "B101 ASN",
+    0.9642
+   ]
+  ],
+  "protein_residue_cc_mean": 0.9852,
+  "protein_residue_cc_median": 0.9882,
+  "water_rows": 2191,
+  "water_rows_below_0.8": 477,
+  "water_cc_median": 0.9311
+ },
+ "composition": {
+  "unit_cell": {
+   "a": 88.434,
+   "b": 88.434,
+   "c": 39.957,
+   "alpha": 90.0,
+   "beta": 90.0,
+   "gamma": 90.0,
+   "space_group": "P 43"
+  },
+  "altloc_letters": "ABCDEF",
+  "non_hydrogen_atom_records": {
+   "protein": 14863,
+   "water": 2191,
+   "other": 0
+  },
+  "hydrogen_atom_records": {
+   "protein": 14916,
+   "water": 0,
+   "other": 0
+  },
+  "chains": {
+   "A": {
+    "first": 4,
+    "last": 169,
+    "n_residues": 166
+   },
+   "B": {
+    "first": 1,
+    "last": 169,
+    "n_residues": 169
+   }
+  },
+  "residues_one_conformer": [
+   "A169",
+   "A4",
+   "A5",
+   "B1",
+   "B168",
+   "B169",
+   "B2",
+   "B3"
+  ],
+  "n_residues_with_conformers": 327,
+  "b_factor": {
+   "protein": {
+    "n": 14863,
+    "mean": 14.62,
+    "median": 13.81,
+    "min": 5.35,
+    "max": 52.91
+   },
+   "water": {
+    "n": 2191,
+    "mean": 29.53,
+    "median": 23.07,
+    "min": 5.32,
+    "max": 212.04
+   }
+  },
+  "waters": {
+   "n_records": 2191,
+   "sum_of_occupancies": 380.8,
+   "records_at_or_below_0.02": 0,
+   "records_above_0.25": 10
+  }
+ },
+ "we_whole": 97.9526,
+ "we_conformers": {
+  "conformers": {
+   "A": {
+    "we": 65.5236,
+    "clashes": 1
+   },
+   "B": {
+    "we": 62.3736,
+    "clashes": 1
+   },
+   "C": {
+    "we": 77.646,
+    "clashes": 1
+   },
+   "D": {
+    "we": 79.8097,
+    "clashes": 1
+   },
+   "E": {
+    "we": 77.0764,
+    "clashes": 1
+   },
+   "F": {
+    "we": 83.9311,
+    "clashes": 1
+   }
+  },
+  "mean_we": 74.4,
+  "min_we": 62.3736,
+  "max_we": 83.9311
+ },
+ "history": [
+  {
+   "run": "Ta67568",
+   "step": "S0000",
+   "utc": "2026-11-22T18:53:29Z",
+   "worker": "preprocessing",
+   "tool": "fetch",
+   "parent": "-",
+   "what": "deposited model, anonymised, scored on the run's working data",
+   "r_free_before": null,
+   "r_free_after": null,
+   "gate": "INIT",
+   "referee": null
+  },
+  {
+   "run": "Ta67568",
+   "step": "S0001",
+   "utc": "2026-11-22T19:10:19Z",
+   "worker": "preprocessing",
+   "tool": "refine",
+   "parent": "S0000",
+   "what": "phenix.refine 10 cycles, sites + ADP + water occupancies, ordered solvent, nqh_flips off, 3 seeds; the median seed",
+   "r_free_before": 0.16589,
+   "r_free_after": 0.16682,
+   "gate": "INIT",
+   "referee": null
+  },
+  {
+   "run": "Ta67568",
+   "step": "S0002",
+   "utc": "2026-11-22T22:48:32Z",
+   "worker": "rotamer-finder",
+   "tool": "split_conformations",
+   "parent": "S0001",
+   "what": "6 copies from sampleworks (12 members), riding H, 20 macro-cycles",
+   "r_free_before": 0.16682,
+   "r_free_after": 0.12041,
+   "gate": "BUILD",
+   "referee": null
+  },
+  {
+   "run": "Ta67568_b2o",
+   "step": "S0003",
+   "utc": "2026-11-23T00:59:27Z",
+   "worker": "rotamer-finder",
+   "tool": "ensemble_edit",
+   "parent": "S0002",
+   "what": "conformers with side-chain B above 2 x the site median: B to the median, occupancy x (median/B)^1.5, the residue's occupancies renormalised to 1",
+   "r_free_before": 0.12041,
+   "r_free_after": 0.1184,
+   "gate": "ACCEPT",
+   "referee": null
+  },
+  {
+   "run": "Ta67568_b2o",
+   "step": "S0004",
+   "utc": "2026-11-23T03:06:50Z",
+   "worker": "refinement",
+   "tool": "refine_step",
+   "parent": "S0003",
+   "what": "nonbonded restraint weight 256 against phenix's default (16 at d_min <= 1.2 A, else 100: phenix/refinement/fsr/preprocess.py) (the clash term alone; wc and wu unchanged)",
+   "r_free_before": 0.1184,
+   "r_free_after": 0.1182,
+   "gate": "REFUSE",
+   "referee": "REJECT"
+  },
+  {
+   "run": "Ta67568_b2o",
+   "step": "S0005",
+   "utc": "2026-11-23T05:28:57Z",
+   "worker": "refinement",
+   "tool": "refine_step",
+   "parent": "S0003",
+   "what": "nonbonded restraint weight 128 against phenix's default (16 at d_min <= 1.2 A, else 100: phenix/refinement/fsr/preprocess.py) (the clash term alone; wc and wu unchanged)",
+   "r_free_before": 0.1184,
+   "r_free_after": 0.11805,
+   "gate": "ACCEPT",
+   "referee": "PARK"
+  },
+  {
+   "run": "Ta67568_b2o_rev",
+   "step": "S0005",
+   "utc": "2026-11-23T05:35:20Z",
+   "worker": "rotamer-finder",
+   "tool": "ensemble_edit",
+   "parent": "S0003",
+   "what": "residues B1,B2,B3,B168,B169,A4,A5,A169 back to one conformer at the coordinates of the single model of S0001 (no letter, occupancy 1; the waters within 2.2 A of them removed)",
+   "r_free_before": 0.1184,
+   "r_free_after": 0.11078,
+   "gate": "REFUSE",
+   "referee": "ACCEPT"
+  },
+  {
+   "run": "Ta67568_b2o_rev",
+   "step": "S0006",
+   "utc": "2026-11-23T08:43:16Z",
+   "worker": "refinement",
+   "tool": "refine_step",
+   "parent": "S0005",
+   "what": "nonbonded restraint weight 128 against phenix's default (16 at d_min <= 1.2 A, else 100: phenix/refinement/fsr/preprocess.py) (the clash term alone; wc and wu unchanged)",
+   "r_free_before": 0.11078,
+   "r_free_after": 0.11176,
+   "gate": "ACCEPT",
+   "referee": "ACCEPT"
+  },
+  {
+   "run": "Ta67568_b2o_rev",
+   "step": "S0007",
+   "utc": "2026-11-23T11:38:43Z",
+   "worker": "solvent",
+   "tool": "water_addition",
+   "parent": "S0006",
+   "what": "waters thinned to conformers at the conformer share (n = round(occupancy x C)) and held",
+   "r_free_before": 0.11176,
+   "r_free_after": 0.10789,
+   "gate": "ACCEPT",
+   "referee": null
+  },
+  {
+   "run": "Ta67568_b2o_rev",
+   "step": "S0008",
+   "utc": "2026-11-23T13:35:04Z",
+   "worker": "solvent",
+   "tool": "water_addition",
+   "parent": "S0007",
+   "what": "waters at 4.0 sigma, mode single",
+   "r_free_before": 0.10789,
+   "r_free_after": 0.10475,
+   "gate": "ACCEPT",
+   "referee": null
+  },
+  {
+   "run": "Ta67568_b2o_rev",
+   "step": "S0009",
+   "utc": "2026-11-23T15:36:44Z",
+   "worker": "rotamer-finder",
+   "tool": "ensemble_edit",
+   "parent": "S0008",
+   "what": "conformers with side-chain B above 2 x the site median: B to the median, occupancy x (median/B)^1.5, the residue's occupancies renormalised to 1",
+   "r_free_before": 0.10475,
+   "r_free_after": 0.10463,
+   "gate": "ACCEPT",
+   "referee": null
+  },
+  {
+   "run": "Ta67568_b2o_rev",
+   "step": "S0010",
+   "utc": "2026-11-23T18:01:14Z",
+   "worker": "rotamer-finder",
+   "tool": "ensemble_edit",
+   "parent": "S0009",
+   "what": "the side chain of B/4 in conformers AB set to chi from:C (the rotamer under the tallest mFo-DFc peak, which no conformer has)",
+   "r_free_before": 0.10463,
+   "r_free_after": 0.1049,
+   "gate": "REFUSE",
+   "referee": "PARK"
+  },
+  {
+   "run": "Ta67568_b2o_rev",
+   "step": "S0011",
+   "utc": "2026-11-23T19:41:08Z",
+   "worker": "rotamer-finder",
+   "tool": "ensemble_edit",
+   "parent": "S0009",
+   "what": "residues A4 removed from the model (no density for them at the chain end) and residues A169 truncated at CB (no density beyond it); no water removed",
+   "r_free_before": 0.10463,
+   "r_free_after": 0.10456,
+   "gate": "REFUSE",
+   "referee": "REJECT"
+  },
+  {
+   "run": "Ta67568_b2o_rev_mask",
+   "step": "S0010",
+   "utc": "2026-11-23T18:39:58Z",
+   "worker": "refinement",
+   "tool": "refine_step",
+   "parent": "S0009",
+   "what": "bulk-solvent mask radii optimised (refinement.main.optimize_mask) against the fixed defaults",
+   "r_free_before": 0.10463,
+   "r_free_after": 0.10406,
+   "gate": "REFUSE",
+   "referee": "ACCEPT"
+  },
+  {
+   "run": "Ta67568_b2o_rev_mask",
+   "step": "S0011",
+   "utc": "2026-11-23T22:02:58Z",
+   "worker": "rotamer-finder",
+   "tool": "ensemble_edit",
+   "parent": "S0010",
+   "what": "the side chain of B/4 in conformers AB set to chi from:C (the rotamer under the tallest mFo-DFc peak, which no conformer has)",
+   "r_free_before": 0.10406,
+   "r_free_after": 0.10425,
+   "gate": "REFUSE",
+   "referee": "ACCEPT"
+  },
+  {
+   "run": "Ta67568_b2o_rev_mask",
+   "step": "S0012",
+   "utc": "2026-11-24T00:19:49Z",
+   "worker": "rotamer-finder",
+   "tool": "ensemble_edit",
+   "parent": "S0011",
+   "what": "the side chain of A/169 in conformers all set to chi 155,-40 (the rotamer under the tallest mFo-DFc peak, which no conformer has)",
+   "r_free_before": 0.10425,
+   "r_free_after": 0.10453,
+   "gate": "REFUSE",
+   "referee": "ACCEPT"
+  },
+  {
+   "run": "Ta67568_b2o_rev_mask_w256",
+   "step": "S0012",
+   "utc": "2026-11-24T01:40:35Z",
+   "worker": "refinement",
+   "tool": "refine_step",
+   "parent": "S0011",
+   "what": "nonbonded restraint weight 256 against 128 (the clash term alone; wc and wu unchanged)",
+   "r_free_before": 0.10425,
+   "r_free_after": 0.10445,
+   "gate": "REFUSE",
+   "referee": "ACCEPT"
+  },
+  {
+   "run": "Ta67568_b2o_rev_mask_w256",
+   "step": "S0013",
+   "utc": "2026-11-24T04:04:41Z",
+   "worker": "rotamer-finder",
+   "tool": "ensemble_edit",
+   "parent": "S0012",
+   "what": "the side chain of A/169 in conformers all set to chi 155,-40 (the rotamer under the tallest mFo-DFc peak, which no conformer has)",
+   "r_free_before": 0.10445,
+   "r_free_after": 0.10505,
+   "gate": "REFUSE",
+   "referee": "ACCEPT"
+  },
+  {
+   "run": "Ta67568_b2o_rev_mask_w256",
+   "step": "S0014",
+   "utc": "2026-11-24T17:22:29Z",
+   "worker": "refinement",
+   "tool": "refine_step",
+   "parent": "S0013",
+   "what": "the side-chain occupancy of each copy of A4,A5,A169,B1,B2 refined on its own, no sum constraint (a hole at one copy where the copies coincide), each group beyond CB, the whole residue for A4,B1,B2, the other occupancies as the recipe holds them, against the recipe",
+   "r_free_before": 0.10505,
+   "r_free_after": 0.10466,
+   "gate": "ACCEPT",
+   "referee": "ACCEPT"
+  },
+  {
+   "run": "Ta67568_b2o_rev_mask_w256",
+   "step": "S0015",
+   "utc": "2026-11-24T22:29:38Z",
+   "worker": "refinement",
+   "tool": "refine_step",
+   "parent": "S0014",
+   "what": "20 macro-cycles against 10",
+   "r_free_before": 0.10466,
+   "r_free_after": 0.10404,
+   "gate": "ACCEPT",
+   "referee": null
+  },
+  {
+   "run": "Ta67568_b2o_rev_mask_w256",
+   "step": "S0016",
+   "utc": "2026-11-25T05:03:11Z",
+   "worker": "rotamer-finder",
+   "tool": "ensemble_edit",
+   "parent": "S0015",
+   "what": "residues A5 truncated at CB (no density beyond it); no water removed",
+   "r_free_before": 0.10404,
+   "r_free_after": 0.10515,
+   "gate": "ACCEPT",
+   "referee": null
+  },
+  {
+   "run": "Ta67568_b2o_rev_mask_w256",
+   "step": "S0017",
+   "utc": "2026-11-25T07:00:14Z",
+   "worker": "refinement",
+   "tool": "refine_step",
+   "parent": "S0016",
+   "what": "nonbonded restraint weight 512 against 256 (the clash term alone; wc and wu unchanged)",
+   "r_free_before": 0.10515,
+   "r_free_after": 0.10531,
+   "gate": "REFUSE",
+   "referee": "ACCEPT"
+  },
+  {
+   "run": "Ta67568_b2o_rev_mask_w256",
+   "step": "S0018",
+   "utc": "2026-11-25T09:07:19Z",
+   "worker": "rotamer-finder",
+   "tool": "ensemble_edit",
+   "parent": "S0017",
+   "what": "conformers with side-chain B above 2 x the site median: B to the median, occupancy x (median/B)^1.5, the residue's occupancies renormalised to 1",
+   "r_free_before": 0.10531,
+   "r_free_after": 0.10542,
+   "gate": "ACCEPT",
+   "referee": null
+  },
+  {
+   "run": "Ta67568_b2o_rev_mask_w256",
+   "step": "S0019",
+   "utc": "2026-11-25T12:16:37Z",
+   "worker": "refinement",
+   "tool": "refine_step",
+   "parent": "S0018",
+   "what": "20 macro-cycles against 10",
+   "r_free_before": 0.10542,
+   "r_free_after": 0.10484,
+   "gate": "ACCEPT",
+   "referee": null
+  }
+ ]
+}

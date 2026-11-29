@@ -1,0 +1,1 @@
+tcsh -f /home/dev/tools/Untangler/Measures/untangle_score_weighted_keepH.csh /home/dev/as/validate/Ta67568_b2o_rev_mask_w256_S0019/we/D/for_holton.pdb outprefix=/home/dev/as/validate/Ta67568_b2o_rev_mask_w256_S0019/we/D/holton tempfile=/home/dev/as/validate/Ta67568_b2o_rev_mask_w256_S0019/we/D/tmp_

@@ -1,0 +1,273 @@
+{
+ "bunker": {
+  "applied_after_frozen_check": false,
+  "applied_at": "2026-11-22T18:53:27Z",
+  "fraction": 0.02,
+  "n": 2000,
+  "pre_bunker_sha256": {
+   "data_flags_mtz": "fc63c0dbfd087fafab9bd58b616c830865f994b5f7c3a7028832cd2fae09bc11",
+   "data_mtz": "276a433a8c7249dfd85cf2a637ee90c305ddda189d9b1bc1bd6af41a06c43b24",
+   "flags_mtz": "7bb7d0ea8b273a009cfdcad70be51e25da75daceb33ac090c937535565735632",
+   "split_mtz": "06d3b1043d1cac7ac754b8b2c8fe8cee0a54e4c9da96b4150a1e6c13538b81e0"
+  },
+  "seed": 2219589828,
+  "vault_json": "/home/dev/runs/hr/Ta67568/vault/bunker.json",
+  "vault_json_sha256": "c5e0ef06cc6c1c05ab2ea4826f0c1930f76997d3d9a1f7f2750004687023aa06",
+  "vault_mtz": "/home/dev/runs/hr/Ta67568/vault/bunker.mtz",
+  "vault_mtz_sha256": "87450b73fffdf2ff2cce8942062f2e4ae2e2f6638f7fddb879bd2e4806983071"
+ },
+ "chain_aliases": {},
+ "columns_present": [
+  "intensity_meas",
+  "intensity_sigma",
+  "status"
+ ],
+ "convention": {
+  "free_symbol": "f",
+  "source": "_refln.status"
+ },
+ "d_min": 1.1000032355010805,
+ "data_choice": {
+  "coverage": {
+   "amplitudes": null,
+   "intensities": {
+    "n_measured_rows": 122787,
+    "n_null": 0,
+    "n_usable": 122787,
+    "n_zero_placeholder": 0,
+    "n_zero_value": 0
+   }
+  },
+  "kind": "intensities",
+  "labels": [
+   "IMEAN",
+   "SIGIMEAN"
+  ],
+  "reason": "merged intensities present and populated; phenix.refine applies French-Wilson",
+  "sigma_tag": "intensity_sigma",
+  "value_tag": "intensity_meas"
+ },
+ "data_flags_mtz": "/home/dev/runs/hr/Ta67568/prep/data_flags.mtz",
+ "data_flags_mtz_sha256": "29a167918bad9888bc7d1a8171b9e012dd3e2ec11810b2d82970bd7bd66de4ad",
+ "data_labels": "IMEAN,SIGIMEAN",
+ "data_mtz": "/home/dev/runs/hr/Ta67568/prep/data.mtz",
+ "data_mtz_sha256": "99c5ed1c7129e0868ef61791262135acdc817c462cf70dabe5aa4a31b18d3d53",
+ "deposited_tls": {
+  "n_groups": 0,
+  "n_rows": 0,
+  "rows": [],
+  "selections": []
+ },
+ "flag_label": "R-free-flags",
+ "flags_mtz": "/home/dev/runs/hr/Ta67568/prep/flags.mtz",
+ "flags_mtz_sha256": "1d5f385ef07ce81796881f0a0fda1fbfa20d74b7b27f60eddf61acf4dffc1bd9",
+ "flags_source": "inherited",
+ "fraction_free": 0.050659,
+ "intensities_or_amplitudes": "intensities",
+ "ligand_cifs": [],
+ "model_pdb": "/home/dev/runs/hr/Ta67568/prep/model.pdb",
+ "model_pdb_sha256": "fb11cbe4b03fb4597dff704c43de21fc1830a176764b06e36a67898fc6d4d788",
+ "n_dropped_missing_value": 0,
+ "n_dropped_unmeasured": 0,
+ "n_dropped_zero_amplitude": 0,
+ "n_free": 6119,
+ "n_free_in_file": 6119,
+ "n_reflections": 120759,
+ "n_reflections_in_file": 120787,
+ "n_report": 3059,
+ "n_report_in_file": 3059,
+ "n_rows_in_sf": 122787,
+ "n_select": 3060,
+ "n_select_in_file": 3060,
+ "n_sleep": 0,
+ "n_sleep_hidden_from_phenix": 0,
+ "n_work": 114640,
+ "n_work_in_file": 114668,
+ "residue_aliases": {},
+ "sf_block": "rmac1bmc2sf",
+ "sf_sha256": "adec0c0d074c9bd8b433484fd05ac06e5b00385b8d83c3907b766f9a0cf9eed6",
+ "sf_source": "vault/_source (sha256 adec0c0d074c9bd8b433484fd05ac06e5b00385b8d83c3907b766f9a0cf9eed6)",
+ "space_group": "P 43",
+ "split": {
+  "method": "free reflections sorted by (-d, h, k, l), 20 equal-count shells, random.Random(3382352708).shuffle per shell (one generator), dealt round robin to select/report",
+  "n_parts": 2,
+  "n_shells": 20,
+  "seed": 3382352708,
+  "shells": [
+   {
+    "d_max": 29.6458,
+    "d_min": 3.039,
+    "n": 306,
+    "n_report": 153,
+    "n_select": 153,
+    "shell": 1
+   },
+   {
+    "d_max": 3.0326,
+    "d_min": 2.4038,
+    "n": 306,
+    "n_report": 153,
+    "n_select": 153,
+    "shell": 2
+   },
+   {
+    "d_max": 2.4017,
+    "d_min": 2.097,
+    "n": 306,
+    "n_report": 153,
+    "n_select": 153,
+    "shell": 3
+   },
+   {
+    "d_max": 2.097,
+    "d_min": 1.9031,
+    "n": 306,
+    "n_report": 153,
+    "n_select": 153,
+    "shell": 4
+   },
+   {
+    "d_max": 1.9028,
+    "d_min": 1.7684,
+    "n": 306,
+    "n_report": 153,
+    "n_select": 153,
+    "shell": 5
+   },
+   {
+    "d_max": 1.7664,
+    "d_min": 1.6611,
+    "n": 306,
+    "n_report": 153,
+    "n_select": 153,
+    "shell": 6
+   },
+   {
+    "d_max": 1.6605,
+    "d_min": 1.5779,
+    "n": 306,
+    "n_report": 153,
+    "n_select": 153,
+    "shell": 7
+   },
+   {
+    "d_max": 1.5779,
+    "d_min": 1.5106,
+    "n": 306,
+    "n_report": 153,
+    "n_select": 153,
+    "shell": 8
+   },
+   {
+    "d_max": 1.5102,
+    "d_min": 1.4511,
+    "n": 306,
+    "n_report": 153,
+    "n_select": 153,
+    "shell": 9
+   },
+   {
+    "d_max": 1.4504,
+    "d_min": 1.4001,
+    "n": 306,
+    "n_report": 153,
+    "n_select": 153,
+    "shell": 10
+   },
+   {
+    "d_max": 1.4001,
+    "d_min": 1.3561,
+    "n": 305,
+    "n_report": 152,
+    "n_select": 153,
+    "shell": 11
+   },
+   {
+    "d_max": 1.3561,
+    "d_min": 1.3168,
+    "n": 306,
+    "n_report": 153,
+    "n_select": 153,
+    "shell": 12
+   },
+   {
+    "d_max": 1.3168,
+    "d_min": 1.2828,
+    "n": 306,
+    "n_report": 153,
+    "n_select": 153,
+    "shell": 13
+   },
+   {
+    "d_max": 1.2826,
+    "d_min": 1.2511,
+    "n": 306,
+    "n_report": 153,
+    "n_select": 153,
+    "shell": 14
+   },
+   {
+    "d_max": 1.2511,
+    "d_min": 1.222,
+    "n": 306,
+    "n_report": 153,
+    "n_select": 153,
+    "shell": 15
+   },
+   {
+    "d_max": 1.222,
+    "d_min": 1.1958,
+    "n": 306,
+    "n_report": 153,
+    "n_select": 153,
+    "shell": 16
+   },
+   {
+    "d_max": 1.1957,
+    "d_min": 1.17,
+    "n": 306,
+    "n_report": 153,
+    "n_select": 153,
+    "shell": 17
+   },
+   {
+    "d_max": 1.1699,
+    "d_min": 1.1469,
+    "n": 306,
+    "n_report": 153,
+    "n_select": 153,
+    "shell": 18
+   },
+   {
+    "d_max": 1.1467,
+    "d_min": 1.1225,
+    "n": 306,
+    "n_report": 153,
+    "n_select": 153,
+    "shell": 19
+   },
+   {
+    "d_max": 1.1224,
+    "d_min": 1.1002,
+    "n": 306,
+    "n_report": 153,
+    "n_select": 153,
+    "shell": 20
+   }
+  ]
+ },
+ "split_mtz": "/home/dev/runs/hr/Ta67568/prep/split.mtz",
+ "split_mtz_sha256": "c562955f462e137804931f0629815ac634eca735ffa3c04d2973acee9743c01a",
+ "split_version": "stratified 2-way (this file's split v2-style)",
+ "target": "Ta67568",
+ "test_flag_value": 0,
+ "unit_cell": [
+  88.434,
+  88.434,
+  39.957,
+  90.0,
+  90.0,
+  90.0
+ ],
+ "written_at": "2026-11-22T18:53:26Z"
+}

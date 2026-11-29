@@ -1,0 +1,136 @@
+USER  MOD reduce.4.16.250520 H: found=0, std=0, add=2554, rem=0, adj=77
+USER  MOD reduce.4.16.250520 removed 2536 hydrogens (0 hets)
+USER  MOD -----------------------------------------------------------------
+USER  MOD scores for adjustable sidechains, with "set" totals for H,N and Q
+USER  MOD "o" means original, "f" means flipped, "180deg" is methyl default
+USER  MOD "!" flags a clash with an overlap of 0.40A or greater
+USER  MOD flip categories: "K"=keep, "C"=clashes, "X"=uncertain, "F"=flip
+USER  MOD Set 1.1: B 110 LYS NZ  :NH3+    167:sc=    1.25   (180deg=0)
+USER  MOD Set 1.2: B 146 THR OG1 :   rot   94:sc=    1.31
+USER  MOD Set 2.1: B 113 TYR OH  :   rot  169:sc=     1.2
+USER  MOD Set 2.2: B 139 SER OG  :   rot  133:sc=    2.31
+USER  MOD Set 3.1: B  80 SER OG  :   rot -107:sc=    2.31
+USER  MOD Set 3.2: B 115 ASN     :      amide:sc=    3.38  K(o=5.7,f=-0.28)
+USER  MOD Set 4.1: B  54 ASN     :      amide:sc=  -0.703  K(o=-0.64,f=-2.7)
+USER  MOD Set 4.2: B  59 ASN     :      amide:sc=  0.0616  K(o=-0.64,f=-3)
+USER  MOD Set 5.1: B  37 ASN     :      amide:sc=  -0.402  K(o=1.6,f=-3.1!)
+USER  MOD Set 5.2: B  45 HIS     :     no HE2:sc=   0.923  K(o=1.6,f=-7.7!)
+USER  MOD Set 5.3: B  65 SER OG  :   rot  165:sc=   0.957
+USER  MOD Set 5.4: B  92 CYS SG  :   rot  180:sc=  -0.477
+USER  MOD Set 5.5: B  94 HIS     :     no HD1:sc=   0.551  K(o=1.6,f=-5.5!)
+USER  MOD Set 6.1: B   4 ASN     :      amide:sc=  -0.285  K(o=-0.088,f=-3.8!)
+USER  MOD Set 6.2: B  33 THR OG1 :   rot  180:sc=   0.197
+USER  MOD Set 7.1: B  13 THR OG1 :   rot  104:sc=    1.26
+USER  MOD Set 7.2: B  15 ASN     :      amide:sc=    1.41  K(o=2.7,f=0.36)
+USER  MOD Set 8.1: A   4 ASN     :      amide:sc=  -0.405  K(o=0.66,f=-1.9!)
+USER  MOD Set 8.2: A 152 TYR OH  :   rot    0:sc=    1.06
+USER  MOD Set 9.1: A 113 TYR OH  :   rot  151:sc=    1.28
+USER  MOD Set 9.2: A 139 SER OG  :   rot  143:sc=    2.34
+USER  MOD Set10.1: A  80 SER OG  :   rot -105:sc=    1.23
+USER  MOD Set10.2: A 115 ASN     :      amide:sc=    2.76  K(o=4,f=-0.42)
+USER  MOD Set11.1: A 110 LYS NZ  :NH3+    168:sc=   0.867   (180deg=0.00306)
+USER  MOD Set11.2: A 146 THR OG1 :   rot   95:sc=    1.47
+USER  MOD Set12.1: A  37 ASN     :      amide:sc=   -1.12  K(o=-2.5,f=-9.3!)
+USER  MOD Set12.2: A  92 CYS SG  :   rot   70:sc=   -1.07
+USER  MOD Set12.3: A  94 HIS     :     no HD1:sc=  -0.351  K(o=-2.5,f=-7.9!)
+USER  MOD Set13.1: A  45 HIS     :     no HD1:sc=     1.7  K(o=2.6,f=-3.5!)
+USER  MOD Set13.2: A  65 SER OG  :   rot   81:sc=   0.885
+USER  MOD Set14.1: A  54 ASN     :      amide:sc=  -0.167  K(o=0.68,f=-4.4!)
+USER  MOD Set14.2: A  59 ASN     :      amide:sc=    0.85  K(o=0.68,f=-3.4)
+USER  MOD Set15.1: A  13 THR OG1 :   rot  123:sc=   0.182
+USER  MOD Set15.2: A  15 ASN     :      amide:sc=    2.12  K(o=2.3,f=-0.73!)
+USER  MOD Set16.1: A  11 LYS NZ  :NH3+    162:sc=  -0.564   (180deg=-1.34)
+USER  MOD Set16.2: A  17 TYR OH  :   rot   -3:sc=    1.29
+USER  MOD Single : A   7 SER OG  :   rot  180:sc=       0
+USER  MOD Single : A   9 TYR OH  :   rot  -27:sc=    1.24
+USER  MOD Single : A  19 LYS NZ  :NH3+    161:sc=     1.2   (180deg=0.976)
+USER  MOD Single : A  20 ASN     :      amide:sc=   0.193  X(o=0.19,f=-0.27)
+USER  MOD Single : A  28 LYS NZ  :NH3+    180:sc=       0   (180deg=0)
+USER  MOD Single : A  29 LYS NZ  :NH3+    180:sc=       0   (180deg=0)
+USER  MOD Single : A  33 THR OG1 :   rot  180:sc=       0
+USER  MOD Single : A  40 ASN     :      amide:sc=   0.514  K(o=0.51,f=-1.7!)
+USER  MOD Single : A  42 TYR OH  :   rot  180:sc=       0
+USER  MOD Single : A  44 LYS NZ  :NH3+    178:sc=   0.556   (180deg=0.534)
+USER  MOD Single : A  55 LYS NZ  :NH3+    155:sc=  0.0487   (180deg=0.01)
+USER  MOD Single : A  57 THR OG1 :   rot  -29:sc=    1.29
+USER  MOD Single : A  58 ASN     :      amide:sc=  0.0369  X(o=0.037,f=0.026)
+USER  MOD Single : A  62 GLN     :      amide:sc=   0.516  K(o=0.52,f=-3.2!)
+USER  MOD Single : A  68 TYR OH  :   rot  180:sc=   0.443
+USER  MOD Single : A  71 THR OG1 :   rot   75:sc=    1.44
+USER  MOD Single : A  72 ASN     :      amide:sc=       0  X(o=0,f=0.1)
+USER  MOD Single : A  76 LYS NZ  :NH3+   -166:sc=       0   (180deg=-0.156)
+USER  MOD Single : A  81 CYS SG  :   rot  180:sc= -0.0596
+USER  MOD Single : A  84 SER OG  :   rot   74:sc=  0.0567
+USER  MOD Single : A  86 HIS     :     no HD1:sc=   0.324  K(o=0.32,f=-1.2)
+USER  MOD Single : A  87 ASN     :      amide:sc=       0  X(o=0,f=0.095)
+USER  MOD Single : A  90 LYS NZ  :NH3+    180:sc=       0   (180deg=0)
+USER  MOD Single : A  91 HIS     :     no HD1:sc=       0  X(o=0,f=0)
+USER  MOD Single : A  99 ASN     :      amide:sc=  -0.717  K(o=-0.72,f=-7.7!)
+USER  MOD Single : A 101 ASN     :      amide:sc=   0.141  X(o=0.14,f=-0.25)
+USER  MOD Single : A 102 LYS NZ  :NH3+    165:sc=   0.661   (180deg=0.551)
+USER  MOD Single : A 107 GLN     :      amide:sc=-0.00171  X(o=-0.0017,f=0.46)
+USER  MOD Single : A 111 SER OG  :   rot  170:sc=    1.12
+USER  MOD Single : A 117 ASN     :      amide:sc=   0.271  K(o=0.27,f=-7.7!)
+USER  MOD Single : A 118 GLN     :      amide:sc=    2.22  K(o=2.2,f=-0.22)
+USER  MOD Single : A 119 HIS     :     no HE2:sc=    2.15  K(o=2.1,f=-3.5!)
+USER  MOD Single : A 128 SER OG  :   rot  -79:sc=   0.622
+USER  MOD Single : A 138 HIS     :     no HE2:sc=    1.79  K(o=1.8,f=-1.3)
+USER  MOD Single : A 143 CYS SG  :   rot  170:sc=       0
+USER  MOD Single : A 149 THR OG1 :   rot  166:sc=   0.264
+USER  MOD Single : A 150 ASN     :      amide:sc=  -0.369  K(o=-0.37,f=-2.8!)
+USER  MOD Single : A 158 LYS NZ  :NH3+   -173:sc=    2.59   (180deg=2.57)
+USER  MOD Single : A 159 ASN     :      amide:sc= -0.0123  X(o=-0.012,f=-0.27)
+USER  MOD Single : A 161 TYR OH  :   rot  -15:sc=    1.45
+USER  MOD Single : A 163 LYS NZ  :NH3+    180:sc=       0   (180deg=0)
+USER  MOD Single : A 166 SER OG  :   rot  -78:sc=    1.88
+USER  MOD Single : A 167 SER OG  :   rot   93:sc=   0.531
+USER  MOD Single : B   1 SER N   :NH3+   -177:sc= -0.0219   (180deg=-0.0401)
+USER  MOD Single : B   1 SER OG  :   rot  180:sc=       0
+USER  MOD Single : B   5 SER OG  :   rot   36:sc=    1.05
+USER  MOD Single : B   7 SER OG  :   rot   28:sc=   0.316
+USER  MOD Single : B   9 TYR OH  :   rot   -8:sc=    1.29
+USER  MOD Single : B  11 LYS NZ  :NH3+    174:sc=   0.368   (180deg=0.319)
+USER  MOD Single : B  17 TYR OH  :   rot  180:sc=       0
+USER  MOD Single : B  19 LYS NZ  :NH3+   -175:sc=   0.916   (180deg=0.865)
+USER  MOD Single : B  20 ASN     :      amide:sc= -0.0689  K(o=-0.069,f=-0.6)
+USER  MOD Single : B  28 LYS NZ  :NH3+    162:sc=   0.095   (180deg=0.0532)
+USER  MOD Single : B  29 LYS NZ  :NH3+    168:sc=  0.0982   (180deg=0.0779)
+USER  MOD Single : B  31 LYS NZ  :NH3+   -138:sc=    0.66   (180deg=-0.334)
+USER  MOD Single : B  40 ASN     :      amide:sc=  -0.349  K(o=-0.35,f=-5.3!)
+USER  MOD Single : B  42 TYR OH  :   rot  180:sc=       0
+USER  MOD Single : B  44 LYS NZ  :NH3+    172:sc=   0.324   (180deg=0.295)
+USER  MOD Single : B  55 LYS NZ  :NH3+   -162:sc= 0.00267   (180deg=0)
+USER  MOD Single : B  57 THR OG1 :   rot  -34:sc=   0.428
+USER  MOD Single : B  58 ASN     :FLIP  amide:sc=    0.57  F(o=-1.3!,f=0.57)
+USER  MOD Single : B  62 GLN     :      amide:sc=    2.06  K(o=2.1,f=-2.6!)
+USER  MOD Single : B  68 TYR OH  :   rot  180:sc=       0
+USER  MOD Single : B  71 THR OG1 :   rot   80:sc=  0.0675
+USER  MOD Single : B  72 ASN     :      amide:sc= -0.0834  X(o=-0.083,f=-0.0056)
+USER  MOD Single : B  76 LYS NZ  :NH3+   -117:sc=   0.402   (180deg=0)
+USER  MOD Single : B  81 CYS SG  :   rot  178:sc=  -0.496
+USER  MOD Single : B  84 SER OG  :   rot  180:sc=   0.103
+USER  MOD Single : B  86 HIS     :     no HD1:sc=    1.39  K(o=1.4,f=-3.4)
+USER  MOD Single : B  87 ASN     :      amide:sc=   0.288  K(o=0.29,f=-3.9!)
+USER  MOD Single : B  90 LYS NZ  :NH3+    180:sc=       0   (180deg=0)
+USER  MOD Single : B  91 HIS     :     no HE2:sc=    1.02  K(o=1,f=-2.7!)
+USER  MOD Single : B  99 ASN     :      amide:sc=   -1.13  K(o=-1.1,f=-6.5!)
+USER  MOD Single : B 101 ASN     :      amide:sc= -0.0142  X(o=-0.014,f=-0.076)
+USER  MOD Single : B 102 LYS NZ  :NH3+    137:sc=    1.35   (180deg=0.213)
+USER  MOD Single : B 107 GLN     :      amide:sc= -0.0178  K(o=-0.018,f=-0.58)
+USER  MOD Single : B 111 SER OG  :   rot -161:sc=   0.917
+USER  MOD Single : B 117 ASN     :      amide:sc=   0.461  K(o=0.46,f=-5.1!)
+USER  MOD Single : B 118 GLN     :      amide:sc=    0.64  X(o=0.64,f=0.83)
+USER  MOD Single : B 119 HIS     :     no HE2:sc=    0.91  K(o=0.91,f=-1.6)
+USER  MOD Single : B 128 SER OG  :   rot -104:sc=   0.249
+USER  MOD Single : B 138 HIS     :     no HD1:sc=  -0.628  K(o=-0.63,f=-6!)
+USER  MOD Single : B 143 CYS SG  :   rot   88:sc=       0
+USER  MOD Single : B 149 THR OG1 :   rot  163:sc=   0.314
+USER  MOD Single : B 150 ASN     :      amide:sc=    0.57  K(o=0.57,f=-1.3!)
+USER  MOD Single : B 152 TYR OH  :   rot  180:sc=       0
+USER  MOD Single : B 158 LYS NZ  :NH3+    180:sc=       0   (180deg=0)
+USER  MOD Single : B 159 ASN     :      amide:sc= -0.0631  X(o=-0.063,f=0)
+USER  MOD Single : B 161 TYR OH  :   rot    1:sc=    3.11
+USER  MOD Single : B 163 LYS NZ  :NH3+    180:sc=       0   (180deg=0)
+USER  MOD Single : B 166 SER OG  :   rot  -29:sc=    0.23
+USER  MOD Single : B 167 SER OG  :   rot  -87:sc=    2.17
+USER  MOD -----------------------------------------------------------------

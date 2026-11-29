@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026-11-29 — MAC1BMC2: Mac1 from merged data and the sequence
+
+A new kind of target: no deposited model as the input. The SARS-CoV-2 Nsp3 macrodomain (Mac1) from the merged
+room-temperature data of CHESS 2025-11-05 (prism-science/diffuse-processing-mac1-east-west, dataset MAC1BMC2) and the
+sequence: a Boltz-2 prediction, Phaser, a ModelCraft rebuild, then the harness (a six-conformer Sampleworks build and
+17 judged steps). Released step S0019 of line `Ta67568_b2o_rev_mask_w256`: R-free 0.1048, R-work 0.0773, clashscore
+0.2, R-vault 0.1071 (the operator's read of 2026-11-29). The deposited 7KQO was fetched only after the vault read: CA
+RMSD 0.37 / 0.34 Å; refined the same way on these data, R-free 0.1144. The card lists the caveats (two final checks fail
+narrowly; the harness branch had local changes). The README gains a section for targets built from merged data.
+
 ## 2026-11-02 — four targets refreshed with the model in force; the vault read of 2026-10-22 on every card
 
 8C5N, 7KR0, 7R2H and 3TC7 are the models in force on their current lines on 2026-11-02 (the parent agent's choice;

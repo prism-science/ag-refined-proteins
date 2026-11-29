@@ -1,0 +1,61 @@
+Starting phenix.clashscore
+on Sun Nov 29 04:05:27 2026 by root
+===============================================================================
+
+Processing files:
+-------------------------------------------------------------------------------
+
+  Found model, /home/dev/workspace/release/MAC1BMC2/model/MAC1BMC2_S0001.pdb
+
+Processing PHIL parameters:
+-------------------------------------------------------------------------------
+
+  Adding command-line PHIL:
+  -------------------------
+    keep_hydrogens=True
+
+Final processed PHIL parameters:
+-------------------------------------------------------------------------------
+  data_manager {
+    model {
+      file = "/home/dev/workspace/release/MAC1BMC2/model/MAC1BMC2_S0001.pdb"
+    }
+    default_model = "/home/dev/workspace/release/MAC1BMC2/model/MAC1BMC2_S0001.pdb"
+  }
+  keep_hydrogens = True
+
+
+Starting job
+===============================================================================
+
+Using electron cloud x-H distances and vdW radii
+
+No H/D atoms detected - forcing hydrogen addition!
+
+
+Adding H/D atoms with reduce...
+
+Bad Clashes >= 0.4 Angstrom:
+ B 121  VAL  O    B 122  LEU HD23 :0.949
+ B 121  VAL  C    B 122  LEU HD23 :0.899
+ B 119  HIS  CB   B 122  LEU HD21 :0.815
+ B 119  HIS  HB2  B 122  LEU HD21 :0.810
+ A   4  ASN  HB2  S1664  HOH O    :0.626
+ B 119  HIS  HB3  B 122  LEU HD21 :0.625
+ B  13  THR HG21  B 144  VAL HG13 :0.552
+ B  34  VAL  HB   B 122  LEU HD22 :0.540
+ B   9  TYR  HB3  B  17  TYR  HB3 :0.487
+ B 102  LYS  CG   B 102  LYS  O   :0.474
+ A 158  LYS  HE3  A 162  ASP  OD2 :0.464
+ B 141  ARG  NH1  S 654  HOH  O   :0.461
+ B  55  LYS  HE2  C  74  HOH  O   :0.457
+ A  24  VAL HG12  A  28  LYS  HE3 :0.453
+ B  25  GLU  HG3  S1727  HOH O    :0.438
+ B 102  LYS  HG2  B 104  GLU  HG3 :0.427
+ A   9  TYR  HB3  A  17  TYR  HB3 :0.420
+clashscore = 3.35
+
+===============================================================================
+Job complete
+usr+sys time: 10.13 seconds
+wall clock time: 11.94 seconds

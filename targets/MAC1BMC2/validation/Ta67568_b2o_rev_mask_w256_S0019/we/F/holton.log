@@ -1,0 +1,35 @@
+outprefix = /home/dev/as/validate/Ta67568_b2o_rev_mask_w256_S0019/we/F/holton
+tempfile = /home/dev/as/validate/Ta67568_b2o_rev_mask_w256_S0019/we/F/tmp_
+using R/Rfree from /home/dev/as/validate/Ta67568_b2o_rev_mask_w256_S0019/we/F/for_holton.pdb
+ramalyze
+rotalyze
+omegalyze
+cbetadev
+molprobity
+geometry
+0.300501 2572    avg_bond    
+0.486566 53 avg_nonbond 
+-0.325737 86328 avg_full_nonbond 
+0.970918 1   avg_clash   
+0.391211 3495   avg_angle   
+1.20056 1531 avg_torsion  
+0.180411 414  avg_chiral    
+0.0715554 2872   avg_plane   
+3.44365 333   avg_omega   
+1.39557 277    avg_rota
+0.651426 164    avg_rama    
+1.99109 309      avg_CBdev
+24.2 0.098 1.432 1.530 0.02 | CB_169 CG_169     bond
+1.64818 0.389 2.231 2.620 1 | HA_121 O_150  nonbond
+1.97092 1x 0.970918 2.594 3 0.406 | A 113 TYR CZ | A 143 CYS HB2    clash
+18.9 7.44 113.14 120.58 1.71 | C_167 N_168 CA_168    angle
+31.2 -27.94 -152.06 -180.00 5 | CA_167 C_167 N_168 CA_168  torsion
+5.12 -0.45 -2.14 -2.59 0.2 | CG_169 CB_169 CD1_169 CD2_169   chiral
+12.6025 0.071 -0.071 0 0.02 | C_2    plane
+44.8033 167 0 omega= -152.06    omega
+3.90427 57 A 121 VAL:0.52:-164.11:130.30:Allowed:Isoleucine or valine 0.9948     rama
+99 122 A 122 LEU:1.00:0.0:335.2:75.0:::OUTLIER:OUTLIER 1     rota
+23.2324 144 for_holton : :val: A: 144 : 0.241: -29.26: 1.00: :       CBdev
+weighted energy (wE): 83.9311
+0.9 0.2 1.64818 24.2 18.9 31.2 5.12 12.6025 332.06 3.90427 99 23.2324     0.486566 0.300501 0.391211 1.20056 0.180411 0.0715554 3.44365 0.651426 1.39557 1.99109   /home/dev/as/validate/Ta67568_b2o_rev_mask_w256_S0019/we/F/holton
+102.079 83.9311 7.75 10.52 n/d n/d n/d 0 0.9 0.2 1.64818 24.2 18.9 31.2 5.12 12.6025 332.06 3.90427 99 23.2324 0.486566 0.300501 0.391211 1.20056 0.180411 0.0715554 3.44365 0.651426 1.39557 1.99109 /home/dev/as/validate/Ta67568_b2o_rev_mask_w256_S0019/we/F/holton  n/d n/d 

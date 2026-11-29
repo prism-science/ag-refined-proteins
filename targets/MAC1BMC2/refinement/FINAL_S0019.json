@@ -1,0 +1,18 @@
+{
+ "gap": 0.027499157729355447,
+ "model": "/home/dev/runs/hr/Ta67568_b2o_rev_mask_w256/trajectory/S0019/model.pdb",
+ "n_vault": 2000,
+ "n_vault_dropped": 0,
+ "r_free": 0.10483725201262571,
+ "r_free_independent": 0.10451244962873234,
+ "r_vault": 0.10708341496654589,
+ "r_work": 0.07733809428327026,
+ "r_work_independent": 0.07829167498050342,
+ "reason": "operator 2026-11-28: final vault read, CHESS 2025-11-05 (S0019)",
+ "sha256": "5addfca28d11ca8d7125bd05356ebe8315492d4387ee0989376bd315f294f233",
+ "sigma_r_free": 0.0001066811842465341,
+ "step": "S0019",
+ "utc": "2026-11-29T02:29:09Z",
+ "vault_data": "intensities, French-Wilson",
+ "who": "?"
+}

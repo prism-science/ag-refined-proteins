@@ -1,0 +1,54 @@
+Starting phenix.clashscore
+on Wed Nov 25 12:20:23 2026 by root
+===============================================================================
+
+Processing files:
+-------------------------------------------------------------------------------
+
+  Found model, conf_B.pdb
+
+Processing PHIL parameters:
+-------------------------------------------------------------------------------
+
+  Adding command-line PHIL:
+  -------------------------
+    keep_hydrogens=False
+    nuclear=False
+
+Final processed PHIL parameters:
+-------------------------------------------------------------------------------
+  data_manager {
+    model {
+      file = "conf_B.pdb"
+    }
+    default_model = "conf_B.pdb"
+  }
+
+
+Starting job
+===============================================================================
+
+Using electron cloud x-H distances and vdW radii
+
+Adding H/D atoms with reduce...
+
+Bad Clashes >= 0.4 Angstrom:
+ A  16  VAL HG13  A 151  VAL  CG1 :0.558
+ A  16  VAL HG13  A 151  VAL HG13 :0.495
+ B  13  THR HG21  B 144  VAL HG13 :0.460
+ B 124  ALA  HB3  B 153  LEU HD23 :0.445
+ B   9  TYR  HB3  B  17  TYR  HB3 :0.444
+ B  18  ILE HD11  B 155  VAL HG21 :0.442
+ A 100  VAL HG21  A 134  ALA  HB2 :0.441
+ A 128  SER  O    A 134  ALA  HB3 :0.437
+ B   6  PHE  CE1  B  30  VAL HG11 :0.432
+ B 128  SER  O    B 134  ALA  HB3 :0.412
+ B  75  LEU HD21  B  80  SER  C   :0.406
+ B  16  VAL HG11  B 144  VAL HG22 :0.402
+ A  38  ALA  HB1  A 132  PHE  CZ  :0.400
+clashscore = 2.56
+
+===============================================================================
+Job complete
+usr+sys time: 9.65 seconds
+wall clock time: 11.52 seconds

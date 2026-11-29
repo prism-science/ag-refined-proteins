@@ -1,0 +1,194 @@
+{
+ "cc_half": null,
+ "completeness_pct": null,
+ "created": "2026-11-22T18:53:24Z",
+ "d_min": 1.1000032355010805,
+ "data_mtz_sha256": "99c5ed1c7129e0868ef61791262135acdc817c462cf70dabe5aa4a31b18d3d53",
+ "deposited_r_free": null,
+ "deposited_r_work": null,
+ "flags_mtz_sha256": "1d5f385ef07ce81796881f0a0fda1fbfa20d74b7b27f60eddf61acf4dffc1bd9",
+ "gap_max": 0.03,
+ "gap_s0001": 0.003915332363676971,
+ "handle": "Ta67568",
+ "i_over_sigma": null,
+ "n_free": 6119,
+ "n_vault": 2000,
+ "n_work": 114640,
+ "noise_floor": {
+  "mean_r_free": 0.16742867302148157,
+  "measured_from": "S0001",
+  "median_seed": 3,
+  "n_seeds": 3,
+  "pending": "noise_floor_S0001",
+  "recipe": "common",
+  "seeds": [
+   {
+    "gap": 0.00551673624071472,
+    "r_free": 0.16751708639666607,
+    "r_work": 0.16200035015595135,
+    "seed": 1,
+    "sha256": "bff2b91bb9edd889ef1abc9c87618b8ce79ba6c9aa09ab68febfb0fe0abfd807"
+   },
+   {
+    "gap": 0.005634519564658574,
+    "r_free": 0.16731018187125676,
+    "r_work": 0.1616756623065982,
+    "seed": 2,
+    "sha256": "66f4d37be4522b98f88c92c8215b923e885ff65a3f045d497d1bb76e483444db"
+   },
+   {
+    "gap": 0.005675301884498274,
+    "r_free": 0.16745875079652184,
+    "r_work": 0.16178344891202356,
+    "seed": 3,
+    "sha256": "3a2e9c337b364b7b4743d2fd6926f162eba3791f077f2695074e4db41a82b78f"
+   }
+  ],
+  "sigma_gap": 8.233991781963275e-05,
+  "sigma_r_free": 0.0001066811842465341,
+  "sigma_r_work": 0.00016537145130691275,
+  "utc": "2026-11-22T19:25:18Z"
+ },
+ "noise_floor_history": [
+  {
+   "mean_r_free": 0.16692604282835566,
+   "median_seed": 1,
+   "n_seeds": 3,
+   "seeds": [
+    {
+     "gap": 0.003915332363676971,
+     "r_free": 0.16681578911750933,
+     "r_work": 0.16290045675383236,
+     "seed": 1,
+     "sha256": "cfe20ccc97458434eae6493d1979422efe3f8f26ccf16eb05c0005d2f379c75a"
+    },
+    {
+     "gap": 0.005225315553188642,
+     "r_free": 0.16736506674311313,
+     "r_work": 0.1621397511899245,
+     "seed": 2,
+     "sha256": "af618e2df1eaed29e4e73d4f35e52b021b3f366d3e7ee3afc32ac57df4993049"
+    },
+    {
+     "gap": 0.00402277387945843,
+     "r_free": 0.1665972726244445,
+     "r_work": 0.16257449874498606,
+     "seed": 3,
+     "sha256": "59249022185ec222a2ff735b7bd6dca074dfbdfa9d52391d4ad0d63ef7604ef2"
+    }
+   ],
+   "sigma_gap": 0.0007272901888946446,
+   "sigma_r_free": 0.0003955930519259396,
+   "sigma_r_work": 0.0003816470915919218
+  }
+ ],
+ "phenix_version": "Version: 2.1; Release tag: 6048",
+ "r_meas": null,
+ "r_merge": null,
+ "r_pim": null,
+ "redundancy": null,
+ "stages": {
+  "fetch": {
+   "model": "/home/dev/runs/hr/Ta67568/vault/_source/MAC1BMC2.cif",
+   "model_sha256": "6272b50bfab0406e2a82fc5ab36e05799739692bbc08e31d48150186d72505e1",
+   "sf": "/home/dev/runs/hr/Ta67568/vault/_source/MAC1BMC2-sf.cif",
+   "sf_sha256": "adec0c0d074c9bd8b433484fd05ac06e5b00385b8d83c3907b766f9a0cf9eed6",
+   "utc": "2026-11-22T18:53:24Z"
+  },
+  "floor": {
+   "utc": "2026-11-22T19:25:18Z"
+  },
+  "prep": {
+   "d_min": 1.1000032355010805,
+   "n_free": 6119,
+   "n_vault": 2000,
+   "utc": "2026-11-22T18:53:29Z"
+  },
+  "s0000": {
+   "utc": "2026-11-22T18:54:57Z"
+  },
+  "s0001": {
+   "utc": "2026-11-22T19:13:12Z"
+  }
+ },
+ "standing": {
+  "by": "referee",
+  "mask": true,
+  "nonbonded_weight": 512,
+  "occupancies": "none",
+  "since": "S0017",
+  "utc": "2026-11-25T07:10:38Z"
+ },
+ "standing_history": [
+  {
+   "nonbonded_weight": 128.0,
+   "since": "S0006",
+   "utc": "2026-11-23T08:43:16Z"
+  },
+  {
+   "nonbonded_weight": 128.0,
+   "occupancies": "none",
+   "since": "S0007",
+   "utc": "2026-11-23T11:38:43Z"
+  },
+  {
+   "by": "referee",
+   "mask": true,
+   "nonbonded_weight": 128.0,
+   "occupancies": "none",
+   "since": "S0010",
+   "utc": "2026-11-23T18:50:29Z"
+  },
+  {
+   "by": "referee",
+   "mask": true,
+   "nonbonded_weight": 256,
+   "occupancies": "none",
+   "since": "S0012",
+   "utc": "2026-11-24T02:04:02Z"
+  },
+  {
+   "by": "referee",
+   "mask": true,
+   "nonbonded_weight": 512,
+   "occupancies": "none",
+   "since": "S0017",
+   "utc": "2026-11-25T07:10:38Z"
+  }
+ ],
+ "steps": {
+  "S0000": {
+   "label": "deposited",
+   "utc": "2026-11-22T18:53:29Z"
+  },
+  "S0001": {
+   "label": "first_refinement",
+   "utc": "2026-11-22T19:10:19Z"
+  }
+ },
+ "vault_reads": [
+  {
+   "gap": 0.027499157729355447,
+   "model": "/home/dev/runs/hr/Ta67568_b2o_rev_mask_w256/trajectory/S0019/model.pdb",
+   "n_vault": 2000,
+   "n_vault_dropped": 0,
+   "r_free": 0.10483725201262571,
+   "r_free_independent": 0.10451244962873234,
+   "r_vault": 0.10708341496654589,
+   "r_work": 0.07733809428327026,
+   "r_work_independent": 0.07829167498050342,
+   "reason": "operator 2026-11-28: final vault read, CHESS 2025-11-05 (S0019)",
+   "sha256": "5addfca28d11ca8d7125bd05356ebe8315492d4387ee0989376bd315f294f233",
+   "sigma_r_free": 0.0001066811842465341,
+   "step": "S0019",
+   "utc": "2026-11-29T02:29:09Z",
+   "vault_data": "intensities, French-Wilson",
+   "who": "?"
+  }
+ ],
+ "vault_sealed": {
+  "pubkey_sha256": "b07e0cb5edb19a02a2e15e782864311394930faf09ef21913782613345096bf5",
+  "sealed_tar_enc_sha256": "89a94bed52231ed347e06f089199b9139964df2249026da85af1ada96d99840b",
+  "utc": "2026-11-22T18:53:29Z"
+ }
+}

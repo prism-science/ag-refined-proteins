@@ -1,0 +1,46 @@
+Data: --------------------------------------------------------------------------
+  Miller array info: /home/dev/runs/hr/Ta67568_b2o_rev_mask_w256/prep/data_flags.mtz:IMEAN,SIGIMEAN,systematic_absences_eliminated
+  Observation type: xray.amplitude
+  Type of data: double, size=120759
+  Type of sigmas: double, size=120759
+  Number of Miller indices: 120759
+  Anomalous flag: False
+  Unit cell: (88.434, 88.434, 39.957, 90, 90, 90)
+  Space group: P 43 (No. 78)
+  Systematic absences: 0
+  Centric reflections: 4835
+  Resolution range: 88.434 1.1
+  Completeness in resolution range: 0.962361
+  Completeness with d_max=infinity: 0.962361
+  Wavelength: 1.0000
+R-free-flags: ------------------------------------------------------------------
+  flag value: 0
+Model vs Data: -----------------------------------------------------------------
+   Resolution    Compl Nwork Nfree R_work    <Fobs>  <Fmodel> kiso   kani kmask
+ 44.217-12.519   96.00    91     5 0.3386   419.935   311.022 0.405 0.997 0.279
+ 12.506-9.826    97.00    92     5 0.2039   568.101   508.580 0.677 0.999 0.210
+  9.821-7.713    97.16   193    12 0.2378   471.952   444.402 0.848 1.001 0.140
+  7.684-6.058    99.27   388    19 0.1802   410.475   403.897 0.972 1.002 0.080
+  6.055-4.758    98.57   786    43 0.1215   448.966   443.042 1.004 1.002 0.050
+  4.754-3.734    98.17  1574    87 0.0905   522.186   514.774 1.117 1.002 0.050
+  3.731-2.932    98.34  3264   169 0.0862   402.674   399.202 1.233 1.002 0.050
+  2.932-2.303    98.39  6674   354 0.0800   254.278   253.424 1.265 1.002 0.000
+  2.303-1.808    98.46 13644   737 0.0588   163.426   163.183 1.326 1.002 0.000
+  1.808-1.420    98.32 28057  1500 0.0533    70.180    70.439 1.327 1.000 0.000
+  1.420-1.100    94.37 59871  3188 0.0769    30.246    30.329 1.247 0.995 0.000
+
+  r_work: 0.0775
+  r_free: 0.1052
+
+  Number of F-obs outliers: 6
+Information extracted from PDB file header: ------------------------------------
+  program_name    : None
+  year            : None
+  r_work          : None
+  r_free          : None
+  high_resolution : None
+  low_resolution  : None
+  sigma_cutoff    : None
+  matthews_coeff  : None
+  solvent_cont    : None
+  exptl_method    : 

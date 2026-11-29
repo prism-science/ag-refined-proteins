@@ -1,0 +1,523 @@
+
+**Starting phenix.molprobity **
+
+
+============================== Collecting inputs ==============================
+
+
+                   ----------Processing PDB file(s)----------                  
+
+
+  Symmetric amino acids flipped. Time to flip 2 residue(s): 0.00s
+
+  Monomer Library directory:
+    "/programs/x86_64-linux/phenix/2.1-6048/lib/python3.9/site-packages/chem_data/mon_lib"
+  Total number of atoms: 5429
+  Number of models: 1
+  Model: ""
+    Number of chains: 3
+    Chain: "B"
+      Number of atoms: 2564
+      Number of conformers: 1
+      Conformer: ""
+        Number of residues, atoms: 169, 2564
+          Classifications: {'peptide': 169}
+          Modifications used: {'NH3': 1}
+          Link IDs: {'PTRANS': 5, 'TRANS': 163}
+    Chain: "A"
+      Number of atoms: 2501
+      Number of conformers: 1
+      Conformer: ""
+        Number of residues, atoms: 166, 2501
+          Classifications: {'peptide': 166}
+          Link IDs: {'PTRANS': 5, 'TRANS': 160}
+          Unresolved non-hydrogen bonds: 5
+          Unresolved non-hydrogen angles: 5
+          Unresolved non-hydrogen dihedrals: 5
+    Chain: "z"
+      Number of atoms: 364
+      Number of conformers: 1
+      Conformer: ""
+        Number of residues, atoms: 364, 364
+          Classifications: {'water': 364}
+          Link IDs: {None: 363}
+  Time building chain proxies: 0.51, per 1000 atoms: 0.09
+  Number of scatterers: 5429
+  At special positions: 0
+  Unit cell: (88.434, 88.434, 39.957, 90, 90, 90)
+  Space group: P 43 (No. 78)
+  Number of sites at special positions: 0
+  Number of scattering types: 5
+    Type Number    sf(0)
+     S       9     16.00
+     O     843      8.00
+     N     434      7.00
+     C    1606      6.00
+     H    2537      1.00
+    sf(0) = scattering factor at diffraction angle 0.
+
+  Number of disulfides: simple=0, symmetry=0
+  Custom bonds:
+    Warning: Ignoring bond with distance_ideal = None:
+      atom_selection_1 = None
+      atom_selection_2 = None
+    Total number of added/changed bonds: 0
+  Custom angles:
+    Warning: Ignoring angle with angle_ideal = None:
+      atom_selection_1 = None
+      atom_selection_2 = None
+      atom_selection_3 = None
+    Total number of new custom angles: 0
+    Total number of changed angles: 0
+  Custom dihedrals:
+    Warning: Ignoring dihedral with angle_ideal = None:
+      atom_selection_1 = None
+      atom_selection_2 = None
+      atom_selection_3 = None
+      atom_selection_4 = None
+    Total number of custom dihedrals: 0
+  Custom planarities:
+    Warning: Ignoring planarity with with sigma <= 0:
+    Total number of custom planarities: 0
+  Custom parallelities:
+    Warning: Ignoring parallelity with empty atom selection.
+    Total number of custom parallelities: 0
+  Custom bonds:
+    Warning: Ignoring bond with distance_ideal = None:
+      atom_selection_1 = None
+      atom_selection_2 = None
+    Total number of added/changed bonds: 0
+  Custom angles:
+    Warning: Ignoring angle with angle_ideal = None:
+      atom_selection_1 = None
+      atom_selection_2 = None
+      atom_selection_3 = None
+    Total number of new custom angles: 0
+    Total number of changed angles: 0
+  Custom dihedrals:
+    Warning: Ignoring dihedral with angle_ideal = None:
+      atom_selection_1 = None
+      atom_selection_2 = None
+      atom_selection_3 = None
+      atom_selection_4 = None
+    Total number of custom dihedrals: 0
+  Custom planarities:
+    Warning: Ignoring planarity with with sigma <= 0:
+    Total number of custom planarities: 0
+  Custom parallelities:
+    Warning: Ignoring parallelity with empty atom selection.
+    Total number of custom parallelities: 0
+
+  Automatic linking
+    Parameters for automatic linking
+      Linking & cutoffs
+        Metal                : Auto  - 3.00
+        Amino acid           : True  - 1.90
+        Carbohydrate         : True  - 1.99
+        Ligands              : True  - 1.99
+        Small molecules      : False - 1.98
+        Amino acid - RNA/DNA : False
+      
+  Number of custom bonds: simple=0, symmetry=0
+  Time building additional restraints: 0.18
+  Adding C-beta torsion restraints...
+  Number of C-beta restraints generated:  618
+
+  Time building geometry restraints manager: 0.26 seconds
+
+  NOTE: a complete listing of the restraints can be obtained by requesting
+        output of .geo file.
+
+  Histogram of bond lengths:
+        0.84 -     1.03: 2531
+        1.03 -     1.23: 64
+        1.23 -     1.42: 994
+        1.42 -     1.62: 1508
+        1.62 -     1.81: 12
+  Bond restraints: 5109
+  Sorted by residual:
+  bond pdb=" CB  LEU B 169 "
+       pdb=" CG  LEU B 169 "
+    ideal  model  delta    sigma   weight residual
+    1.530  1.432  0.098 2.00e-02 2.50e+03 2.42e+01
+  bond pdb=" C   LEU B 169 "
+       pdb=" O   LEU B 169 "
+    ideal  model  delta    sigma   weight residual
+    1.231  1.140  0.091 2.00e-02 2.50e+03 2.07e+01
+  bond pdb=" C   MET B   2 "
+       pdb=" N   VAL B   3 "
+    ideal  model  delta    sigma   weight residual
+    1.329  1.271  0.058 1.40e-02 5.10e+03 1.73e+01
+  bond pdb=" CG  LEU B 169 "
+       pdb=" CD1 LEU B 169 "
+    ideal  model  delta    sigma   weight residual
+    1.521  1.424  0.097 3.30e-02 9.18e+02 8.57e+00
+  bond pdb=" C   PHE B 168 "
+       pdb=" N   LEU B 169 "
+    ideal  model  delta    sigma   weight residual
+    1.329  1.289  0.040 1.40e-02 5.10e+03 8.15e+00
+  ... (remaining 5104 not shown)
+
+  Histogram of bond angle deviations from ideal:
+        0.00 -     2.28: 8698
+        2.28 -     4.55: 526
+        4.55 -     6.83: 29
+        6.83 -     9.10: 3
+        9.10 -    11.38: 1
+  Bond angle restraints: 9257
+  Sorted by residual:
+  angle pdb=" C   SER B 167 "
+        pdb=" N   PHE B 168 "
+        pdb=" CA  PHE B 168 "
+      ideal   model   delta    sigma   weight residual
+     121.70  113.14    8.56 1.80e+00 3.09e-01 2.26e+01
+  angle pdb=" N   VAL A 144 "
+        pdb=" CA  VAL A 144 "
+        pdb=" CB  VAL A 144 "
+      ideal   model   delta    sigma   weight residual
+     111.50  103.81    7.69 1.70e+00 3.46e-01 2.05e+01
+  angle pdb=" C   HIS A  86 "
+        pdb=" CA  HIS A  86 "
+        pdb=" CB  HIS A  86 "
+      ideal   model   delta    sigma   weight residual
+     110.10  116.71   -6.61 1.90e+00 2.77e-01 1.21e+01
+  angle pdb=" CA  PHE A 116 "
+        pdb=" CB  PHE A 116 "
+        pdb=" CG  PHE A 116 "
+      ideal   model   delta    sigma   weight residual
+     113.80  117.27   -3.47 1.00e+00 1.00e+00 1.21e+01
+  angle pdb=" CA  LEU B 169 "
+        pdb=" C   LEU B 169 "
+        pdb=" O   LEU B 169 "
+      ideal   model   delta    sigma   weight residual
+     120.80  115.07    5.73 1.70e+00 3.46e-01 1.13e+01
+  ... (remaining 9252 not shown)
+
+  Histogram of dihedral angle deviations from ideal:
+        0.00 -    17.27: 2141
+       17.27 -    34.54: 186
+       34.54 -    51.81: 47
+       51.81 -    69.08: 16
+       69.08 -    86.35: 7
+  Dihedral angle restraints: 2397
+    sinusoidal: 1290
+      harmonic: 1107
+  Sorted by residual:
+  dihedral pdb=" CA  SER B 167 "
+           pdb=" C   SER B 167 "
+           pdb=" N   PHE B 168 "
+           pdb=" CA  PHE B 168 "
+      ideal   model   delta  harmonic     sigma   weight residual
+    -180.00 -152.06  -27.94     0      5.00e+00 4.00e-02 3.12e+01
+  dihedral pdb=" CA  PRO B  74 "
+           pdb=" C   PRO B  74 "
+           pdb=" N   LEU B  75 "
+           pdb=" CA  LEU B  75 "
+      ideal   model   delta  harmonic     sigma   weight residual
+     180.00  159.08   20.92     0      5.00e+00 4.00e-02 1.75e+01
+  dihedral pdb=" CA  PHE A 132 "
+           pdb=" C   PHE A 132 "
+           pdb=" N   GLY A 133 "
+           pdb=" CA  GLY A 133 "
+      ideal   model   delta  harmonic     sigma   weight residual
+     180.00  159.62   20.38     0      5.00e+00 4.00e-02 1.66e+01
+  ... (remaining 2394 not shown)
+
+  Histogram of chiral volume deviations from ideal:
+       0.000 -    0.091: 316
+       0.091 -    0.181: 82
+       0.181 -    0.271: 13
+       0.271 -    0.362: 2
+       0.362 -    0.452: 1
+  Chirality restraints: 414
+  Sorted by residual:
+  chirality pdb=" CG  LEU B 169 "
+            pdb=" CB  LEU B 169 "
+            pdb=" CD1 LEU B 169 "
+            pdb=" CD2 LEU B 169 "
+    both_signs  ideal   model   delta    sigma   weight residual
+      False     -2.59   -2.14   -0.45 2.00e-01 2.50e+01 5.12e+00
+  chirality pdb=" CA  SER A 128 "
+            pdb=" N   SER A 128 "
+            pdb=" C   SER A 128 "
+            pdb=" CB  SER A 128 "
+    both_signs  ideal   model   delta    sigma   weight residual
+      False      2.51    2.20    0.32 2.00e-01 2.50e+01 2.48e+00
+  chirality pdb=" CB  VAL A 144 "
+            pdb=" CA  VAL A 144 "
+            pdb=" CG1 VAL A 144 "
+            pdb=" CG2 VAL A 144 "
+    both_signs  ideal   model   delta    sigma   weight residual
+      False     -2.63   -2.33   -0.30 2.00e-01 2.50e+01 2.29e+00
+  ... (remaining 411 not shown)
+
+  Planarity restraints: 769
+  Sorted by residual:
+                                 delta    sigma   weight rms_deltas residual
+  plane pdb=" CB  PHE B 168 "    0.034 2.00e-02 2.50e+03   3.59e-02 3.87e+01
+        pdb=" CG  PHE B 168 "   -0.006 2.00e-02 2.50e+03
+        pdb=" CD1 PHE B 168 "   -0.015 2.00e-02 2.50e+03
+        pdb=" CD2 PHE B 168 "    0.004 2.00e-02 2.50e+03
+        pdb=" CE1 PHE B 168 "   -0.005 2.00e-02 2.50e+03
+        pdb=" CE2 PHE B 168 "   -0.023 2.00e-02 2.50e+03
+        pdb=" CZ  PHE B 168 "    0.025 2.00e-02 2.50e+03
+        pdb=" HD1 PHE B 168 "   -0.027 2.00e-02 2.50e+03
+        pdb=" HD2 PHE B 168 "    0.027 2.00e-02 2.50e+03
+        pdb=" HE1 PHE B 168 "   -0.019 2.00e-02 2.50e+03
+        pdb=" HE2 PHE B 168 "   -0.071 2.00e-02 2.50e+03
+        pdb=" HZ  PHE B 168 "    0.077 2.00e-02 2.50e+03
+                                 delta    sigma   weight rms_deltas residual
+  plane pdb=" CA  MET B   2 "    0.020 2.00e-02 2.50e+03   4.13e-02 1.71e+01
+        pdb=" C   MET B   2 "   -0.071 2.00e-02 2.50e+03
+        pdb=" O   MET B   2 "    0.027 2.00e-02 2.50e+03
+        pdb=" N   VAL B   3 "    0.025 2.00e-02 2.50e+03
+                                 delta    sigma   weight rms_deltas residual
+  plane pdb=" CB  TYR A   9 "    0.041 2.00e-02 2.50e+03   2.13e-02 1.36e+01
+        pdb=" CG  TYR A   9 "   -0.016 2.00e-02 2.50e+03
+        pdb=" CD1 TYR A   9 "   -0.019 2.00e-02 2.50e+03
+        pdb=" CD2 TYR A   9 "   -0.003 2.00e-02 2.50e+03
+        pdb=" CE1 TYR A   9 "    0.010 2.00e-02 2.50e+03
+        pdb=" CE2 TYR A   9 "   -0.007 2.00e-02 2.50e+03
+        pdb=" CZ  TYR A   9 "    0.005 2.00e-02 2.50e+03
+        pdb=" OH  TYR A   9 "    0.008 2.00e-02 2.50e+03
+        pdb=" HD1 TYR A   9 "   -0.040 2.00e-02 2.50e+03
+        pdb=" HD2 TYR A   9 "    0.008 2.00e-02 2.50e+03
+        pdb=" HE1 TYR A   9 "    0.031 2.00e-02 2.50e+03
+        pdb=" HE2 TYR A   9 "   -0.017 2.00e-02 2.50e+03
+  ... (remaining 766 not shown)
+
+  Histogram of nonbonded interaction distances:
+        1.89 -     2.43: 3033
+        2.43 -     2.97: 13168
+        2.97 -     3.51: 15965
+        3.51 -     4.06: 22503
+        4.06 -     4.60: 31873
+  Nonbonded interactions: 86542
+  Sorted by model distance:
+  nonbonded pdb=" HZ2 LYS A 110 "
+            pdb=" HG1 THR A 146 "
+     model   vdw
+     1.886 2.100
+  nonbonded pdb="HH21 ARG B 148 "
+            pdb=" HG  SER A 111 "
+     model   vdw
+     1.898 2.100
+  nonbonded pdb=" HH  TYR A  17 "
+            pdb=" HZ2 LYS A  55 "
+     model   vdw sym.op.
+     1.916 2.100 y,-x+1,z+1/4
+  nonbonded pdb=" H   ARG A 148 "
+            pdb=" H   THR A 149 "
+     model   vdw
+     1.935 2.100
+  nonbonded pdb=" H   VAL A 144 "
+            pdb=" HB  VAL A 144 "
+     model   vdw
+     1.944 2.270
+  ... (remaining 86537 not shown)
+
+  NOTE: a complete listing of the restraints can be obtained by requesting
+        output of .geo file.
+
+End of input processing
+
+=============================== Model properties ==============================
+
+   Number of:
+     all atoms      : 5429
+     H or D atoms   : 2537
+     chains         : 3
+     a.a. residues  : 335
+     nucleotides    : 0
+     water          : 364
+     other (ligands): 0
+   Ligands: None
+
+============================= Geometry restraints =============================
+
+
+                        ----------Bond lengths----------                       
+
+  atoms                 ideal   model   delta   sigma   slack  residual   deviation
+   B 169  LEU  CB
+   B 169  LEU  CG          1.53     1.43     0.10  2.00e-02  2.42e+01   4.9*sigma
+   B 169  LEU  C
+   B 169  LEU  O           1.23     1.14     0.09  2.00e-02  2.07e+01   4.5*sigma
+   B   2  MET  C
+   B   3  VAL  N           1.33     1.27     0.06  1.40e-02  1.73e+01   4.2*sigma
+
+  Min. delta:    0.000 (Z=  0.000)
+  Max. delta:    0.098 (Z=  4.920)
+  Mean delta:    0.011 (Z=  0.480)
+
+                        ----------Bond angles----------                        
+
+  atoms                   ideal    model    delta   sigma  residual   deviation
+   B 167  SER  C
+   B 168  PHE  N
+   B 168  PHE  CA        121.70   113.14     8.56  1.80e+00  2.26e+01   4.8*sigma
+   A 144  VAL  N
+   A 144  VAL  CA
+   A 144  VAL  CB        111.50   103.81     7.69  1.70e+00  2.05e+01   4.5*sigma
+
+  Min. delta:    0.000 (Z=  0.000)
+  Max. delta:   11.380 (Z=  4.753)
+  Mean delta:    1.432 (Z=  0.701)
+
+                      ----------Dihedral angles----------                      
+
+  atoms                   ideal    model    delta   sigma  residual   deviation
+   B 167  SER  CA
+   B 167  SER  C
+   B 168  PHE  N
+   B 168  PHE  CA        180.00  -152.06   -27.94  5.00e+00  3.12e+01   5.6*sigma
+   B  74  PRO  CA
+   B  74  PRO  C
+   B  75  LEU  N
+   B  75  LEU  CA        180.00   159.08    20.92  5.00e+00  1.75e+01   4.2*sigma
+   A 132  PHE  CA
+   A 132  PHE  C
+   A 133  GLY  N
+   A 133  GLY  CA        180.00   159.62    20.38  5.00e+00  1.66e+01   4.1*sigma
+   B 132  PHE  CA
+   B 132  PHE  C
+   B 133  GLY  N
+   B 133  GLY  CA        180.00   159.64    20.36  5.00e+00  1.66e+01   4.1*sigma
+
+  Min. delta:    0.001 (Z=  0.000)
+  Max. delta:   86.353 (Z=  5.589)
+  Mean delta:   13.978 (Z=  1.171)
+
+                       ----------Chiral volumes----------                      
+
+  All restrained atoms within 4.0 sigma of ideal values.
+
+  Min. delta:    0.000
+  Max. delta:    0.452
+  Mean delta:    0.085
+
+                       ----------Planar groups----------                       
+
+  All restrained atoms within 4.0 sigma of ideal values.
+
+  Min. delta:    0.000
+  Max. delta:    0.061
+  Mean delta:    0.008
+
+============================= Hydrogen validation =============================
+
+
+                ----------H/D atoms in the input model----------               
+
+  Total number of hydrogen atoms : 2537
+  Total number of deuterium atoms: 0
+  Number of H atoms (protein)    : 2537
+  Number of D atoms (protein)    : 0
+  Number of H atoms (water)      : 0
+  Number of D atoms (water)      : 0
+  Number of H atoms (other)      : 0
+  Number of D atoms (other)      : 0
+
+                      ----------Water molecules----------                      
+
+  Number of water                            : 364
+  Number of water with 0 H (or D)            : 364
+  Number of water with 1 H (or D)            : 0
+  Number of water with 2 H (or D)            : 0
+  Number of water in alternative conformation: 0
+  Number of water without oxygen atom        : 0
+
+                    ----------MISSING H or D atoms----------                   
+
+  MET B   2  conformer  : H 
+  SER B   5  conformer  : H 
+  HIS B  45  conformer  : HD1 
+  HIS B  86  conformer  : HD1 
+  HIS B  91  conformer  : HD1 
+  HIS B  94  conformer  : HD1 
+  HIS B 119  conformer  : HD1 
+  HIS B 138  conformer  : HD1 
+  LEU B 140  conformer  : H 
+  VAL B 144  conformer  : H 
+  ASN A   4  conformer  : H 
+  SER A   5  conformer  : HB2, HG, HB3 
+  LYS A  31  conformer  : HB2, HG2, HD2, HE2, HZ1, HZ2, HZ3, HB3, HG3, HD3, HE3 
+  HIS A  45  conformer  : HD1 
+  SER A  65  conformer  : H 
+  HIS A  86  conformer  : HD1 
+  HIS A  91  conformer  : HD1 
+  HIS A  94  conformer  : HD1 
+  HIS A 119  conformer  : HD1 
+  HIS A 138  conformer  : HD1 
+
+============================ Molprobity validation ============================
+
+
+  Geometry Restraints Library: GeoStd + Monomer Library
+  Deviations from Ideal Values - rmsd, rmsZ for bonds and angles.
+    Bond      :  0.008   0.098   5109  Z= 0.341
+    Angle     :  1.108  11.380   9257  Z= 0.486
+    Chirality :  0.085   0.452    414
+    Planarity :  0.006   0.045    769
+    Dihedral  : 14.211  86.353   1779
+    Min Nonbonded Distance : 1.886
+  
+  Molprobity Statistics.
+    All-atom Clashscore : 0.20
+    Ramachandran Plot:
+      Outliers :  0.00 %
+      Allowed  :  4.23 %
+      Favored  : 95.77 %
+    Rotamer:
+      Outliers :  1.08 %
+      Allowed  :  2.53 %
+      Favored  : 96.39 %
+    Cbeta Deviations :  0.00 %
+    Peptide Plane:
+      Cis-proline     : 0.00 %
+      Cis-general     : 0.00 %
+      Twisted Proline : 0.00 %
+      Twisted General : 0.00 %
+  
+  Rama-Z values with (uncertainties):
+  Interpretation: poor |Rama-Z| > 3; suspicious 2 < |Rama-Z| < 3; good |Rama-Z| < 2.
+  Scores below are scaled independently, so they are not related in a simple way.
+    whole: -2.73 (0.39), residues: 331
+    helix: -1.49 (0.37), residues: 130
+    sheet: -2.31 (0.52), residues: 69
+    loop : -1.59 (0.48), residues: 132
+  
+  Max deviation from planes:
+     Type  MaxDev  MeanDev LineInFile
+   ARG   0.047   0.015   ARG B 148 
+   TYR   0.041   0.009   TYR A   9 
+   PHE   0.049   0.009   PHE B 168 
+   HIS   0.018   0.005   HIS B 138 
+  
+
+
+  Max deviation from planes (no H):
+     Type  MaxDev  MeanDev LineInFile
+   ARG   0.012   0.004   ARG A 141 
+   TYR   0.031   0.007   TYR A   9 
+   PHE   0.032   0.006   PHE B 168 
+   HIS   0.018   0.005   HIS B 138 
+  
+  Details of bonding type rmsd
+    covalent geometry    : bond        0.00779 ( 5109)
+    covalent geometry    : angle       1.10757 ( 9257)
+
+=================================== Summary ===================================
+
+  Ramachandran outliers =   0.00 %
+                favored =  95.77 %
+  Rotamer outliers      =   1.08 %
+  C-beta deviations     =     0
+  Clashscore            =   0.20
+  RMS(bonds)            =   0.0078
+  RMS(angles)           =   1.11
+  MolProbity score      =   0.90
+  Refinement program    = PHENIX
+
+Results written to molprobity.out
+Wrote script for Coot: molprobity_coot.py

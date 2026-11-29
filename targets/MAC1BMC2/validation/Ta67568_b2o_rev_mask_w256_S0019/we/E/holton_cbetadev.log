@@ -1,0 +1,311 @@
+pdb:alt:res:chainID:resnum:dev:dihedralNABB:Occ:ALT:
+for_holton : :ser: B:   1 :  0.102: 103.81:   1.00: :
+for_holton : :met: B:   2 :  0.117: 114.77:   1.00: :
+for_holton : :val: B:   3 :  0.075: -84.08:   1.00: :
+for_holton : :asn: B:   4 :  0.110:-104.64:   1.00: :
+for_holton : :ser: B:   5 :  0.030: -16.58:   1.00: :
+for_holton : :phe: B:   6 :  0.042:  77.60:   1.00: :
+for_holton : :ser: B:   7 :  0.034:-164.54:   1.00: :
+for_holton : :tyr: B:   9 :  0.024: -76.11:   1.00: :
+for_holton : :leu: B:  10 :  0.105:  66.14:   1.00: :
+for_holton : :lys: B:  11 :  0.084:  63.73:   1.00: :
+for_holton : :leu: B:  12 :  0.034: -95.81:   1.00: :
+for_holton : :thr: B:  13 :  0.065: -26.29:   1.00: :
+for_holton : :asp: B:  14 :  0.043: 140.04:   1.00: :
+for_holton : :asn: B:  15 :  0.018: 132.20:   1.00: :
+for_holton : :val: B:  16 :  0.012:-148.77:   1.00: :
+for_holton : :tyr: B:  17 :  0.062:  48.17:   1.00: :
+for_holton : :ile: B:  18 :  0.081: -79.89:   1.00: :
+for_holton : :lys: B:  19 :  0.029: 124.71:   1.00: :
+for_holton : :asn: B:  20 :  0.153:  34.11:   1.00: :
+for_holton : :ala: B:  21 :  0.023:  80.05:   1.00: :
+for_holton : :asp: B:  22 :  0.150:  29.47:   1.00: :
+for_holton : :ile: B:  23 :  0.106: -83.15:   1.00: :
+for_holton : :val: B:  24 :  0.115: -83.94:   1.00: :
+for_holton : :glu: B:  25 :  0.068: 124.87:   1.00: :
+for_holton : :glu: B:  26 :  0.013:-171.14:   1.00: :
+for_holton : :ala: B:  27 :  0.047:  55.50:   1.00: :
+for_holton : :lys: B:  28 :  0.024: -63.35:   1.00: :
+for_holton : :lys: B:  29 :  0.080:  79.07:   1.00: :
+for_holton : :val: B:  30 :  0.098:  23.80:   1.00: :
+for_holton : :lys: B:  31 :  0.099: -77.33:   1.00: :
+for_holton : :pro: B:  32 :  0.070:  78.41:   1.00: :
+for_holton : :thr: B:  33 :  0.016: -82.31:   1.00: :
+for_holton : :val: B:  34 :  0.021: -97.28:   1.00: :
+for_holton : :val: B:  35 :  0.050: -86.45:   1.00: :
+for_holton : :val: B:  36 :  0.046:  -2.85:   1.00: :
+for_holton : :asn: B:  37 :  0.043:-175.27:   1.00: :
+for_holton : :ala: B:  38 :  0.043: -40.58:   1.00: :
+for_holton : :ala: B:  39 :  0.044: -10.03:   1.00: :
+for_holton : :asn: B:  40 :  0.090:-104.78:   1.00: :
+for_holton : :val: B:  41 :  0.108: -99.98:   1.00: :
+for_holton : :tyr: B:  42 :  0.016:-105.92:   1.00: :
+for_holton : :leu: B:  43 :  0.160:-135.54:   1.00: :
+for_holton : :lys: B:  44 :  0.040:  -5.98:   1.00: :
+for_holton : :his: B:  45 :  0.073: -99.05:   1.00: :
+for_holton : :val: B:  49 :  0.046: -41.58:   1.00: :
+for_holton : :ala: B:  50 :  0.019: 125.50:   1.00: :
+for_holton : :ala: B:  52 :  0.047:  -1.00:   1.00: :
+for_holton : :leu: B:  53 :  0.021: 123.15:   1.00: :
+for_holton : :asn: B:  54 :  0.020:-123.20:   1.00: :
+for_holton : :lys: B:  55 :  0.023: -27.76:   1.00: :
+for_holton : :ala: B:  56 :  0.040:  12.60:   1.00: :
+for_holton : :thr: B:  57 :  0.048:-134.03:   1.00: :
+for_holton : :asn: B:  58 :  0.120:-121.72:   1.00: :
+for_holton : :asn: B:  59 :  0.117:-122.78:   1.00: :
+for_holton : :ala: B:  60 :  0.023: -14.21:   1.00: :
+for_holton : :met: B:  61 :  0.052:  -4.78:   1.00: :
+for_holton : :gln: B:  62 :  0.034:  49.52:   1.00: :
+for_holton : :val: B:  63 :  0.102: -37.34:   1.00: :
+for_holton : :glu: B:  64 :  0.052:   7.00:   1.00: :
+for_holton : :ser: B:  65 :  0.088:  57.39:   1.00: :
+for_holton : :asp: B:  66 :  0.027:  63.36:   1.00: :
+for_holton : :asp: B:  67 :  0.029: 133.76:   1.00: :
+for_holton : :tyr: B:  68 :  0.063:  36.96:   1.00: :
+for_holton : :ile: B:  69 :  0.099: -49.73:   1.00: :
+for_holton : :ala: B:  70 :  0.048: -25.61:   1.00: :
+for_holton : :thr: B:  71 :  0.129: -75.80:   1.00: :
+for_holton : :asn: B:  72 :  0.047: -60.99:   1.00: :
+for_holton : :pro: B:  74 :  0.009: 158.14:   1.00: :
+for_holton : :leu: B:  75 :  0.078:  12.25:   1.00: :
+for_holton : :lys: B:  76 :  0.124: 103.68:   1.00: :
+for_holton : :val: B:  77 :  0.046: -49.06:   1.00: :
+for_holton : :ser: B:  80 :  0.045: 155.36:   1.00: :
+for_holton : :cys: B:  81 :  0.027:-124.94:   1.00: :
+for_holton : :val: B:  82 :  0.053: -99.22:   1.00: :
+for_holton : :leu: B:  83 :  0.030: -87.87:   1.00: :
+for_holton : :ser: B:  84 :  0.095:  78.46:   1.00: :
+for_holton : :his: B:  86 :  0.188: -80.96:   1.00: :
+for_holton : :asn: B:  87 :  0.045: -97.32:   1.00: :
+for_holton : :leu: B:  88 :  0.075:  96.58:   1.00: :
+for_holton : :ala: B:  89 :  0.135:  85.97:   1.00: :
+for_holton : :lys: B:  90 :  0.073: -76.46:   1.00: :
+for_holton : :his: B:  91 :  0.131:  97.73:   1.00: :
+for_holton : :cys: B:  92 :  0.021: -30.02:   1.00: :
+for_holton : :leu: B:  93 :  0.061:  24.91:   1.00: :
+for_holton : :his: B:  94 :  0.089:  59.05:   1.00: :
+for_holton : :val: B:  95 :  0.054:  22.17:   1.00: :
+for_holton : :val: B:  96 :  0.024: -15.57:   1.00: :
+for_holton : :pro: B:  98 :  0.026:  80.74:   1.00: :
+for_holton : :asn: B:  99 :  0.046:  41.14:   1.00: :
+for_holton : :val: B: 100 :  0.171: -55.30:   1.00: :
+for_holton : :asn: B: 101 :  0.026:  11.73:   1.00: :
+for_holton : :lys: B: 102 :  0.038:  73.87:   1.00: :
+for_holton : :glu: B: 104 :  0.045: -71.46:   1.00: :
+for_holton : :asp: B: 105 :  0.055:  50.89:   1.00: :
+for_holton : :ile: B: 106 :  0.119: -66.32:   1.00: :
+for_holton : :gln: B: 107 :  0.051: -94.63:   1.00: :
+for_holton : :leu: B: 108 :  0.070:-115.13:   1.00: :
+for_holton : :leu: B: 109 :  0.026:  -4.63:   1.00: :
+for_holton : :lys: B: 110 :  0.076:-131.39:   1.00: :
+for_holton : :ser: B: 111 :  0.044:  -3.34:   1.00: :
+for_holton : :ala: B: 112 :  0.049: -85.79:   1.00: :
+for_holton : :tyr: B: 113 :  0.022:  89.65:   1.00: :
+for_holton : :glu: B: 114 :  0.048: -75.34:   1.00: :
+for_holton : :asn: B: 115 :  0.016:  25.68:   1.00: :
+for_holton : :phe: B: 116 :  0.115: 107.94:   1.00: :
+for_holton : :asn: B: 117 :  0.044: -72.79:   1.00: :
+for_holton : :gln: B: 118 :  0.014: -95.41:   1.00: :
+for_holton : :his: B: 119 :  0.038:  54.59:   1.00: :
+for_holton : :glu: B: 120 :  0.070:  53.62:   1.00: :
+for_holton : :val: B: 121 :  0.012:-101.33:   1.00: :
+for_holton : :leu: B: 122 :  0.110:-124.75:   1.00: :
+for_holton : :leu: B: 123 :  0.154:  50.06:   1.00: :
+for_holton : :ala: B: 124 :  0.045: 129.40:   1.00: :
+for_holton : :pro: B: 125 :  0.095:  51.27:   1.00: :
+for_holton : :leu: B: 126 :  0.063: -69.25:   1.00: :
+for_holton : :leu: B: 127 :  0.040:  98.78:   1.00: :
+for_holton : :ser: B: 128 :  0.126:-115.40:   1.00: :
+for_holton : :ala: B: 129 :  0.080: -44.80:   1.00: :
+for_holton : :ile: B: 131 :  0.145: -91.27:   1.00: :
+for_holton : :phe: B: 132 :  0.023:-120.80:   1.00: :
+for_holton : :ala: B: 134 :  0.046: 134.46:   1.00: :
+for_holton : :asp: B: 135 :  0.149:  34.92:   1.00: :
+for_holton : :pro: B: 136 :  0.034: 157.08:   1.00: :
+for_holton : :ile: B: 137 :  0.050: -42.93:   1.00: :
+for_holton : :his: B: 138 :  0.031:  48.95:   1.00: :
+for_holton : :ser: B: 139 :  0.047: -99.59:   1.00: :
+for_holton : :leu: B: 140 :  0.060:  -5.29:   1.00: :
+for_holton : :arg: B: 141 :  0.106:  60.89:   1.00: :
+for_holton : :val: B: 142 :  0.109: -77.69:   1.00: :
+for_holton : :cys: B: 143 :  0.046:   9.11:   1.00: :
+for_holton : :val: B: 144 :  0.071: -90.57:   1.00: :
+for_holton : :asp: B: 145 :  0.035:  69.36:   1.00: :
+for_holton : :thr: B: 146 :  0.036:  17.41:   1.00: :
+for_holton : :val: B: 147 :  0.073: -69.31:   1.00: :
+for_holton : :arg: B: 148 :  0.043: 120.29:   1.00: :
+for_holton : :thr: B: 149 :  0.087:  17.29:   1.00: :
+for_holton : :asn: B: 150 :  0.050:  66.22:   1.00: :
+for_holton : :val: B: 151 :  0.117:-116.95:   1.00: :
+for_holton : :tyr: B: 152 :  0.081:  40.56:   1.00: :
+for_holton : :leu: B: 153 :  0.124:  51.34:   1.00: :
+for_holton : :ala: B: 154 :  0.022:  70.52:   1.00: :
+for_holton : :val: B: 155 :  0.061: -88.99:   1.00: :
+for_holton : :phe: B: 156 :  0.094:  18.49:   1.00: :
+for_holton : :asp: B: 157 :  0.112:  24.04:   1.00: :
+for_holton : :lys: B: 158 :  0.016:-129.21:   1.00: :
+for_holton : :asn: B: 159 :  0.033:  49.40:   1.00: :
+for_holton : :leu: B: 160 :  0.021: -44.23:   1.00: :
+for_holton : :tyr: B: 161 :  0.053: -13.83:   1.00: :
+for_holton : :asp: B: 162 :  0.011:  24.75:   1.00: :
+for_holton : :lys: B: 163 :  0.021:  36.05:   1.00: :
+for_holton : :leu: B: 164 :  0.033: -23.95:   1.00: :
+for_holton : :val: B: 165 :  0.054: -62.95:   1.00: :
+for_holton : :ser: B: 166 :  0.073:-108.48:   1.00: :
+for_holton : :ser: B: 167 :  0.078:  75.23:   1.00: :
+for_holton : :phe: B: 168 :  0.054: -59.66:   1.00: :
+for_holton : :leu: B: 169 :  0.088:  35.92:   1.00: :
+for_holton : :asn: A:   4 :  0.010:   9.20:   1.00: :
+for_holton : :ser: A:   5 :  0.041:  68.73:   1.00: :
+for_holton : :phe: A:   6 :  0.105:  98.36:   1.00: :
+for_holton : :ser: A:   7 :  0.041:  62.36:   1.00: :
+for_holton : :tyr: A:   9 :  0.069:  72.44:   1.00: :
+for_holton : :leu: A:  10 :  0.071:  50.40:   1.00: :
+for_holton : :lys: A:  11 :  0.097:   4.43:   1.00: :
+for_holton : :leu: A:  12 :  0.088:-136.33:   1.00: :
+for_holton : :thr: A:  13 :  0.040:  55.87:   1.00: :
+for_holton : :asp: A:  14 :  0.013: 124.73:   1.00: :
+for_holton : :asn: A:  15 :  0.061:-146.80:   1.00: :
+for_holton : :val: A:  16 :  0.084:-103.22:   1.00: :
+for_holton : :tyr: A:  17 :  0.117:  85.59:   1.00: :
+for_holton : :ile: A:  18 :  0.069: -83.59:   1.00: :
+for_holton : :lys: A:  19 :  0.059:  55.75:   1.00: :
+for_holton : :asn: A:  20 :  0.044:   5.59:   1.00: :
+for_holton : :ala: A:  21 :  0.015: 121.28:   1.00: :
+for_holton : :asp: A:  22 :  0.122:  21.58:   1.00: :
+for_holton : :ile: A:  23 :  0.087: -84.15:   1.00: :
+for_holton : :val: A:  24 :  0.081: -83.23:   1.00: :
+for_holton : :glu: A:  25 :  0.063: -22.43:   1.00: :
+for_holton : :glu: A:  26 :  0.077:  90.22:   1.00: :
+for_holton : :ala: A:  27 :  0.036: -48.22:   1.00: :
+for_holton : :lys: A:  28 :  0.042:  60.00:   1.00: :
+for_holton : :lys: A:  29 :  0.048: -21.41:   1.00: :
+for_holton : :val: A:  30 :  0.054: -46.74:   1.00: :
+for_holton : :lys: A:  31 :  0.049:-139.21:   1.00: :
+for_holton : :pro: A:  32 :  0.054:  83.13:   1.00: :
+for_holton : :thr: A:  33 :  0.047: -70.52:   1.00: :
+for_holton : :val: A:  34 :  0.012:-136.61:   1.00: :
+for_holton : :val: A:  35 :  0.055: -50.70:   1.00: :
+for_holton : :val: A:  36 :  0.070:  27.13:   1.00: :
+for_holton : :asn: A:  37 :  0.043:  25.97:   1.00: :
+for_holton : :ala: A:  38 :  0.051:   3.71:   1.00: :
+for_holton : :ala: A:  39 :  0.058:  26.90:   1.00: :
+for_holton : :asn: A:  40 :  0.118:-116.84:   1.00: :
+for_holton : :val: A:  41 :  0.103:-102.56:   1.00: :
+for_holton : :tyr: A:  42 :  0.051:-124.75:   1.00: :
+for_holton : :leu: A:  43 :  0.155:-126.80:   1.00: :
+for_holton : :lys: A:  44 :  0.056: -39.69:   1.00: :
+for_holton : :his: A:  45 :  0.035: -44.44:   1.00: :
+for_holton : :val: A:  49 :  0.047: -44.12:   1.00: :
+for_holton : :ala: A:  50 :  0.016: -56.75:   1.00: :
+for_holton : :ala: A:  52 :  0.047:  -3.50:   1.00: :
+for_holton : :leu: A:  53 :  0.023:  54.79:   1.00: :
+for_holton : :asn: A:  54 :  0.041:  16.56:   1.00: :
+for_holton : :lys: A:  55 :  0.083:   3.34:   1.00: :
+for_holton : :ala: A:  56 :  0.038: -15.81:   1.00: :
+for_holton : :thr: A:  57 :  0.026: 104.73:   1.00: :
+for_holton : :asn: A:  58 :  0.114: -93.92:   1.00: :
+for_holton : :asn: A:  59 :  0.133:-130.95:   1.00: :
+for_holton : :ala: A:  60 :  0.045: -90.02:   1.00: :
+for_holton : :met: A:  61 :  0.059:  28.38:   1.00: :
+for_holton : :gln: A:  62 :  0.008: 143.11:   1.00: :
+for_holton : :val: A:  63 :  0.063: -23.92:   1.00: :
+for_holton : :glu: A:  64 :  0.090:  29.02:   1.00: :
+for_holton : :ser: A:  65 :  0.028:   3.57:   1.00: :
+for_holton : :asp: A:  66 :  0.039:  49.36:   1.00: :
+for_holton : :asp: A:  67 :  0.064: -63.85:   1.00: :
+for_holton : :tyr: A:  68 :  0.042:  53.81:   1.00: :
+for_holton : :ile: A:  69 :  0.088: -67.98:   1.00: :
+for_holton : :ala: A:  70 :  0.053: -11.87:   1.00: :
+for_holton : :thr: A:  71 :  0.055:   6.60:   1.00: :
+for_holton : :asn: A:  72 :  0.015:-129.14:   1.00: :
+for_holton : :pro: A:  74 :  0.052:-173.63:   1.00: :
+for_holton : :leu: A:  75 :  0.092:  75.61:   1.00: :
+for_holton : :lys: A:  76 :  0.112:  76.90:   1.00: :
+for_holton : :val: A:  77 :  0.043: -58.14:   1.00: :
+for_holton : :ser: A:  80 :  0.034: 103.75:   1.00: :
+for_holton : :cys: A:  81 :  0.058:-132.15:   1.00: :
+for_holton : :val: A:  82 :  0.033:-122.78:   1.00: :
+for_holton : :leu: A:  83 :  0.023: -58.10:   1.00: :
+for_holton : :ser: A:  84 :  0.051:  86.24:   1.00: :
+for_holton : :his: A:  86 :  0.094: -49.45:   1.00: :
+for_holton : :asn: A:  87 :  0.015:  -8.23:   1.00: :
+for_holton : :leu: A:  88 :  0.078:  71.22:   1.00: :
+for_holton : :ala: A:  89 :  0.089:  65.88:   1.00: :
+for_holton : :lys: A:  90 :  0.038: -93.45:   1.00: :
+for_holton : :his: A:  91 :  0.100: 119.43:   1.00: :
+for_holton : :cys: A:  92 :  0.045: 111.68:   1.00: :
+for_holton : :leu: A:  93 :  0.049: -19.55:   1.00: :
+for_holton : :his: A:  94 :  0.089:  60.08:   1.00: :
+for_holton : :val: A:  95 :  0.019:-108.34:   1.00: :
+for_holton : :val: A:  96 :  0.034:-105.33:   1.00: :
+for_holton : :pro: A:  98 :  0.026: 101.21:   1.00: :
+for_holton : :asn: A:  99 :  0.052: -68.56:   1.00: :
+for_holton : :val: A: 100 :  0.044: -25.08:   1.00: :
+for_holton : :asn: A: 101 :  0.071: -58.35:   1.00: :
+for_holton : :lys: A: 102 :  0.022: -33.93:   1.00: :
+for_holton : :glu: A: 104 :  0.066: -76.00:   1.00: :
+for_holton : :asp: A: 105 :  0.014:  92.63:   1.00: :
+for_holton : :ile: A: 106 :  0.086: -64.86:   1.00: :
+for_holton : :gln: A: 107 :  0.047:  99.85:   1.00: :
+for_holton : :leu: A: 108 :  0.052: -65.94:   1.00: :
+for_holton : :leu: A: 109 :  0.052: -13.74:   1.00: :
+for_holton : :lys: A: 110 :  0.029: -35.04:   1.00: :
+for_holton : :ser: A: 111 :  0.060:  85.75:   1.00: :
+for_holton : :ala: A: 112 :  0.041: -38.40:   1.00: :
+for_holton : :tyr: A: 113 :  0.037:-120.54:   1.00: :
+for_holton : :glu: A: 114 :  0.038:-157.23:   1.00: :
+for_holton : :asn: A: 115 :  0.029:  93.77:   1.00: :
+for_holton : :phe: A: 116 :  0.050:  83.30:   1.00: :
+for_holton : :asn: A: 117 :  0.060:-106.66:   1.00: :
+for_holton : :gln: A: 118 :  0.040: -61.58:   1.00: :
+for_holton : :his: A: 119 :  0.052:  63.10:   1.00: :
+for_holton : :glu: A: 120 :  0.040:  80.32:   1.00: :
+for_holton : :val: A: 121 :  0.032:  81.47:   1.00: :
+for_holton : :leu: A: 122 :  0.063: 103.40:   1.00: :
+for_holton : :leu: A: 123 :  0.091:  28.31:   1.00: :
+for_holton : :ala: A: 124 :  0.042:  63.23:   1.00: :
+for_holton : :pro: A: 125 :  0.128:  62.81:   1.00: :
+for_holton : :leu: A: 126 :  0.040: -58.27:   1.00: :
+for_holton : :leu: A: 127 :  0.093:  94.63:   1.00: :
+for_holton : :ser: A: 128 :  0.147:-118.76:   1.00: :
+for_holton : :ala: A: 129 :  0.037:   6.76:   1.00: :
+for_holton : :ile: A: 131 :  0.101: -97.31:   1.00: :
+for_holton : :phe: A: 132 :  0.061: -74.82:   1.00: :
+for_holton : :ala: A: 134 :  0.032: -89.70:   1.00: :
+for_holton : :asp: A: 135 :  0.123:  40.85:   1.00: :
+for_holton : :pro: A: 136 :  0.065:-122.33:   1.00: :
+for_holton : :ile: A: 137 :  0.067: -22.14:   1.00: :
+for_holton : :his: A: 138 :  0.038:  18.13:   1.00: :
+for_holton : :ser: A: 139 :  0.025: -58.59:   1.00: :
+for_holton : :leu: A: 140 :  0.030: -65.53:   1.00: :
+for_holton : :arg: A: 141 :  0.022: -85.79:   1.00: :
+for_holton : :val: A: 142 :  0.076: -66.43:   1.00: :
+for_holton : :cys: A: 143 :  0.061: -64.17:   1.00: :
+for_holton : :val: A: 144 :  0.133: -33.42:   1.00: :
+for_holton : :asp: A: 145 :  0.010:  30.18:   1.00: :
+for_holton : :thr: A: 146 :  0.061: -81.44:   1.00: :
+for_holton : :val: A: 147 :  0.116:-107.28:   1.00: :
+for_holton : :arg: A: 148 :  0.061: -98.59:   1.00: :
+for_holton : :thr: A: 149 :  0.086: -42.87:   1.00: :
+for_holton : :asn: A: 150 :  0.053:  81.02:   1.00: :
+for_holton : :val: A: 151 :  0.125: -95.78:   1.00: :
+for_holton : :tyr: A: 152 :  0.052:  22.90:   1.00: :
+for_holton : :leu: A: 153 :  0.036:  83.22:   1.00: :
+for_holton : :ala: A: 154 :  0.044:  46.67:   1.00: :
+for_holton : :val: A: 155 :  0.042:  -1.61:   1.00: :
+for_holton : :phe: A: 156 :  0.033:  19.34:   1.00: :
+for_holton : :asp: A: 157 :  0.136:  30.15:   1.00: :
+for_holton : :lys: A: 158 :  0.039: -36.67:   1.00: :
+for_holton : :asn: A: 159 :  0.020:  48.17:   1.00: :
+for_holton : :leu: A: 160 :  0.026:  34.40:   1.00: :
+for_holton : :tyr: A: 161 :  0.044:  54.16:   1.00: :
+for_holton : :asp: A: 162 :  0.050:  47.56:   1.00: :
+for_holton : :lys: A: 163 :  0.052:  17.47:   1.00: :
+for_holton : :leu: A: 164 :  0.051:  49.82:   1.00: :
+for_holton : :val: A: 165 :  0.068: -54.18:   1.00: :
+for_holton : :ser: A: 166 :  0.026:-102.11:   1.00: :
+for_holton : :ser: A: 167 :  0.048:  73.07:   1.00: :
+for_holton : :phe: A: 168 :  0.026: 116.34:   1.00: :
+for_holton : :leu: A: 169 :  0.146:  58.30:   1.00: :
+SUMMARY: 0 C-beta deviations >= 0.25 Angstrom (Goal: 0)
