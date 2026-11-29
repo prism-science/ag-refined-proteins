@@ -5,8 +5,8 @@
 > procedure of the other targets (Passmore et al. 2026; see the [citation](../../README.md#citation)).
 
 **Status: final model of this line, confirmed by the vault.** The released model is a six-conformer ensemble with an
-R-free of 0.1048 on the free set of these data and an R-vault of 0.1071 on 2 000 reflections that no step used. Its
-blind starting model (S0000) scores 0.1659 and the same model after the common recipe (S0001) 0.1668. The deposited 7KQO,
+R-free of 0.1048 on the free set of these data and an R-vault of 0.1071 on 2 000 reflections that no step used
+(0.1796 for the re-refined start: the vault confirms the gain, −0.0725 against −0.0620 in R-free). Its blind starting model (S0000) scores 0.1659 and the same model after the common recipe (S0001) 0.1668. The deposited 7KQO,
 placed in this cell and refined the same way on these data, scores 0.1144.
 
 | | |
@@ -16,7 +16,7 @@ placed in this cell and refined the same way on these data, scores 0.1144.
 | Resolution | 1.10 Å |
 | Space group, cell | P 43; 88.434 88.434 39.957 Å |
 | Free set | one free set chosen once for the four datasets of the data repository (5.07 %), inherited unchanged; select / report halves 3 060 / 3 059 |
-| Vault | 2 000 work reflections removed from every working file at preprocessing and sealed; read one time by the operator on 2026-11-29 at S0019 |
+| Vault | 2 000 work reflections removed from every working file at preprocessing and sealed; read by the operator on 2026-11-29 at S0019 and at the baseline S0001 |
 | Start | the sequence: Boltz-2 prediction without an MSA, placed by Phaser in the cell of the ALS 2025-10-15 dataset (TFZ 112), rebuilt in the density by ModelCraft with the sequence (335 of 338 residues), then refined as one model on these data |
 | Harness | prism-science/agentic-refinement, branch `manzuoni/autostruct-sampleworks-source` with local changes as deployed on the pod (2026-11-22 to 2026-11-25); the vault-read fix of 2026-11-29 is on branch `manzuoni/laya-advisor` |
 | Run | handle Ta67568, line `Ta67568_b2o_rev_mask_w256`, step S0019, 2026-11-25 12:16:37 UTC |
@@ -37,7 +37,7 @@ and ramalyze; the MolProbity score from those three.
 | R-work | 0.1619 | 0.1629 | 0.0773 |
 | Gap R-free − R-work | 0.0040 | 0.0039 | 0.0275 |
 | R-free on the select / report halves | 0.1657 / 0.1661 | 0.1685 / 0.1651 | 0.1033 / 0.1063 |
-| R-vault (2 000 reflections no step used) | | | **0.1071** |
+| R-vault (2 000 reflections no step used) | | 0.1796 | **0.1071** |
 | Clashscore (phenix.clashscore, hydrogens kept) | 3.7 | 3.4 | 0.2 |
 | Rotamer outliers | 0.36 % | 0.36 % | 1.78 % |
 | Ramachandran outliers / favoured | 0.0 % / 100 % | 0.0 % / 100 % | 0.30 % / 93.4 % |
@@ -56,9 +56,13 @@ R-free 0.1014.
 
 **The vault (2026-11-29).** R-vault 0.1071 against R-free 0.1048: +0.0022, inside the sampling noise of 2 000
 reflections (about R / √n: 0.0024 for the vault, 0.0013 for the free set). The choices of the run, made against R-free,
-did not fit the free set. `refinement/FINAL_S0019.json` is the record. The baseline read of S0001 failed in the
-start-independent re-score after the vault score and before any output; no number was seen, and the read is still
-open (the fix keeps the vault score when the re-score fails).
+did not fit the free set. The baseline (S0001, read at 05:18 UTC): R-vault 0.1796 against R-free 0.1668, +0.0128;
+from S0001 to S0019 R-vault falls 0.0725 and R-free 0.0620. The re-refined start reads higher on the vault than on the
+free set, and the release reads alike on both: the pattern of 8C5N (+0.0186 at S0001, +0.0087 at its release). One
+possible part of the baseline's excess: the free set picked the start among eight and steered the steps before the
+harness, and the vault did not. `refinement/FINAL_S0019.json` and `FINAL_S0001.json` are the records. (The first read
+of S0001 failed in the start-independent re-score before any output; the harness now keeps the vault score when that
+re-score fails, and S0001's record says that it failed again.)
 
 **The deposited 7KQO (`comparison/`).** Fetched only after the vault read. Superposed on the first conformers of the
 aligned residues: CA RMSD 0.369 Å (chain A, 166 residues) and 0.337 Å (chain B, 169). For each residue, the closest of
@@ -116,7 +120,7 @@ truncation (S0016). `refinement/steps.md` lists every step with its verdict, `re
 | `refinement/score_history.txt`, `score_history.jsonl`, `scorecard.csv` | every step: the facts line, the full metrics, the scorecard row |
 | `refinement/steps.md` | the step table |
 | `refinement/S0019/`, `S0001/`, `S0000/` | the released step, the baseline and the start as scored: facts lines, change and score records |
-| `refinement/FINAL_S0019.json` | the vault read |
+| `refinement/FINAL_S0019.json`, `FINAL_S0001.json` | the vault reads of the release and of the baseline |
 | `refinement/DECISIONS.md`, `referee.txt`, `heads.json` | the decisions of the run and of its Referee, and the branches |
 | `refinement/metaparams.yaml`, `run.json` | the metaparameters and the state of the run (noise floor, standing recipe, the sealed vault's checksums) |
 | `validation/MAC1BMC2_*.{clashscore,rotalyze,ramalyze}.log` | phenix.clashscore (hydrogens kept), rotalyze and ramalyze of the release and of the baseline |

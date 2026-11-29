@@ -45,9 +45,9 @@ No deposited model of these data exists: the start was built from the sequence, 
 protein was compared only at the end. "Start" is the blind starting model on the same flags; R-vault is the read of the
 2 000 held-out reflections.
 
-| Target | Res. (Å) | Model | R-free (start → ours) | R-work | Gap | R-vault | Clashscore (start → ours) | MolProbity | Deposited |
+| Target | Res. (Å) | Model | R-free (start → ours) | R-work | Gap | R-vault (re-refined start → ours) | Clashscore (start → ours) | MolProbity | Deposited |
 |---|---|---|---|---|---|---|---|---|---|
-| [MAC1BMC2](targets/MAC1BMC2/README.md) (Mac1, CHESS 2025-11-05, room temperature) | 1.10 | S0019 | 0.1659 → **0.1048** | 0.0773 | 0.027 | 0.1071 | 3.7 → 0.2 | 1.20 | 2026-11-29 |
+| [MAC1BMC2](targets/MAC1BMC2/README.md) (Mac1, CHESS 2025-11-05, room temperature) | 1.10 | S0019 | 0.1659 → **0.1048** | 0.0773 | 0.027 | 0.1796 → 0.1071 | 3.7 → 0.2 | 1.20 | 2026-11-29 |
 
 The deposited 7KQO, refined the same way on these data, scores R-free 0.1144; the six conformers agree with it to a CA
 RMSD of 0.37 and 0.34 Å (`targets/MAC1BMC2/comparison/`).

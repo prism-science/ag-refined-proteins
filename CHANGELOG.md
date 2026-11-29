@@ -6,7 +6,7 @@ A new kind of target: no deposited model as the input. The SARS-CoV-2 Nsp3 macro
 room-temperature data of CHESS 2025-11-05 (prism-science/diffuse-processing-mac1-east-west, dataset MAC1BMC2) and the
 sequence: a Boltz-2 prediction, Phaser, a ModelCraft rebuild, then the harness (a six-conformer Sampleworks build and
 17 judged steps). Released step S0019 of line `Ta67568_b2o_rev_mask_w256`: R-free 0.1048, R-work 0.0773, clashscore
-0.2, R-vault 0.1071 (the operator's read of 2026-11-29). The deposited 7KQO was fetched only after the vault read: CA
+0.2, R-vault 0.1796 → 0.1071 from the re-refined start (the operator's reads of 2026-11-29). The deposited 7KQO was fetched only after the vault read: CA
 RMSD 0.37 / 0.34 Å; refined the same way on these data, R-free 0.1144. The card lists the caveats (two final checks fail
 narrowly; the harness branch had local changes). The README gains a section for targets built from merged data.
 
