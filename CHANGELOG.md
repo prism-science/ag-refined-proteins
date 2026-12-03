@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-03 — MAC1BMC2: the review
+
+Two reviewers' requests tested as judged steps from S0019 on a fork (card, section "Review, 2026-12-03"). Every water
+removal and the 0.32 occupancy floor cost R-free (+0.0043 to +0.0156 against the control); the rotamer fixes of
+conformers out of density gain nothing; A Lys31 to CG is accepted (−3.2σ) but not released (the vault of the line is
+read). The released model is unchanged. The card gains the review, the side-chain findings under Caveats and a link to
+the scorecard page (https://claude.ai/artifact/QqoNkr5SyJ1fBpYLcy2Qd9).
+
 ## 2026-11-29 — MAC1BMC2: Mac1 from merged data and the sequence
 
 A new kind of target: no deposited model as the input. The SARS-CoV-2 Nsp3 macrodomain (Mac1) from the merged

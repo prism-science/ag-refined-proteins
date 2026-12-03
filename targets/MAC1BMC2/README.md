@@ -90,6 +90,28 @@ peaks (S0011, S0013); the side-chain occupancies of the chain ends (S0014); 20 m
 truncation (S0016). `refinement/steps.md` lists every step with its verdict, `refinement/DECISIONS.md` and
 `refinement/referee.txt` give the reasons, and `refinement/score_history.txt` is the hash-chained record the gate wrote.
 
+## Review, 2026-12-03
+
+Two reviewers read the release and its maps. Their requests ran as judged steps from S0019 on a fork of the run
+(`Ta67568_b2o_rev_mask_w256_wat`, water occupancy floor 0.32 set before its first step), each against S0019 refined
+the same way (three seeds, σ = 0.00011). Scorecard page with the ensemble in 3D: [Mac1 Ensemble Scorecard](https://claude.ai/artifact/QqoNkr5SyJ1fBpYLcy2Qd9)
+(a claude.ai page; the owner shares access).
+
+| Request | Steps | ΔR-free against the control | Gate |
+|---|---|---|---|
+| Waters: one water for each site, none below 0.32 (waters of one conformer removed) | S0020, S0021, S0022 | +0.0131 to +0.0156 | refused |
+| Waters: remove those below 1.0σ or 0.5σ of 2mFo-DFc | S0024, S0025 | +0.0117, +0.0043 | refused |
+| Waters: one water for each site, light sites raised to 0.32 | S0029 | +0.0091 | refused |
+| A Lys31 (ends at CB since the start): side chain from chain B | S0028 | −0.0004 (−3.7σ) | refused: CD, CE and NZ in no density |
+| A Lys31 to CG only | S0030 | −0.0003 (−3.2σ) | **accepted** |
+| Conformers out of density set to the rotamer of the best conformer (30 residues of a scan; Leu A12, Asn A58, A59, A87), then the split of each residue refined | S0026, S0031; S0027, S0032 | within ±2.4σ | refused: no gain |
+| Coot rotamer fit under difference peaks of 3.5σ or more | S0023 | no fit kept | — |
+
+The light waters hold solvent density that the free set confirms: removing them, or raising them to 0.32, costs
+R-free far beyond the noise. A water at 1/6 occupancy gives about 1/6 of a full peak, so a σ cutoff removes light waters
+for their occupancy, not for their fit. The released model stays S0019. S0030 is not released: the vault of this line
+is read, and its gain (0.0003) is below what 2 000 vault reflections can confirm (about 0.0024).
+
 ## Caveats
 
 - **Blind, with one leak that cannot be removed.** No deposited Mac1 coordinates were used before the vault read. The
@@ -101,6 +123,11 @@ truncation (S0016). `refinement/steps.md` lists every step with its verdict, `re
 - **The gap is 0.0275** against 0.0039 for the re-refined start (the run's cap 0.030).
 - **Waters.** 477 of the 2 191 water records have a map correlation below 0.8 (every protein residue is above 0.8; mean
   0.985).
+- **Side chains the review found (2026-12-03, work-only maps of S0019).** A Lys31 ends at CB in every conformer, under
+  a +5.9σ mFo-DFc peak 1.0 Å from CB (S0030 adds CG). Leu A12: conformers C, D and E at 1.6 to 1.8σ of 2mFo-DFc, with
+  mFo-DFc of −3.6 to −4.4σ at their CD1 and CD2 (the ring-shaped negative feature of chain A). Lys A44: CG, CD and CE
+  at −3.7 to −4.1σ in five conformers. 32 conformers sit out of density (side-chain mean below 1.0σ where another
+  conformer of the residue is at 2.0σ or more), among them Asn A58 (C, E, F), Asn A59 (E) and Asn A87 (E).
 - **A larger R-free fall is known but not taken.** A lever sweep from S0019 (2026-11-28, on a fork) found TLS (a group
   for each chain) at −25.5σ against the control (candidate R-free 0.1016); the gate refused it because more residues
   sit in difference density. It is not in this release.
