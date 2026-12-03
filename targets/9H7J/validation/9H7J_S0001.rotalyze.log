@@ -1,0 +1,177 @@
+Starting phenix.rotalyze
+on Tue Dec  1 11:18:06 2026 by root
+===============================================================================
+
+Processing files:
+-------------------------------------------------------------------------------
+
+  Found model, /home/dev/campaign2/release/targets/9H7J/model/9H7J_S0001.pdb
+
+Processing PHIL parameters:
+-------------------------------------------------------------------------------
+
+  No PHIL parameters found
+
+Final processed PHIL parameters:
+-------------------------------------------------------------------------------
+  data_manager {
+    model {
+      file = "/home/dev/campaign2/release/targets/9H7J/model/9H7J_S0001.pdb"
+    }
+    default_model = "/home/dev/campaign2/release/targets/9H7J/model/9H7J_S0001.pdb"
+  }
+
+
+Starting job
+===============================================================================
+residue:occupancy:score%:chi1:chi2:chi3:chi4:evaluation:rotamer
+ A  11  PRO:1.00:63.9:26.8:324.9:28.9::Favored:Cg_endo
+ A  12  LEU:1.00:64.9:178.4:57.8:::Favored:tp
+ A  13  MET:0.50:10.3:191.7:274.2:273.3::Favored:tmm
+ A  14  VAL:1.00:96.3:175.0::::Favored:t
+ A  16  VAL:1.00:16.7:187.7::::Favored:t
+ A  17  LEU:1.00:79.5:299.6:180.6:::Favored:mt
+ A  18  ASP:1.00:23.0:177.5:334.3:::Favored:t0
+ A  20  VAL:1.00:59.0:170.6::::Favored:t
+ A  23  SER:1.00:61.3:73.0::::Favored:p
+ A  24  PRO:1.00:18.8:342.8:32.2:326.4::Favored:Cg_exo
+ A  26  ILE:1.00:55.1:304.6:167.4:::Favored:mt
+ A  28  VAL:1.00:50.7:181.4::::Favored:t
+ A  30  VAL:1.00:77.7:178.1::::Favored:t
+ A  31  HIS:1.00:61.4:292.5:71.8:::Favored:m90
+ A  32  VAL:1.00:20.3:186.9::::Favored:t
+ A  33  PHE:1.00:33.9:304.0:78.9:::Favored:m-80
+ A  41  TRP:1.00:86.6:287.5:111.7:::Favored:m100
+ A  43  PRO:1.00:71.8:29.2:323.5:28.7::Favored:Cg_endo
+ A  44  PHE:1.00:37.1:72.9:276.7:::Favored:p90
+ A  46  SER:1.00:62.6:58.0::::Favored:p
+ A  49  THR:1.00:63.5:57.9::::Favored:p
+ A  50  SER:1.00:82.4:70.0::::Favored:p
+ A  52  SER:1.00:86.1:67.2::::Favored:p
+ A  55  LEU:1.00:7.4:174.0:47.6:::Favored:tp
+ A  56  HIS:1.00:80.4:292.2:81.0:::Favored:m90
+ A  58  LEU:1.00:13.4:277.2:166.2:::Favored:mt
+ A  59  THR:1.00:11.6:189.6::::Favored:t
+ A  63  GLU:1.00:0.2:231.8:210.0:336.7::OUTLIER:OUTLIER
+ A  64  PHE:1.00:18.9:190.2:53.5:::Favored:t80
+ A  65  VAL:1.00:30.2:296.5::::Favored:m
+ A  66  GLU:1.00:55.9:294.9:195.2:336.7::Favored:mt-10
+ A  68  ILE:1.00:14.7:308.4:185.3:::Favored:mt
+ A  69  TYR:1.00:72.9:287.1:271.0:::Favored:m-80
+ A  71  VAL:1.00:95.4:175.7::::Favored:t
+ A  73  ILE:1.00:48.6:307.3:174.2:::Favored:mt
+ A  74  ASP:1.00:52.6:181.6:7.8:::Favored:t0
+ A  75  THR:1.00:50.2:56.2::::Favored:p
+ A  77  SER:1.00:68.8:294.8::::Favored:m
+ A  78  TYR:1.00:83.6:172.9:75.3:::Favored:t80
+ A  79  TRP:1.00:49.4:291.1:121.4:::Favored:m100
+ A  82  LEU:1.00:57.4:285.9:172.5:::Favored:mt
+ A  84  ILE:1.00:82.0:292.1:162.9:::Favored:mt
+ A  85  SER:1.00:32.0:183.4::::Favored:t
+ A  86  PRO:1.00:29.0:35.3:328.4:14.9::Favored:Cg_endo
+ A  87  PHE:1.00:85.0:173.6:79.8:::Favored:t80
+ A  88  HIS:1.00:55.1:295.8:98.9:::Favored:m90
+ A  89  GLU:1.00:69.0:290.0:294.5:306.3::Favored:mm-30
+ A  93  VAL:1.00:1.3:196.2::::Allowed:t
+ A  94  VAL:1.00:47.2:182.0::::Favored:t
+ A  95  PHE:1.00:52.8:59.6:270.4:::Favored:p90
+ A  96  THR:1.00:27.1:292.0::::Favored:m
+ A 105  TYR:1.00:30.7:292.1:72.2:::Favored:m-80
+ A 106  THR:1.00:98.2:300.1::::Favored:m
+ A 107  ILE:1.00:46.0:302.3:297.0:::Favored:mm
+ A 110  LEU:1.00:59.2:176.3:64.7:::Favored:tp
+ A 111  LEU:1.00:55.4:304.2:183.3:::Favored:mt
+ A 112  SER:1.00:62.2:298.3::::Favored:m
+ A 113  PRO:1.00:91.8:333.2:37.9:326.3::Favored:Cg_exo
+ A 114  TYR:1.00:24.8:279.6:71.1:::Favored:m-80
+ A 115  SER:1.00:37.2:181.2::::Favored:t
+ A 116  TYR:1.00:15.4:52.7:278.4:::Favored:p90
+ A 117 ASER:0.50:95.4:63.9::::Favored:p
+ A 117 BSER:0.50:7.1:164.1::::Favored:t
+ A 118  THR:1.00:8.2:183.7::::Favored:t
+ A 119  THR:1.00:9.5:192.2::::Favored:t
+ A 121  VAL:1.00:4.1:192.1::::Favored:t
+ A 123  THR:1.00:71.1:59.4::::Favored:p
+ B  11  PRO:1.00:68.5:27.2:323.5:30.9::Favored:Cg_endo
+ B  12  LEU:1.00:71.9:177.2:60.9:::Favored:tp
+ B  14  VAL:1.00:71.4:178.6::::Favored:t
+ B  16  VAL:1.00:0.7:198.4::::Allowed:t
+ B  17  LEU:1.00:31.1:296.9:187.5:::Favored:mt
+ B  18  ASP:1.00:11.1:176.5:327.0:::Favored:t0
+ B  20  VAL:1.00:37.3:166.8::::Favored:t
+ B  23  SER:1.00:90.6:68.6::::Favored:p
+ B  24  PRO:1.00:27.6:20.9:327.5:30.5::Favored:Cg_endo
+ B  26  ILE:1.00:59.2:304.8:170.5:::Favored:mt
+ B  28  VAL:1.00:62.6:171.1::::Favored:t
+ B  30  VAL:1.00:81.2:176.5::::Favored:t
+ B  31  HIS:1.00:68.5:289.1:74.6:::Favored:m90
+ B  32  VAL:1.00:34.4:184.8::::Favored:t
+ B  33  PHE:1.00:74.4:303.0:88.7:::Favored:m-80
+ B  34  ARG:1.00:60.0:183.9:169.3:174.5:283.3:Favored:ttt-90
+ B  38  ASP:1.00:21.0:70.8:338.5:::Favored:p0
+ B  40  THR:1.00:51.2:65.5::::Favored:p
+ B  41  TRP:1.00:91.2:290.1:109.6:::Favored:m100
+ B  43  PRO:1.00:59.6:336.0:33.5:330.7::Favored:Cg_exo
+ B  44  PHE:1.00:86.0:177.7:263.9:::Favored:t80
+ B  46  SER:1.00:53.0:56.8::::Favored:p
+ B  49  THR:1.00:75.8:61.2::::Favored:p
+ B  50  SER:1.00:80.7:70.2::::Favored:p
+ B  52  SER:1.00:86.5:69.6::::Favored:p
+ B  54  GLU:1.00:86.3:295.2:186.0:7.9::Favored:mt-10
+ B  55  LEU:1.00:5.2:169.9:48.2:::Favored:tp
+ B  56  HIS:1.00:74.8:297.0:89.4:::Favored:m90
+ B  58  LEU:1.00:6.2:271.7:164.6:::Favored:mt
+ B  59  THR:1.00:9.1:192.8::::Favored:t
+ B  60  THR:1.00:54.6:65.0::::Favored:p
+ B  62  GLU:1.00:25.6:290.7:66.1:36.7::Favored:mp0
+ B  63 AGLU:0.50:13.6:181.7:150.6:18.3::Favored:tt0
+ B  63 BGLU:0.50:40.7:188.0:173.8:61.5::Favored:tt0
+ B  64  PHE:1.00:5.4:192.8:38.5:::Favored:t80
+ B  65  VAL:1.00:15.8:292.4::::Favored:m
+ B  66  GLU:1.00:2.8:86.8:188.8:305.3::Favored:pt0
+ B  68  ILE:1.00:41.6:301.6:181.8:::Favored:mt
+ B  69  TYR:1.00:80.5:289.5:85.5:::Favored:m-80
+ B  70  LYS:1.00:33.0:174.3:175.1:63.9:167.3:Favored:ttpt
+ B  71  VAL:1.00:71.5:178.6::::Favored:t
+ B  72  GLU:1.00:8.6:284.0:208.9:3.6::Favored:mt-10
+ B  73  ILE:1.00:46.7:300.9:160.2:::Favored:mt
+ B  74  ASP:1.00:50.7:182.1:9.2:::Favored:t0
+ B  75  THR:1.00:79.4:60.7::::Favored:p
+ B  77  SER:1.00:63.1:297.9::::Favored:m
+ B  78  TYR:1.00:84.0:174.7:74.1:::Favored:t80
+ B  79  TRP:1.00:84.8:292.2:112.9:::Favored:m100
+ B  82  LEU:1.00:0.0:269.7:32.1:::OUTLIER:OUTLIER
+ B  84  ILE:1.00:34.3:298.0:305.1:::Favored:mm
+ B  86  PRO:1.00:6.7:39.8:321.1:22.9::Favored:Cg_endo
+ B  87  PHE:1.00:65.6:185.9:73.1:::Favored:t80
+ B  88  HIS:1.00:57.3:298.8:97.1:::Favored:m90
+ B  89  GLU:1.00:32.5:295.4:293.8:288.9::Favored:mm-30
+ B  90  HIS:1.00:2.8:59.3:52.2:::Favored:p90
+ B  94  VAL:1.00:94.7:174.8::::Favored:t
+ B  95  PHE:1.00:31.7:63.6:281.5:::Favored:p90
+ B  96  THR:1.00:99.3:300.3::::Favored:m
+ B  98  ASN:1.00:16.4:310.8:126.7:::Favored:m110
+ B 100  SER:1.00:40.2:289.8::::Favored:m
+ B 102  PRO:1.00:51.5:336.6:34.3:329.1::Favored:Cg_exo
+ B 105  TYR:1.00:86.3:296.1:83.8:::Favored:m-80
+ B 106  THR:1.00:95.2:299.5::::Favored:m
+ B 107  ILE:1.00:48.1:303.6:303.2:::Favored:mm
+ B 110  LEU:1.00:56.8:175.5:64.8:::Favored:tp
+ B 111  LEU:1.00:24.8:309.2:184.9:::Favored:mt
+ B 112  SER:1.00:19.2:305.2::::Favored:m
+ B 113  PRO:1.00:90.1:331.0:37.9:328.1::Favored:Cg_exo
+ B 114  TYR:1.00:30.8:280.3:73.8:::Favored:m-80
+ B 115  SER:1.00:46.2:179.6::::Favored:t
+ B 116  TYR:1.00:58.6:62.4:273.1:::Favored:p90
+ B 117 ASER:0.50:85.5:67.7::::Favored:p
+ B 117 BSER:0.50:19.6:170.0::::Favored:t
+ B 118  THR:1.00:9.9:185.8::::Favored:t
+ B 119  THR:1.00:0.7:322.9::::Allowed:m
+ B 121  VAL:1.00:2.0:194.3::::Allowed:t
+ B 122  VAL:1.00:50.0:181.5::::Favored:t
+SUMMARY: 1.39% outliers (Goal: < 0.3%)
+
+===============================================================================
+Job complete
+usr+sys time: 9.40 seconds
+wall clock time: 9.50 seconds

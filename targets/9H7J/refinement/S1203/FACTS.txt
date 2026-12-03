@@ -1,0 +1,1 @@
+S1203 2026-12-03 release of the hierarchical harness (run 2, model 6.b4) parent S0001 | 6 conformers, the structured solvent field | R-free 0.2438 R-work 0.1984 gap 0.0454 (flat mask; 0.2367 / 0.1880 with the solvent field) clash 0.7 rota 2.6 % | atoms 18515 waters 351 altlocs ABCDEF anisou 0 | RELEASE

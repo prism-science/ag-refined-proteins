@@ -1,0 +1,15 @@
+{
+ "argv": "/scratch/c2/runs/Ta95134/pending/first_refinement/refine.json",
+ "description": "phenix.refine 10 cycles, sites + ADP + water occupancies, ordered solvent, nqh_flips off, 3 seeds; the median seed",
+ "label": "first_refinement",
+ "metaparams_sha256": "a7d822350fa0a65c3c6c0042a7c11ca1079a8d59f322325704ac6d8b846caac4",
+ "model_after": "/scratch/c2/runs/Ta95134/trajectory/S0001/model.pdb",
+ "model_after_sha256": "0db05a28e947ce7f911b3a64683a00d1b9d2b079b3ac6fda9d6f6986359628ac",
+ "model_before_sha256": "b8a86c625e66f25991ecb3b7cb5205494e587bedd46c9e40116ddc1515761909",
+ "parent": "S0000",
+ "stage": "preprocessing",
+ "step": "S0001",
+ "tool": "refine",
+ "utc": "2026-12-01T08:10:37Z",
+ "worker": "preprocessing"
+}

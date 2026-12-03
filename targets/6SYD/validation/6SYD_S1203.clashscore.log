@@ -1,0 +1,52 @@
+Starting phenix.clashscore
+on Thu Dec  3 19:47:55 2026 by root
+===============================================================================
+
+Processing files:
+-------------------------------------------------------------------------------
+
+  Found model, 6SYD_S1203.pdb
+
+Processing PHIL parameters:
+-------------------------------------------------------------------------------
+
+  Adding command-line PHIL:
+  -------------------------
+    keep_hydrogens=True
+
+Final processed PHIL parameters:
+-------------------------------------------------------------------------------
+  data_manager {
+    model {
+      file = "6SYD_S1203.pdb"
+    }
+    default_model = "6SYD_S1203.pdb"
+  }
+  keep_hydrogens = True
+
+
+Starting job
+===============================================================================
+
+Using electron cloud x-H distances and vdW radii
+
+Using input model H/D atoms...
+
+Bad Clashes >= 0.4 Angstrom:
+ A 202 ALYE H091  A 202 ALYE H181 :0.522
+ A  40  THR  O    A  84 ALEU  HA  :0.495
+ A 202 FLYE H091  A 202 FLYE H181 :0.493
+ A 202 BLYE  C06  A 202 BLYE H141 :0.486
+ A 202 DLYE H091  A 202 DLYE H181 :0.482
+ A 126 CGLY  C    A 204   CL CL   :0.463
+ A 126 AGLY  C    A 204   CL CL   :0.458
+ A 202 ALYE  C18  A 202 ALYE H091 :0.445
+ A 202 ELYE  C18  A 202 ELYE H091 :0.429
+ A 202 ALYE  C09  A 202 ALYE H181 :0.409
+ A 202 FLYE  C18  A 202 FLYE H091 :0.408
+clashscore = 0.94
+
+===============================================================================
+Job complete
+usr+sys time: 10.51 seconds
+wall clock time: 12.91 seconds

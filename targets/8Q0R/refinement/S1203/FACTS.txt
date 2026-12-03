@@ -1,0 +1,1 @@
+S1203 2026-12-03 release of the hierarchical harness (run 6, model 5.a) parent S0001 | 3 conformers | R-free 0.2469 R-work 0.1888 gap 0.0581 (flat mask) clash 0.1 rota 3.0 % | atoms 9962 waters 365 altlocs ABC anisou 4803 | RELEASE

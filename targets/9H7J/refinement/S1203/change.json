@@ -1,0 +1,8 @@
+{
+ "step": "S1203",
+ "parent": "S0001",
+ "date": "2026-12-03",
+ "harness": "the hierarchical multi-agent harness (a Coordinator and workers for refinement, solvent, rotamers, connectivity and custom scripts)",
+ "model_of_the_harness": "run 2, model 6.b4",
+ "after_the_run": "the water copies with an occupancy below 0.05 were removed, with no refinement after it"
+}

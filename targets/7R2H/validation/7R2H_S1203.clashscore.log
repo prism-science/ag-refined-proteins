@@ -1,0 +1,47 @@
+Starting phenix.clashscore
+on Thu Dec  3 19:48:07 2026 by root
+===============================================================================
+
+Processing files:
+-------------------------------------------------------------------------------
+
+  Found model, 7R2H_S1203.pdb
+
+Processing PHIL parameters:
+-------------------------------------------------------------------------------
+
+  Adding command-line PHIL:
+  -------------------------
+    keep_hydrogens=True
+
+Final processed PHIL parameters:
+-------------------------------------------------------------------------------
+  data_manager {
+    model {
+      file = "7R2H_S1203.pdb"
+    }
+    default_model = "7R2H_S1203.pdb"
+  }
+  keep_hydrogens = True
+
+
+Starting job
+===============================================================================
+
+===============================================================================
+Job complete
+usr+sys time: 16.06 seconds
+wall clock time: 20.55 seconds
+
+Using electron cloud x-H distances and vdW radii
+
+Using input model H/D atoms...
+
+Bad Clashes >= 0.4 Angstrom:
+ A  82 CARG  HA   A 108 CASN  O   :0.473
+ A 151 EARG  HB2  z1285 EHOH O    :0.473
+ A 145 EPHE  O    A 152 ETHR  HA  :0.458
+ A 151 EARG  CB   z1285 EHOH O    :0.446
+ A  55 DARG  HG3  A 150 DGLY  HA3 :0.426
+ A 137 DASP  O    A 141 DLYS  HG2 :0.426
+clashscore = 0.30

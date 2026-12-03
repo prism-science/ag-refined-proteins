@@ -1,0 +1,42 @@
+{
+ "target": "3AKQ",
+ "read_utc": "2026-12-03T19:53:52Z",
+ "n_vault": 2000,
+ "reason": "operator: the vault read of 2026-12-03 (the deposited model after the baseline refinement, the model of the target)",
+ "note": "The operator read the vault on 2026-12-03. Each model was scored in one f_model with the working reflections and the vault reflections, scaled on the work reflections; R-vault is R on the vault reflections alone. deposited_baseline is model/3AKQ_S0001.pdb with the flat bulk-solvent mask; final is model/3AKQ_S1203.pdb, with its structured solvent field when it has one.",
+ "models": {
+  "deposited_baseline": {
+   "r_vault": 0.18416875188158732,
+   "r_free": 0.18087811762776557,
+   "r_work": 0.1750991896018838,
+   "n_vault": 2000,
+   "n_free": 5867,
+   "n_work": 108667,
+   "sha256": "4623e00f423e0d6a6fdd224d37d6b7bcb6365aba73fd0496ad6d703d6ff5fe69",
+   "vault_data": "amplitudes",
+   "solvent_field": false
+  },
+  "single_best": {
+   "r_vault": 0.14632587170242828,
+   "r_free": 0.1425222873398619,
+   "r_work": 0.13467637488611525,
+   "n_vault": 2000,
+   "n_free": 5867,
+   "n_work": 108667,
+   "sha256": "cb888c96c70c3a57cd399384420a5b1eeb475dc994f7c97b969d2d11ece98172",
+   "vault_data": "amplitudes",
+   "solvent_field": true
+  },
+  "final": {
+   "r_vault": 0.10949645209739621,
+   "r_free": 0.10316498123947043,
+   "r_work": 0.08910673802854614,
+   "n_vault": 2000,
+   "n_free": 5867,
+   "n_work": 108667,
+   "sha256": "78847bae2642b6124754266a67f293ccd0f3679c83f3555e430826bcdf7ea749",
+   "vault_data": "amplitudes",
+   "solvent_field": true
+  }
+ }
+}

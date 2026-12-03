@@ -1,0 +1,662 @@
+{
+ "after": {
+  "altlocs": "AB",
+  "angle_rmsd": 0.7354,
+  "bond_rmsd": 0.0111,
+  "cbeta_outliers": 0.0,
+  "chirality_rmsd": 0.0658,
+  "clashscore": 2.99,
+  "clashscore_mmtbx": 2.994,
+  "copies": 1,
+  "copy_b_groups": 0,
+  "copy_b_outliers": 0,
+  "density_flags": 9,
+  "density_peak_residues": [
+   {
+    "atom": "HZ2/-",
+    "chain": "A",
+    "dist": 2.76,
+    "icode": "",
+    "peak": 22.73,
+    "resname": "LYS",
+    "resseq": "97"
+   },
+   {
+    "atom": "C11/-",
+    "chain": "A",
+    "dist": 1.4,
+    "icode": "",
+    "peak": 19.17,
+    "resname": "LYE",
+    "resseq": "202"
+   },
+   {
+    "atom": "HE/-",
+    "chain": "A",
+    "dist": 2.68,
+    "icode": "",
+    "peak": 9.32,
+    "resname": "ARG",
+    "resseq": "5"
+   },
+   {
+    "atom": "O/-",
+    "chain": "A",
+    "dist": 2.83,
+    "icode": "",
+    "peak": 6.1,
+    "resname": "ALA",
+    "resseq": "10"
+   },
+   {
+    "atom": "HE1/-",
+    "chain": "A",
+    "dist": 1.86,
+    "icode": "",
+    "peak": 5.62,
+    "resname": "HIS",
+    "resseq": "15"
+   },
+   {
+    "atom": "SG/-",
+    "chain": "A",
+    "dist": 1.52,
+    "icode": "",
+    "peak": 5.16,
+    "resname": "CYS",
+    "resseq": "6"
+   },
+   {
+    "atom": "C/-",
+    "chain": "A",
+    "dist": 1.16,
+    "icode": "",
+    "peak": 4.67,
+    "resname": "ARG",
+    "resseq": "128"
+   },
+   {
+    "atom": "HE2/-",
+    "chain": "A",
+    "dist": 0.75,
+    "icode": "",
+    "peak": 4.35,
+    "resname": "LYS",
+    "resseq": "1"
+   },
+   {
+    "atom": "OD1/-",
+    "chain": "A",
+    "dist": 1.97,
+    "icode": "",
+    "peak": 4.22,
+    "resname": "ASN",
+    "resseq": "103"
+   },
+   {
+    "atom": "OD2/-",
+    "chain": "A",
+    "dist": 1.97,
+    "icode": "",
+    "peak": 4.21,
+    "resname": "ASP",
+    "resseq": "87"
+   },
+   {
+    "atom": "HH22/-",
+    "chain": "A",
+    "dist": 0.42,
+    "icode": "",
+    "peak": 4.13,
+    "resname": "ARG",
+    "resseq": "73"
+   },
+   {
+    "atom": "HE3/-",
+    "chain": "A",
+    "dist": 1.81,
+    "icode": "",
+    "peak": 3.94,
+    "resname": "LYS",
+    "resseq": "13"
+   },
+   {
+    "atom": "HB/-",
+    "chain": "A",
+    "dist": 0.87,
+    "icode": "",
+    "peak": 3.92,
+    "resname": "ILE",
+    "resseq": "55"
+   },
+   {
+    "atom": "OD2/-",
+    "chain": "A",
+    "dist": 2.11,
+    "icode": "",
+    "peak": 3.86,
+    "resname": "ASP",
+    "resseq": "119"
+   },
+   {
+    "atom": "CA/-",
+    "chain": "A",
+    "dist": 0.85,
+    "icode": "",
+    "peak": 3.8,
+    "resname": "ILE",
+    "resseq": "88"
+   },
+   {
+    "atom": "O/-",
+    "chain": "A",
+    "dist": 1.64,
+    "icode": "",
+    "peak": 3.71,
+    "resname": "GLY",
+    "resseq": "126"
+   },
+   {
+    "atom": "HH21/-",
+    "chain": "A",
+    "dist": 1.75,
+    "icode": "",
+    "peak": 3.64,
+    "resname": "ARG",
+    "resseq": "14"
+   }
+  ],
+  "density_peaks": 17,
+  "density_residues": [
+   {
+    "chain": "A",
+    "icode": "",
+    "max": 1.43,
+    "max_at": "CG/-",
+    "min": -4.89,
+    "min_at": "NZ/-",
+    "resname": "LYS",
+    "resseq": "1"
+   },
+   {
+    "chain": "A",
+    "icode": "",
+    "max": -0.03,
+    "max_at": "C/-",
+    "min": -4.55,
+    "min_at": "NE/-",
+    "resname": "ARG",
+    "resseq": "125"
+   },
+   {
+    "chain": "A",
+    "icode": "",
+    "max": -0.78,
+    "max_at": "CA/-",
+    "min": -4.42,
+    "min_at": "OD1/-",
+    "resname": "ASP",
+    "resseq": "101"
+   },
+   {
+    "chain": "A",
+    "icode": "",
+    "max": 0.41,
+    "max_at": "CA/-",
+    "min": -4.28,
+    "min_at": "SG/-",
+    "resname": "CYS",
+    "resseq": "127"
+   },
+   {
+    "chain": "A",
+    "icode": "",
+    "max": 0.86,
+    "max_at": "C/-",
+    "min": -3.92,
+    "min_at": "CD/-",
+    "resname": "GLN",
+    "resseq": "121"
+   },
+   {
+    "chain": "A",
+    "icode": "",
+    "max": 0.92,
+    "max_at": "C/-",
+    "min": -3.9,
+    "min_at": "CG2/-",
+    "resname": "VAL",
+    "resseq": "109"
+   },
+   {
+    "chain": "A",
+    "icode": "",
+    "max": 1.36,
+    "max_at": "N/-",
+    "min": -3.65,
+    "min_at": "CG1/-",
+    "resname": "ILE",
+    "resseq": "55"
+   },
+   {
+    "chain": "A",
+    "icode": "",
+    "max": 0.17,
+    "max_at": "C/-",
+    "min": -3.59,
+    "min_at": "CZ2/-",
+    "resname": "TRP",
+    "resseq": "62"
+   },
+   {
+    "chain": "A",
+    "icode": "",
+    "max": -0.75,
+    "max_at": "C/-",
+    "min": -3.51,
+    "min_at": "CB/-",
+    "resname": "PRO",
+    "resseq": "70"
+   }
+  ],
+  "dihedral_rmsd": 12.4322,
+  "envelope_a": 2.2,
+  "envelope_waters": 0,
+  "gap": -0.0011074954484275035,
+  "geometry": {
+   "angle": {
+    "max": 5.5507,
+    "mean": 0.7354,
+    "min": 0.0001,
+    "n": 3622,
+    "outliers": []
+   },
+   "angle_z": {
+    "max": 2.3471,
+    "mean": 0.3242,
+    "min": 0.0,
+    "n": 3622,
+    "outliers": []
+   },
+   "bond": {
+    "max": 0.1605,
+    "mean": 0.0111,
+    "min": 0.0,
+    "n": 2030,
+    "outliers": []
+   },
+   "bond_z": {
+    "max": 8.024,
+    "mean": 0.5543,
+    "min": 0.0001,
+    "n": 2030,
+    "outliers": []
+   },
+   "c_beta": {
+    "cbetadev": "ERROR",
+    "outliers": 0.0
+   },
+   "cablam": {
+    "ca_outliers": 0.0,
+    "disfavored": 7.2581,
+    "gui_table": {
+     "column_formats": [
+      "%s",
+      "%s",
+      "%s",
+      "%.5f",
+      "%.5f",
+      "%s",
+      "%.5f",
+      "%.5f",
+      "%.5f"
+     ],
+     "column_labels": [
+      "Chain",
+      "Residue",
+      "Evaluation",
+      "CaBLAM Score",
+      "CA Geometry Score",
+      "Secondary Structure",
+      "Helix Score",
+      "Beta Score",
+      "3-10 Score"
+     ],
+     "column_widths": [
+      125,
+      125,
+      125,
+      125,
+      125,
+      125,
+      125,
+      125,
+      125
+     ],
+     "data": [
+      [
+       " A",
+       "ASP   18 ",
+       "CaBLAM Disfavored",
+       0.0498,
+       0.0258,
+       "",
+       0.0,
+       0.0,
+       0.0,
+       "ERROR",
+       [
+        -13.707,
+        -23.202,
+        11.636
+       ]
+      ],
+      [
+       " A",
+       "TYR   20 ",
+       "CaBLAM Disfavored",
+       0.028,
+       0.2075,
+       "",
+       0.0,
+       0.0,
+       0.0,
+       "ERROR",
+       [
+        -12.867,
+        -24.069,
+        6.251
+       ]
+      ],
+      [
+       " A",
+       "ILE   55 ",
+       "CaBLAM Disfavored",
+       0.0289,
+       0.0107,
+       "",
+       0.0005,
+       0.0,
+       0.0,
+       "ERROR",
+       [
+        1.544,
+        -17.196,
+        12.691
+       ]
+      ],
+      [
+       " A",
+       "ASP   66 ",
+       "CaBLAM Disfavored",
+       0.0321,
+       0.0448,
+       "",
+       0.0,
+       0.026,
+       0.0,
+       "ERROR",
+       [
+        9.837,
+        -9.825,
+        0.363
+       ]
+      ],
+      [
+       " A",
+       "THR   69 ",
+       "CaBLAM Disfavored",
+       0.0152,
+       0.1564,
+       "",
+       0.0,
+       0.0,
+       0.0,
+       "ERROR",
+       [
+        13.412,
+        -14.514,
+        -3.01
+       ]
+      ],
+      [
+       " A",
+       "ASN   74 ",
+       "CaBLAM Disfavored",
+       0.0394,
+       0.2477,
+       "try beta sheet",
+       0.0,
+       0.0191,
+       0.0,
+       "ERROR",
+       [
+        3.436,
+        -13.259,
+        -4.822
+       ]
+      ],
+      [
+       " A",
+       "ASP  101 ",
+       "CaBLAM Disfavored",
+       0.0198,
+       0.0155,
+       "",
+       0.0,
+       0.0106,
+       0.0,
+       "ERROR",
+       [
+        -3.905,
+        -25.768,
+        -3.466
+       ]
+      ],
+      [
+       " A",
+       "ASN  103 ",
+       "CaBLAM Disfavored",
+       0.0255,
+       0.0634,
+       "",
+       0.0,
+       0.0,
+       0.0,
+       "ERROR",
+       [
+        -2.995,
+        -30.823,
+        -0.794
+       ]
+      ],
+      [
+       " A",
+       "CYS  115 ",
+       "CaBLAM Disfavored",
+       0.0288,
+       0.2583,
+       "",
+       0.0147,
+       0.0,
+       0.0,
+       "ERROR",
+       [
+        -1.333,
+        -32.167,
+        14.222
+       ]
+      ]
+     ]
+    },
+    "outliers": 0.0
+   },
+   "chirality": {
+    "max": 0.1813,
+    "mean": 0.0658,
+    "min": 0.0001,
+    "n": 144,
+    "outliers": []
+   },
+   "clash": {
+    "clashes": "ERROR",
+    "score": 2.994
+   },
+   "dihedral": {
+    "max": 86.9379,
+    "mean": 12.4322,
+    "min": 0.0005,
+    "n": 699,
+    "outliers": [
+     [
+      939,
+      940,
+      962,
+      963
+     ]
+    ]
+   },
+   "molprobity_score": 1.0899,
+   "nonbonded": {
+    "max": 4.7,
+    "mean": 3.8299,
+    "min": 1.7672,
+    "n": 37671
+   },
+   "omega": {
+    "cis_general": 0.0,
+    "cis_proline": 0.0,
+    "n_twisted_general": 0,
+    "omegalyze": "ERROR",
+    "twisted_general": 0.0,
+    "twisted_proline": 0.0
+   },
+   "parallelity": {
+    "max": 0.0,
+    "mean": 0.0,
+    "min": 0.0,
+    "n": 0
+   },
+   "planarity": {
+    "max": 0.2074,
+    "mean": 0.012,
+    "min": 0.0,
+    "n": 317,
+    "protein_planes_max_dev": [
+     {
+      "id": " ARG A  14 ",
+      "max_dev": 0.0041,
+      "mean_dev": 0.0009,
+      "resname": "ARG"
+     },
+     {
+      "id": " TYR A  20 ",
+      "max_dev": 0.0218,
+      "mean_dev": 0.0036,
+      "resname": "TYR"
+     },
+     {
+      "id": " PHE A  38 ",
+      "max_dev": 0.0122,
+      "mean_dev": 0.0023,
+      "resname": "PHE"
+     },
+     {
+      "id": " TRP A 111 ",
+      "max_dev": 0.0161,
+      "mean_dev": 0.0026,
+      "resname": "TRP"
+     },
+     {
+      "id": " HIS A  15 ",
+      "max_dev": 0.0057,
+      "mean_dev": 0.0037,
+      "resname": "HIS"
+     }
+    ],
+    "protein_planes_max_dev_noH": [
+     {
+      "id": " ARG A  14 ",
+      "max_dev": 0.002,
+      "mean_dev": 0.0003,
+      "resname": "ARG"
+     },
+     {
+      "id": " TYR A  20 ",
+      "max_dev": 0.0182,
+      "mean_dev": 0.0034,
+      "resname": "TYR"
+     },
+     {
+      "id": " PHE A  38 ",
+      "max_dev": 0.0097,
+      "mean_dev": 0.002,
+      "resname": "PHE"
+     },
+     {
+      "id": " TRP A 123 ",
+      "max_dev": 0.0149,
+      "mean_dev": 0.0026,
+      "resname": "TRP"
+     },
+     {
+      "id": " HIS A  15 ",
+      "max_dev": 0.0057,
+      "mean_dev": 0.0037,
+      "resname": "HIS"
+     }
+    ]
+   },
+   "rama_z": "ERROR",
+   "ramachandran": {
+    "allowed": 0.7937,
+    "favored": 99.2063,
+    "outliers": 0.0,
+    "ramalyze": "ERROR"
+   },
+   "rotamer": {
+    "allowed": 5.6604,
+    "favored": 94.3396,
+    "outliers": 0.0,
+    "rotalyze": "ERROR"
+   }
+  },
+  "holton_error": "script, tcsh or gnuplot absent",
+  "holton_we": null,
+  "model": "/scratch/c2/runs/T1edf38/prep/model.pdb",
+  "n_anisou": 1034,
+  "n_atoms": 2159,
+  "n_free": 2337,
+  "n_h": 970,
+  "n_nonwater_iso_heavy": 0,
+  "n_reflections": 46762,
+  "n_residues_nonwater": 130,
+  "n_water_atoms": 155,
+  "n_water_iso": 155,
+  "n_work": 44425,
+  "omega_cis_general": 0.0,
+  "omega_cis_proline": 0.0,
+  "omega_twisted_general": 0.0,
+  "peak_max": 25.22,
+  "peak_min": -5.43,
+  "planarity_rmsd": 0.012,
+  "r_free": 0.2136053203552808,
+  "r_free_report": 0.2096748520271472,
+  "r_free_select": 0.2176519526695089,
+  "r_work": 0.2147128158037083,
+  "rama_favored_pct": 99.2063,
+  "rama_n_outliers": 0,
+  "rama_n_residues": 126,
+  "rama_outliers_pct": 0.0,
+  "rota_n_outliers": 0,
+  "rota_pct": 0.0,
+  "rota_pct_mmtbx": 0.0,
+  "scored_utc": "2026-12-01T07:52:15Z",
+  "sha256": "f42eab69f187e8889dbc9ddb6dae7ba09dcf1e6b545cfa93dc22eae143c782f1",
+  "water_clashes": 0,
+  "water_in_density": 0,
+  "water_occ_sum": 153.96,
+  "water_overlap_occ": 0,
+  "water_overlaps": 0
+ }
+}

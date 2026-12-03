@@ -1,0 +1,282 @@
+{
+ "bunker": {
+  "applied_after_frozen_check": false,
+  "applied_at": "2026-12-01T07:52:15Z",
+  "fraction": 0.02,
+  "n": 1960,
+  "pre_bunker_sha256": {
+   "data_flags_mtz": "215f21748222faea4d6f405de8ba2443042612547e4a06ffb5614b9533fc3fa0",
+   "data_mtz": "59a367c0e015d52b9437bc08f04c6870215f13f5a17306217a6bbe5686712f0f",
+   "flags_mtz": "e573654e8bd3a0bd29cdf98ab524449a777d66d95dab0abefe946ae74cf6ed94",
+   "split_mtz": "e6c4cfe9bb4e957d64297eefbcdfff778de87a4b065de76120fbfe8def53215f"
+  },
+  "seed": 2745821158,
+  "vault_json": "/scratch/c2/runs/Ta95134/vault/bunker.json",
+  "vault_json_sha256": "ffec17fe85551634355d9ffc8e1384dcb7dadf23164cf6d5692754e8a938da42",
+  "vault_mtz": "/scratch/c2/runs/Ta95134/vault/bunker.mtz",
+  "vault_mtz_sha256": "a6146df524142b85a9fd52d21ee90f30735bb380af664eb97f9edf25b59c521f"
+ },
+ "chain_aliases": {},
+ "columns_present": [
+  "F_meas_au",
+  "F_meas_sigma_au",
+  "intensity_meas",
+  "intensity_sigma",
+  "pdbx_r_free_flag",
+  "status"
+ ],
+ "convention": {
+  "free_symbol": "f",
+  "source": "_refln.status"
+ },
+ "d_min": 1.0100012156582843,
+ "data_choice": {
+  "coverage": {
+   "amplitudes": {
+    "n_measured_rows": 102990,
+    "n_null": 12,
+    "n_usable": 102978,
+    "n_zero_placeholder": 0,
+    "n_zero_value": 0
+   },
+   "intensities": {
+    "n_measured_rows": 102990,
+    "n_null": 0,
+    "n_usable": 102990,
+    "n_zero_placeholder": 0,
+    "n_zero_value": 0
+   }
+  },
+  "kind": "intensities",
+  "labels": [
+   "IMEAN",
+   "SIGIMEAN"
+  ],
+  "reason": "merged intensities present and populated; phenix.refine applies French-Wilson",
+  "sigma_tag": "intensity_sigma",
+  "value_tag": "intensity_meas"
+ },
+ "data_flags_mtz": "/scratch/c2/runs/Ta95134/prep/data_flags.mtz",
+ "data_flags_mtz_sha256": "06c3a4db2c78d7725e89a04f62da963ee640341204679990f8f2fd65e52dbf2a",
+ "data_labels": "IMEAN,SIGIMEAN",
+ "data_mtz": "/scratch/c2/runs/Ta95134/prep/data.mtz",
+ "data_mtz_sha256": "adc475b9188b562e66961e49945d94c2257396d41afb01ab6005f774a8c098ba",
+ "deposited_tls": {
+  "n_groups": 0,
+  "n_rows": 0,
+  "rows": [],
+  "selections": []
+ },
+ "flag_label": "R-free-flags",
+ "flags_mtz": "/scratch/c2/runs/Ta95134/prep/flags.mtz",
+ "flags_mtz_sha256": "2ac388a18e966ffa4123589584e27c92da5d7436f54c2d936629de0009db9635",
+ "flags_source": "inherited",
+ "fraction_free": 0.052084,
+ "intensities_or_amplitudes": "intensities",
+ "ligand_cifs": [],
+ "model_pdb": "/scratch/c2/runs/Ta95134/prep/model.pdb",
+ "model_pdb_sha256": "b8a86c625e66f25991ecb3b7cb5205494e587bedd46c9e40116ddc1515761909",
+ "n_dropped_missing_value": 0,
+ "n_dropped_unmeasured": 2817,
+ "n_dropped_zero_amplitude": 0,
+ "n_free": 5259,
+ "n_free_in_file": 5262,
+ "n_reflections": 100967,
+ "n_reflections_in_file": 101030,
+ "n_report": 2630,
+ "n_report_in_file": 2631,
+ "n_rows_in_sf": 105807,
+ "n_select": 2629,
+ "n_select_in_file": 2631,
+ "n_sleep": 0,
+ "n_sleep_hidden_from_phenix": 0,
+ "n_work": 95708,
+ "n_work_in_file": 95768,
+ "residue_aliases": {},
+ "sf_block": "r7loesf",
+ "sf_sha256": "7c17ff019c496584908ae1a5d8ad94121131625e205d367d6c3cb40d8e481c69",
+ "sf_source": "vault/_source (sha256 7c17ff019c496584908ae1a5d8ad94121131625e205d367d6c3cb40d8e481c69)",
+ "space_group": "P 32 2 1",
+ "split": {
+  "method": "free reflections sorted by (-d, h, k, l), 20 equal-count shells, random.Random(2576680406).shuffle per shell (one generator), dealt round robin to select/report",
+  "n_parts": 2,
+  "n_shells": 20,
+  "seed": 2576680406,
+  "shells": [
+   {
+    "d_max": 15.0195,
+    "d_min": 2.8412,
+    "n": 263,
+    "n_report": 131,
+    "n_select": 132,
+    "shell": 1
+   },
+   {
+    "d_max": 2.8366,
+    "d_min": 2.224,
+    "n": 263,
+    "n_report": 132,
+    "n_select": 131,
+    "shell": 2
+   },
+   {
+    "d_max": 2.224,
+    "d_min": 1.9214,
+    "n": 263,
+    "n_report": 131,
+    "n_select": 132,
+    "shell": 3
+   },
+   {
+    "d_max": 1.9214,
+    "d_min": 1.7458,
+    "n": 263,
+    "n_report": 132,
+    "n_select": 131,
+    "shell": 4
+   },
+   {
+    "d_max": 1.7458,
+    "d_min": 1.6279,
+    "n": 264,
+    "n_report": 132,
+    "n_select": 132,
+    "shell": 5
+   },
+   {
+    "d_max": 1.6278,
+    "d_min": 1.5265,
+    "n": 263,
+    "n_report": 131,
+    "n_select": 132,
+    "shell": 6
+   },
+   {
+    "d_max": 1.5265,
+    "d_min": 1.4588,
+    "n": 263,
+    "n_report": 132,
+    "n_select": 131,
+    "shell": 7
+   },
+   {
+    "d_max": 1.4584,
+    "d_min": 1.3902,
+    "n": 263,
+    "n_report": 131,
+    "n_select": 132,
+    "shell": 8
+   },
+   {
+    "d_max": 1.3899,
+    "d_min": 1.3326,
+    "n": 263,
+    "n_report": 132,
+    "n_select": 131,
+    "shell": 9
+   },
+   {
+    "d_max": 1.3311,
+    "d_min": 1.281,
+    "n": 263,
+    "n_report": 131,
+    "n_select": 132,
+    "shell": 10
+   },
+   {
+    "d_max": 1.281,
+    "d_min": 1.2436,
+    "n": 263,
+    "n_report": 132,
+    "n_select": 131,
+    "shell": 11
+   },
+   {
+    "d_max": 1.2436,
+    "d_min": 1.2066,
+    "n": 263,
+    "n_report": 131,
+    "n_select": 132,
+    "shell": 12
+   },
+   {
+    "d_max": 1.2062,
+    "d_min": 1.1724,
+    "n": 263,
+    "n_report": 132,
+    "n_select": 131,
+    "shell": 13
+   },
+   {
+    "d_max": 1.1722,
+    "d_min": 1.1478,
+    "n": 263,
+    "n_report": 131,
+    "n_select": 132,
+    "shell": 14
+   },
+   {
+    "d_max": 1.1477,
+    "d_min": 1.1207,
+    "n": 263,
+    "n_report": 132,
+    "n_select": 131,
+    "shell": 15
+   },
+   {
+    "d_max": 1.12,
+    "d_min": 1.095,
+    "n": 264,
+    "n_report": 132,
+    "n_select": 132,
+    "shell": 16
+   },
+   {
+    "d_max": 1.095,
+    "d_min": 1.0729,
+    "n": 263,
+    "n_report": 131,
+    "n_select": 132,
+    "shell": 17
+   },
+   {
+    "d_max": 1.0729,
+    "d_min": 1.052,
+    "n": 263,
+    "n_report": 132,
+    "n_select": 131,
+    "shell": 18
+   },
+   {
+    "d_max": 1.052,
+    "d_min": 1.0321,
+    "n": 263,
+    "n_report": 131,
+    "n_select": 132,
+    "shell": 19
+   },
+   {
+    "d_max": 1.0321,
+    "d_min": 1.0105,
+    "n": 263,
+    "n_report": 132,
+    "n_select": 131,
+    "shell": 20
+   }
+  ]
+ },
+ "split_mtz": "/scratch/c2/runs/Ta95134/prep/split.mtz",
+ "split_mtz_sha256": "6e6bb9f0a15052ff112ce1cc8bc521e1cd5b583ba96024d2c05eb80a8c7406c3",
+ "split_version": "stratified 2-way (this file's split v2-style)",
+ "target": "Ta95134",
+ "test_flag_value": 0,
+ "unit_cell": [
+  60.078,
+  60.078,
+  96.266,
+  90.0,
+  90.0,
+  120.0
+ ],
+ "written_at": "2026-12-01T07:52:14Z"
+}

@@ -1,0 +1,277 @@
+{
+ "bunker": {
+  "applied_after_frozen_check": false,
+  "applied_at": "2026-12-01T07:52:12Z",
+  "fraction": 0.02,
+  "n": 500,
+  "pre_bunker_sha256": {
+   "data_flags_mtz": "0d59e209776bfb7d420772848517dfe51aa43472a67d3c2d94d2b88a232c0f25",
+   "data_mtz": "c7d4906dbee2d55600a70dbd1e2406f3b16f2c00413260183a6de9810b665a3c",
+   "flags_mtz": "2efe4379fc6daea0aba37e76e1a5af4ee9d34c91c567958fba15ccef9b4e8f2e",
+   "split_mtz": "c47c311c275da23cf76ea08689d736aecb553d5f028a6134a63a0f9ad357fc9d"
+  },
+  "seed": 3308596916,
+  "vault_json": "/scratch/c2/runs/Tb2efb7/vault/bunker.json",
+  "vault_json_sha256": "aeee676300f81a303ac4acfdf73912a19ae6eb150597bd155e8de5a38817d4f3",
+  "vault_mtz": "/scratch/c2/runs/Tb2efb7/vault/bunker.mtz",
+  "vault_mtz_sha256": "8b14e96622a865cb9645a252b37ed30c7e0e83727247b39d0f28345e408bfd9a"
+ },
+ "chain_aliases": {
+  "AAA": "A",
+  "BBB": "B"
+ },
+ "columns_present": [
+  "F_meas_au",
+  "F_meas_sigma_au",
+  "pdbx_r_free_flag",
+  "status"
+ ],
+ "convention": {
+  "free_symbol": "f",
+  "source": "_refln.status"
+ },
+ "d_min": 1.5498620410619102,
+ "data_choice": {
+  "coverage": {
+   "amplitudes": {
+    "n_measured_rows": 26278,
+    "n_null": 0,
+    "n_usable": 26278,
+    "n_zero_placeholder": 0,
+    "n_zero_value": 0
+   },
+   "intensities": null
+  },
+  "kind": "amplitudes",
+  "labels": [
+   "FP",
+   "SIGFP"
+  ],
+  "reason": "no merged intensities; amplitudes are all there is",
+  "sigma_tag": "F_meas_sigma_au",
+  "value_tag": "F_meas_au"
+ },
+ "data_flags_mtz": "/scratch/c2/runs/Tb2efb7/prep/data_flags.mtz",
+ "data_flags_mtz_sha256": "e3a280267cbffabbada8a7c0efb84b4a991e83388258eb0e240d32b29e4c3361",
+ "data_labels": "FP,SIGFP",
+ "data_mtz": "/scratch/c2/runs/Tb2efb7/prep/data.mtz",
+ "data_mtz_sha256": "6ac72c0770bfd2bdad7a1ec8eecb4abf185207357945315c74167d1b7e94c76f",
+ "deposited_tls": {
+  "n_groups": 0,
+  "n_rows": 0,
+  "rows": [],
+  "selections": []
+ },
+ "flag_label": "R-free-flags",
+ "flags_mtz": "/scratch/c2/runs/Tb2efb7/prep/flags.mtz",
+ "flags_mtz_sha256": "5e429b50b1f9cf1728f7a60e73531f23f2b4d2e1125c15c187e41c3cd7a186ce",
+ "flags_source": "inherited",
+ "fraction_free": 0.047056,
+ "intensities_or_amplitudes": "amplitudes",
+ "ligand_cifs": [],
+ "model_pdb": "/scratch/c2/runs/Tb2efb7/prep/model.pdb",
+ "model_pdb_sha256": "5459757623944b2db6fd3eca191705fa7c5c969bd7caca8fe7881ea9624deced",
+ "n_dropped_missing_value": 0,
+ "n_dropped_unmeasured": 449,
+ "n_dropped_zero_amplitude": 0,
+ "n_free": 1213,
+ "n_free_in_file": 1213,
+ "n_reflections": 25778,
+ "n_reflections_in_file": 25778,
+ "n_report": 606,
+ "n_report_in_file": 606,
+ "n_rows_in_sf": 26727,
+ "n_select": 607,
+ "n_select_in_file": 607,
+ "n_sleep": 0,
+ "n_sleep_hidden_from_phenix": 0,
+ "n_work": 24565,
+ "n_work_in_file": 24565,
+ "residue_aliases": {},
+ "sf_block": "r8q0rsf",
+ "sf_sha256": "bb0fd4dbce582873e34ebf7268b1a1584b75f1534a05bfd0d7200d21e7499d10",
+ "sf_source": "vault/_source (sha256 bb0fd4dbce582873e34ebf7268b1a1584b75f1534a05bfd0d7200d21e7499d10)",
+ "space_group": "C 1 2 1",
+ "split": {
+  "method": "free reflections sorted by (-d, h, k, l), 20 equal-count shells, random.Random(533360203).shuffle per shell (one generator), dealt round robin to select/report",
+  "n_parts": 2,
+  "n_shells": 20,
+  "seed": 533360203,
+  "shells": [
+   {
+    "d_max": 15.1913,
+    "d_min": 4.4563,
+    "n": 61,
+    "n_report": 30,
+    "n_select": 31,
+    "shell": 1
+   },
+   {
+    "d_max": 4.4427,
+    "d_min": 3.3392,
+    "n": 60,
+    "n_report": 30,
+    "n_select": 30,
+    "shell": 2
+   },
+   {
+    "d_max": 3.3392,
+    "d_min": 2.9267,
+    "n": 61,
+    "n_report": 31,
+    "n_select": 30,
+    "shell": 3
+   },
+   {
+    "d_max": 2.9245,
+    "d_min": 2.6468,
+    "n": 61,
+    "n_report": 30,
+    "n_select": 31,
+    "shell": 4
+   },
+   {
+    "d_max": 2.6447,
+    "d_min": 2.5055,
+    "n": 60,
+    "n_report": 30,
+    "n_select": 30,
+    "shell": 5
+   },
+   {
+    "d_max": 2.5054,
+    "d_min": 2.3484,
+    "n": 61,
+    "n_report": 31,
+    "n_select": 30,
+    "shell": 6
+   },
+   {
+    "d_max": 2.3471,
+    "d_min": 2.2145,
+    "n": 61,
+    "n_report": 30,
+    "n_select": 31,
+    "shell": 7
+   },
+   {
+    "d_max": 2.2109,
+    "d_min": 2.1062,
+    "n": 60,
+    "n_report": 30,
+    "n_select": 30,
+    "shell": 8
+   },
+   {
+    "d_max": 2.1058,
+    "d_min": 2.0284,
+    "n": 61,
+    "n_report": 31,
+    "n_select": 30,
+    "shell": 9
+   },
+   {
+    "d_max": 2.0281,
+    "d_min": 1.9512,
+    "n": 60,
+    "n_report": 30,
+    "n_select": 30,
+    "shell": 10
+   },
+   {
+    "d_max": 1.9482,
+    "d_min": 1.8906,
+    "n": 61,
+    "n_report": 30,
+    "n_select": 31,
+    "shell": 11
+   },
+   {
+    "d_max": 1.8899,
+    "d_min": 1.8379,
+    "n": 61,
+    "n_report": 31,
+    "n_select": 30,
+    "shell": 12
+   },
+   {
+    "d_max": 1.8373,
+    "d_min": 1.7909,
+    "n": 60,
+    "n_report": 30,
+    "n_select": 30,
+    "shell": 13
+   },
+   {
+    "d_max": 1.7909,
+    "d_min": 1.7511,
+    "n": 61,
+    "n_report": 30,
+    "n_select": 31,
+    "shell": 14
+   },
+   {
+    "d_max": 1.7511,
+    "d_min": 1.7122,
+    "n": 61,
+    "n_report": 31,
+    "n_select": 30,
+    "shell": 15
+   },
+   {
+    "d_max": 1.7113,
+    "d_min": 1.6806,
+    "n": 60,
+    "n_report": 30,
+    "n_select": 30,
+    "shell": 16
+   },
+   {
+    "d_max": 1.6799,
+    "d_min": 1.6471,
+    "n": 61,
+    "n_report": 30,
+    "n_select": 31,
+    "shell": 17
+   },
+   {
+    "d_max": 1.6465,
+    "d_min": 1.6163,
+    "n": 61,
+    "n_report": 31,
+    "n_select": 30,
+    "shell": 18
+   },
+   {
+    "d_max": 1.6152,
+    "d_min": 1.5849,
+    "n": 60,
+    "n_report": 30,
+    "n_select": 30,
+    "shell": 19
+   },
+   {
+    "d_max": 1.5845,
+    "d_min": 1.5519,
+    "n": 61,
+    "n_report": 30,
+    "n_select": 31,
+    "shell": 20
+   }
+  ]
+ },
+ "split_mtz": "/scratch/c2/runs/Tb2efb7/prep/split.mtz",
+ "split_mtz_sha256": "ff1e6ca890663a3d3a472815de29188b614c8c61536dd5dc7dcff4205e8c7056",
+ "split_version": "stratified 2-way (this file's split v2-style)",
+ "target": "Tb2efb7",
+ "test_flag_value": 0,
+ "unit_cell": [
+  134.12,
+  31.29,
+  46.1,
+  90.0,
+  108.648,
+  90.0
+ ],
+ "written_at": "2026-12-01T07:52:12Z"
+}

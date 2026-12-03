@@ -1,0 +1,1 @@
+S0002 2026-12-01T10:00:58Z rotamer-finder split_conformations parent S0001 | 6 copies from shake, riding H, 20 macro-cycles | R-free 0.26324 -> 0.26582 R-work 0.22139 -> 0.17465 gap +0.0493 clash 12.0 rota 5.6 % | atoms 20286 waters 1116 altlocs ABCDEF anisou 0 | BUILD

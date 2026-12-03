@@ -2,7 +2,7 @@
 
 > In development. Refined by an agent that was prompted to follow a procedure based on Passmore et al. (2026), with PDB 44PS as the reference model; see the [citation](../../README.md#citation).
 
-**Status: improved.** The released model is a six-conformer ensemble with an R-free of 0.0728 on the deposited free set. The re-refined deposited model (S0001, the common recipe) scores 0.1095 and the deposited model as scored (S0000) 0.1175 on the same reflections. This is the model in force on 2026-11-05; the run may continue.
+**Status: improved.** The released model (S1203) is a six-conformer ensemble with an R-free of 0.0703 on the deposited free set (0.0690 with the structured solvent field of the refinement). The re-refined deposited model (S0001) scores 0.1087 with the same scorer, and the deposited model as scored (S0000) 0.1175. **The vault was read on 2026-12-03 at this model** (the operator's read; 3 400 held-out work reflections): R-vault 0.1049 → 0.0688 from S0001 to S1203, against R-free 0.1084 → 0.0698 in the same read.
 
 | | |
 |---|---|
@@ -10,119 +10,79 @@
 | Space group | C 1 2 1 |
 | Data | amplitudes (FP,SIGFP); 174 924 reflections in the working files, 166 212 work and 8 712 free |
 | Free set | the deposition's own flags, inherited unchanged (4.98 %); select / report halves 4 356 / 4 356 |
-| Vault | 3 400 work reflections (2 %) removed from every working file at preprocessing; read at S0011 and at S0053, siblings of this lineage; not read on this lineage |
+| Vault | 3 400 work reflections (2 %) removed from every working file at preprocessing; read on 2026-12-03 at S1203 (the operator's read) |
 | Deposited refinement program | PHENIX |
 | Released by the PDB | 2020-12-09 |
-| Primary citation | Fragment binding to the Nsp3 macrodomain of SARS-CoV-2 identified through crystallographic screening and computational docking (Sci Adv 2021), DOI 10.1126/sciadv.abf8711 |
-| Harness | prism-science/agentic-refinement, branch `manzuoni/nov03-consolidated`, commit 62eeafa (pull request #70 to `main`) for 7KR0, 8C5N and 3TC7 of 2026-11-05; branch `manzuoni/oct28-trials`, commit 25ec394, for 7R2H of 2026-11-02; the models of 2026-10-21: branch `manzuoni/hierarchical_refinement`, commit bfed380 (merged into `main` as 7d62e84) |
-| Run | handle Tff1b3f_x, step S0144, 2026-11-05 08:16:28 UTC |
+| Primary citation | Fragment binding to the Nsp3 macrodomain of SARS-CoV-2 identified through crystallographic screening and computational docking. (Sci Adv 2021), DOI 10.1126/sciadv.abf8711 |
+| Harness | prism-science/agentic-refinement, branch `manzuoni/sp-harness-nov03`: the hierarchical multi-agent harness (a Coordinator and workers for refinement, solvent, rotamers, connectivity and custom scripts), with the scorer and the tools of `manzuoni/nov03-consolidated` |
+| Run | run 10 of the campaign of 2026-11-21, model 5.b; parent S0144 (the release of 2026-11-05) |
 | Phenix | 2.1-6048 |
-| Gate | ΔR-free ≤ −2σ against the control (σ = 0.00016 from three seeds), gap widened by at most 0.002, gap ≤ 0.0300 or not above the control's, clashscore ≤ 15, rotamer outliers ≤ 1.5 % or not above the control's |
 
 ## The three models on the same flags
 
-All three are scored by the harness gate: a fresh cctbx fmodel on the working data with every reflection, no outlier
-rejection. S0000 is the deposited model as anonymised at preprocessing; S0001 is that model after the common recipe
-(phenix.refine, 10 macro-cycles, three seeds, the median), the baseline that every gain is measured against; the
-release is the model in force. Geometry from phenix.clashscore (hydrogens kept), rotalyze and ramalyze; the
-MolProbity score from those three.
+S0000 is the deposited model as anonymised at preprocessing, and S0001 is that model after the common recipe (phenix.refine, 10 macro-cycles, three seeds, the median): the baseline of every comparison. The S0000 column is the record of the preprocessing. The S0001 and S1203 columns come from the scorer of the hierarchical harness with the flat bulk-solvent mask, geometry from MolProbity (hydrogens kept); the row below R-free gives the value with the structured solvent field that the refinement of S1203 used. wE is the weighted geometry energy for each conformer; RSCC is the real-space correlation of each conformer of each residue with the work-only map.
 
-| | Deposited as scored (S0000) | Re-refined (S0001) | This release (S0144) |
+| | Deposited as scored (S0000) | Re-refined (S0001) | This release (S1203) |
 |---|---|---|---|
-| R-free | 0.1175 | 0.1095 | **0.0728** |
-| R-work | 0.1104 | 0.1005 | 0.0461 |
-| Gap R-free − R-work | 0.0071 | 0.0089 | 0.0266 |
-| R-free on the select / report halves | 0.1182 / 0.1168 | 0.1085 / 0.1104 | 0.0750 / 0.0705 |
-| Clashscore (phenix.clashscore, hydrogens kept) | 4.3 | 5.3 | 5.8 |
-| Rotamer outliers | 0.89 % | 1.33 % | 1.77 % |
-| Ramachandran outliers / favoured | 0.0 % / 99.4 % | 0.0 % / 98.8 % | 0.0 % / 98.2 % |
-| Bond RMSD / angle RMSD | 0.021 Å / 0.99° | 0.008 Å / 1.10° | 0.008 Å / 1.01° |
-| MolProbity score | 1.21 | 1.38 | 1.51 |
+| R-free | 0.1175 | 0.1087 | **0.0703** |
+| R-free with the structured solvent field |  |  | 0.0690 |
+| R-vault (read 2026-12-03) |  | 0.1049 | 0.0688 |
+| R-work | 0.1104 | 0.0995 | 0.0514 |
+| Gap R-free − R-work | 0.0071 | 0.0092 | 0.0189 |
+| Clashscore | 4.3 | 5.3 | 0.4 |
+| Rotamer outliers | 0.89 % | 1.33 % | 0.24 % |
+| Ramachandran outliers / favoured | 0.0 % / 99.4 % | 0.0 % / 98.7 % | 0.0 % / 97.3 % |
+| Bond RMSZ / angle RMSZ |  | 0.40 / 0.66 | 0.38 / 0.71 |
+| MolProbity score | 1.21 | 1.38 | 0.77 |
+| wE |  | 751 | 139 |
+| RSCC, mean / share below 0.8 |  | 0.976 / 0.76 % | 0.988 / 0.00 % |
 | Conformers | 1 (altlocs ABCD on some residues) | 1 (altlocs ABCD on some residues) | 6, altlocs ABCDEF |
-| Atoms (of which H) | 4 300 (1 990) | 4 391 (1 990) | 18 184 (7 722) |
-| Waters, occupancy sum | 316, 309 | 407, 298 | 2 770, 545 |
-| ANISOU records | 2 310 | 2 269 | 10 334 |
+| Atoms (of which H) | 4 300 (1 990) | 4 391 (1 990) | 17 539 (7 722) |
+| Waters, occupancy sum | 316, 309 | 407, 298 | 2 125, 441 |
+| ANISOU records | 2 310 | 2 269 | 9 755 |
 
 The entry's own header reports R-free 0.1172 and R-work 0.1099 on its own flags.
 
 ## What the model is
 
-Six complete conformers of the protein (altlocs A to F), each at occupancy 1/6, refined together against the working
-data with riding hydrogens, anisotropic ADPs on every protein atom and on the waters, restraint weights wc 0.3 / wu 0.25,
-and every water occupancy held at its conformer share: a lettered water (one conformer) at 1/6, a shared water (blank
-altloc, all six) at 1. No water occupancy is refined; the 2026-10-21 release refined them. Ligands and ions are single.
-The ensemble is the deliverable; it is not merged back into one model.
+Six complete conformers of the protein (altlocs A to F) with anisotropic ADPs, riding hydrogens, one water copy for each
+conformer and a structured solvent field in place of the flat bulk-solvent mask. It starts from S0144 and went through ten
+runs of the harness. The gains over S0144 came from the clash weight (240) with tighter restraint weights, the solvent field,
+water picks with a hydrogen-bond partner, and repairs of single conformers.
 
-The model came from the deposited file in 147 recorded steps (S0004 to S0150; the record of S0000 to S0003 is in the
-`refinement/S0000/` and `S0001/` files), 26 of them accepted and 3 builds, in the main run and its forks: the held-water
-fork (Tff1b3f_held, then Tff1b3f_held2), the trial fork of 2026-10-28 (Tff1b3f_oct28), the clash fork of 2026-11-03
-(Tff1b3f_nqh) and the exploratory fork of 2026-11-04 (Tff1b3f_x). The lineage of S0144: anisotropic
-water ADPs (S0006); the six-conformer split from shake (S0007, a build); the held-water rule (S0082, a build: every water set
-to its conformer share, occupancy refinement off); water picks at 4, 4 and 3σ on work-only difference maps (S0084, S0085,
-S0088); anisotropic water ADPs three times (S0090 to S0092); a pick at 2.5σ (S0094); a 20-cycle convergence step (S0098);
-conformer B-factors more than 3 times apart reset to the site median (S0103, a repair); a pick at 2.5σ that puts no water
-within 2.6 Å of a protein atom of any conformer, the range-of-motion rule (S0105, R-free 0.0723, the lowest of the
-line); the same B-factor reset again (S0112, a repair: conformer-B outliers 109 → 50, R-free +1.1σ against the control),
-the release of 2026-11-02; B to occupancy for conformers whose side-chain B is above twice the site median (S0120, R-free
-0.0724); then the clash term (Phenix's nonbonded weight, which phenix.refine sets to 16 at this resolution): 300 (S0124,
-clashscore 13.6 → 2.6 for +6.4σ, explored rather than refused), 200 (S0128), B to occupancy again (S0135, 0.0726 / 6.4)
-and 40 (S0144, held as the standing weight from then on).
-From S0082 on, the Coot checks gated every step (waters in protein density, conformer-B outliers, residues beyond ±3.5σ
-and next to positive peaks, the tallest peak, Holton's geometry energy wE). Refused after S0105: anisotropic water ADPs
-(S0106), the Phenix restraint weights 1 / 1 (S0107, +6.2σ), a convergence step (S0108), the peak repair (S0109) and
-Untangler's relabel on two trees (S0110, S0113). From 2026-11-04 the gate's verdict was advisory and a Referee kept
-or set aside each step (seven rounds of parallel levers): hydrogens refined individually, the clash term at 110 to 300,
-B to occupancy at 1.5, and Untangler on every head were set aside or refused; at the standing weight 40 the line
-converged (R-free 0.0727 to 0.0728, clashscore 5.6 to 6.0).
-
-The gate judged every change against a control, the parent refined with the same command and seeds, and accepted an
-improving change only when R-free fell by at least 2σ of the run's noise floor with the gap and the geometry inside their
-bounds. From 2026-10-27 the gate also holds the model checks of `docs/METHOD.md` (waters in protein density, conformer-B
-outliers, residues in difference density, the tallest peak, Holton's wE) and accepts a repair: a change that lowers one
-check with R-free not worse than 2σ against its control.
-`refinement/steps.md` lists every step with its verdict and `refinement/score_history.txt` is the hash-chained record
-the gate wrote.
+Each change of a run was one step with a parent model, a refinement beside a control, the scorecard of the two and a verdict. No decision used held-out reflections of any kind, and every map that placed or moved an atom excluded the free set.
 
 ## Caveats
 
-- **The vault was read on 2026-10-22 at S0053 (the release of 2026-10-21; also S0011 on 2026-10-18)** (the operator's read; 3 400 held-out work reflections): R-vault 0.1054 → 0.0725 from S0001 to that model, against R-free 0.1095 → 0.0726 on the deposited free set; the difference of the two changes is +1.2 σ of the sampling noise (σ 0.0032). The vault confirms the gain within the noise. That model is a sibling of this lineage, which forks before it and has not been read. No decision used held-out reflections of any kind, and every map that placed or moved an atom excluded the free set.
-- **The reference model scores lower.** PDB 44PS, the six-conformation model of these data from Passmore et al. (2026) and the reference model the agent was given, scores R-free 0.0657 and R-work 0.0485 on the same free set (scored 2026-10-03 by the earlier campaign's scorer), against 0.0728 / 0.0461 for this release. This release does not reach the reference.
-- **This release trades R-free for geometry.** Against the release of 2026-11-02 (S0112: R-free 0.0725, clashscore 12.7, wE 575) this model reads R-free 0.0728 (+0.0003, about 2σ of the seed noise) with clashscore 5.8 and wE 386: the clash term at weight 40 against Phenix's own 16. Heavier weights (110 to 300) took the clashscore to 2.5 to 3.9 at 3 to 8σ of R-free and are not released.
-- **Conformer-B outliers rose to 191** (50 at S0112): the B-to-occupancy steps (S0120, S0135) move a conformer's excess B into its occupancy and leave the conformers' B-factors further apart. The gap is 0.0266 against 0.0089 for the re-refined model.
-- **The tallest difference peak, 10.6σ, is at Ser111**: the OG atoms of the conformers spread along a column where the data hold one position. The deepest point is −8.9σ. 3 waters lie within 2.2 Å of a protein atom of their own conformer (18 at S0112). Rotamer outliers 1.77 %.
-- Three mmtbx sub-reports (C-beta deviations, omega, Rama-Z) fail on a six-conformer model; the geometry numbers above come from phenix.clashscore, rotalyze and ramalyze.
+- **The vault was read on 2026-12-03 at S1203** (the operator's read; 3 400 held-out work reflections that no refinement and no decision used): R-vault 0.1049 → 0.0688 (-0.0361) from S0001 to S1203, against R-free 0.1084 → 0.0698 (-0.0386) in the same read. The vault confirms the gain.
+- The gap between R-free and R-work is 0.0189, against 0.0092 for the re-refined model.
+- Looser restraints do not help: the loosest setting tested gives 0.0010 of R-free and makes wE and the clash count two times larger. Beyond 0.9 Å the model fits to within the measurement error of the data.
+- PDB 44PS, the reference model of these data, scored R-free 0.0657 on the same free set with the scorer of the earlier campaign.
+- The geometry values of S1203 come from the scorer of the hierarchical harness (MolProbity clashscore, rotamers, Ramachandran, RMSZ of bonds and angles); bond and angle RMSD are not in its record.
 
 ## Files
 
 | Path | Content |
 |---|---|
-| `model/7KR0_S0144.pdb` | the released model, PDB, occupancies at four decimals, as the gate wrote it |
-| `model/7KR0_S0144.cif` | the same model as mmCIF (gemmi conversion) |
-| `model/7KR0_S0001.pdb` | the re-refined deposited model (S0001, the common recipe, the median of three seeds): the baseline of every comparison |
-| `maps/7KR0_S0144_map_coeffs.mtz` | phenix.maps coefficients from the work reflections only: `2FOFCWT/PH2FOFCWT` and `FOFCWT/PHFOFCWT` |
+| `model/7KR0_S1203.pdb` | the released model, PDB |
+| `model/7KR0_S1203.cif` | the same model as mmCIF (gemmi conversion) |
+| `model/7KR0_S0001.pdb` | the re-refined deposited model (S0001): the baseline of every comparison |
+| `maps/7KR0_S1203_map_coeffs.mtz` | map coefficients from the work reflections only, with the structured solvent field of the model: `2FOFCWT/PH2FOFCWT` and `FOFCWT/PHFOFCWT` |
 | `data/7KR0_data.mtz`, `7KR0_flags.mtz`, `7KR0_split.mtz` | the working data, the inherited flags, the select/report split; the vault is absent from all three |
 | `data/prep.json`, `split.json` | how the files were built, with checksums and counts |
 | `deposited/7KR0.cif`, `rcsb_entry.json` | the deposited model and the RCSB entry record, as fetched |
-| `refinement/score_history.txt`, `score_history.jsonl`, `scorecard.csv` | every step: the facts line, the full metrics, the scorecard row |
-| `refinement/steps.md` | the step table |
-| `refinement/S0144/` | the released step: facts line, change record, score record |
-| `refinement/S0001/`, `S0000/` | the baseline step and the deposited model as scored: facts lines and score records (`S0000/rescored.json`: the same model scored again by the current scorer at release, for the geometry fields the scorer of 2026-10-14 did not write) |
-| `refinement/metaparams.yaml`, `run.json` | the metaparameters of the run and its state (noise floor, standing recipe, the sealed vault's checksums) |
-| `refinement/chains/` | the chain scripts that scheduled the steps on the pod, as run, with their logs |
-| `validation/` | phenix.clashscore, rotalyze and ramalyze logs of the released model (`*_S0144.*`) and of the re-refined baseline (`*_S0001.*`) |
+| `refinement/S1203/` | the released step: `FACTS.txt`, `score.json` (flat-mask values, the values with the solvent field, the read-path values), `change.json`, `scorecard.md` and `scorecard_S0001.md` (the scorecards of the harness for this model and for S0001), `read_path.json`, `run_summary.md` (the summary and the change log of the run), `vault_read.json` (the read of the vault) |
+| `refinement/S0001/`, `S0000/` | the baseline step and the deposited model as scored: facts lines and score records |
+| `refinement/score_history.txt`, `score_history.jsonl`, `scorecard.csv`, `steps.md` | the steps of the earlier line of this target, to the parent of S1203 |
+| `refinement/metaparams.yaml`, `run.json` | the metaparameters of that line and its state (the sealed vault's checksums) |
+| `validation/` | phenix.clashscore, rotalyze and ramalyze logs of the released model (`*_S1203.*`) and of the re-refined baseline (`*_S0001.*`) |
 
 ## Reproduce
 
-In the harness checkout on the pod (`docs/POD.md` there):
+Open the model with its map in Coot:
 
 ```
-bash tools/preprocessing.sh 7KR0 --runs /home/dev/runs/hr --seeds 3 --nproc 3
-bash scripts/chain_target.sh /home/dev/runs/hr/Tff1b3f 6                  # to the six-conformer split, S0007
-bash scripts/chain_heldwater.sh /home/dev/runs/hr/Tff1b3f /home/dev/runs/hr/Tff1b3f_held S0007 6
-bash scripts/chain_held_levers.sh /home/dev/runs/hr/Tff1b3f_held2 6       # the sibling fork from the held BUILD S0082, sanity_count_k 2
-bash scripts/chain_oct28.sh /home/dev/runs/hr/Tff1b3f_held2 /home/dev/runs/hr/Tff1b3f_oct28 S0098
-bash scripts/fork_run.sh /home/dev/runs/hr/Tff1b3f_nqh /home/dev/runs/hr/Tff1b3f_x       # then scripts/round.sh RUN JOBS 6 S0120, rounds 1-7
-phenix.python tools/score_model.py heads --run /home/dev/runs/hr/Tff1b3f_x              # the Referee's branches and decisions
+coot targets/7KR0/model/7KR0_S1203.pdb --auto targets/7KR0/maps/7KR0_S1203_map_coeffs.mtz
 ```
 
-The chain scripts under `refinement/chains/` are the hand-scheduled originals with their logs (`chain_oct28_Tff1b3f_oct28.log` for the trial fork; the earlier campaign's `chain*_7KR0.sh` stay for the record). The rounds of 2026-11-04 and 2026-11-05 (the jobs files, the round reports, `heads.json` and `trajectory/referee.txt`) are on the pod under the fork; the held-water and held-lever chains ran on the source forks; every command line of every step is in that step's `change.json` on the pod.
+R-free with the flat mask can be checked with `phenix.model_vs_data targets/7KR0/model/7KR0_S1203.pdb targets/7KR0/data/7KR0_data.mtz` (the flags are in the data file). The harness and its campaign scripts are in the harness repository named above; the runs of this model are not a single script: each run is a Coordinator that gives work to its workers and judges each step against a control.

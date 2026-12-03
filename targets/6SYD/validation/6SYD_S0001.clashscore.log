@@ -1,0 +1,84 @@
+Starting phenix.python
+on Tue Dec  1 13:57:20 2026 by root
+===============================================================================
+
+Processing files:
+-------------------------------------------------------------------------------
+
+  Found model, /home/dev/campaign2/release/targets/6SYD/model/6SYD_S0001.pdb
+
+Processing PHIL parameters:
+-------------------------------------------------------------------------------
+
+  Adding command-line PHIL:
+  -------------------------
+    keep_hydrogens=True
+
+Final processed PHIL parameters:
+-------------------------------------------------------------------------------
+  data_manager {
+    model {
+      file = "/home/dev/campaign2/release/targets/6SYD/model/6SYD_S0001.pdb"
+    }
+    default_model = "/home/dev/campaign2/release/targets/6SYD/model/6SYD_S0001.pdb"
+  }
+  keep_hydrogens = True
+
+
+Starting job
+===============================================================================
+
+Using electron cloud x-H distances and vdW radii
+
+Using input model H/D atoms...
+
+Bad Clashes >= 0.4 Angstrom:
+ A  87  ASP  HB3  S 613  HOH O    :1.346
+ A 128  ARG  HB2  S 601  HOH O    :1.217
+ A  95  ALA  HB1  S 607  HOH O    :1.212
+ A  95  ALA  CB   S 607  HOH O    :1.211
+ A 202  LYE BR3   S 467  HOH O    :1.179
+ A  95  ALA  C    S 607  HOH O    :1.143
+ A  87  ASP  CA   S 613  HOH O    :1.001
+ A  87  ASP  CB   S 613  HOH O    :0.986
+ A 128  ARG  N    S 488  HOH O    :0.926
+ A  95  ALA  CA   S 607  HOH O    :0.896
+ A  87  ASP  O    S 613  HOH O    :0.894
+ A 128  ARG  O    S 604  HOH O    :0.826
+ A  13  LYS  HE3  S 484  HOH O    :0.813
+ A  87  ASP  N    S 613  HOH O    :0.767
+ A 202  LYE  C03  S 457  HOH O    :0.749
+ A 100  SER  HB2  S 569  HOH O    :0.742
+ A  22  GLY  HA2  S 541  HOH O    :0.725
+ A  95  ALA  O    S 607  HOH O    :0.725
+ A 128  ARG  HG3  S 488  HOH O    :0.713
+ A 128  ARG  C    S 604  HOH O    :0.672
+ A 127  CYS  HA   S 488  HOH O    :0.659
+ A  15  HIS  HE1  S 598  HOH O    :0.637
+ A  85 ASER  OG   S 613  HOH O    :0.622
+ A 202  LYE  C18  A 202  LYE H091 :0.618
+ A 117  GLY  C    S 570  HOH O    :0.584
+ A 127  CYS  C    S 488  HOH O    :0.576
+ A 202  LYE  C09  A 202  LYE H181 :0.542
+ A 128  ARG  CA   S 601  HOH O    :0.528
+ A 109  VAL  HB   A 301  HOH  O   :0.527
+ A 202  LYE  C09  A 202  LYE  C18 :0.523
+ A  33  LYS  NZ   S 520  HOH O    :0.516
+ A  97  LYS  HE3  S 463  HOH O    :0.512
+ A 202  LYE H091  A 202  LYE H181 :0.509
+ A  19  ASN  HB3  S 541  HOH O    :0.501
+ A  87  ASP  OD2  S 483  HOH O    :0.491
+ A  33  LYS  HG2  A 123  TRP  CH2 :0.490
+ A 109  VAL HG22  A 112  ARG HH22 :0.480
+ A 119  ASP  CG   S 481  HOH O    :0.467
+ A  63  TRP  O    A  76  CYS  HB2 :0.433
+ A  14  ARG  HG2  A 202  LYE BR2  :0.423
+ A 202  LYE  C04  S 457  HOH O    :0.417
+ A 128  ARG  CB   S 601  HOH O    :0.416
+ A  20  TYR  HE2  A  99  VAL  CG1 :0.410
+clashscore = 21.46
+
+===============================================================================
+Job complete
+usr+sys time: 10.27 seconds
+wall clock time: 10.78 seconds

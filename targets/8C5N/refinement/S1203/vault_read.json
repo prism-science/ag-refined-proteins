@@ -1,0 +1,70 @@
+{
+ "target": "8C5N",
+ "read_utc": "2026-12-03T19:51:33Z",
+ "n_vault": 2000,
+ "reason": "operator: the vault read of 2026-12-03 (the deposited model after the baseline refinement, the model of the target)",
+ "note": "The operator read the vault on 2026-12-03. Each model was scored in one f_model with the working reflections and the vault reflections, scaled on the work reflections; R-vault is R on the vault reflections alone. deposited_baseline is model/8C5N_S0001.pdb with the flat bulk-solvent mask; final is model/8C5N_S1203.pdb, with its structured solvent field when it has one.",
+ "models": {
+  "deposited_baseline": {
+   "r_vault": 0.14708468993834428,
+   "r_free": 0.1290284278480371,
+   "r_work": 0.12416511289036453,
+   "n_vault": 1991,
+   "n_free": 9924,
+   "n_work": 185719,
+   "sha256": "3da23db512ffc6fff4be1567533caf4a2f407241caf255f8e566d944d091a0a3",
+   "vault_data": "intensities, French-Wilson",
+   "solvent_field": false
+  },
+  "final": {
+   "r_vault": 0.09611796219975172,
+   "r_free": 0.08605344352163159,
+   "r_work": 0.05937966362310971,
+   "n_vault": 1991,
+   "n_free": 9924,
+   "n_work": 185719,
+   "sha256": "0063f0427f2424759a17152c6c74ce21646662cd74981378c75bbb4938d36809",
+   "vault_data": "intensities, French-Wilson",
+   "solvent_field": true
+  }
+ },
+ "campaign_models": {
+  "read_utc": "2026-12-03T19:49:25Z",
+  "note": "start: the parent model after the first refinement of the campaign of 2026-11-21; input: the parent model as released; the third is the final model.",
+  "models": {
+   "start": {
+    "r_vault": 0.1020292060843171,
+    "r_free": 0.0887109830470321,
+    "r_work": 0.06261882039883193,
+    "n_vault": 1991,
+    "n_free": 9924,
+    "n_work": 185719,
+    "sha256": "27a0b6daacbe0beb1dbd3a0e154893298bd518608f725d5aae11f93991cdb240",
+    "vault_data": "intensities, French-Wilson",
+    "solvent_field": false
+   },
+   "input": {
+    "r_vault": 0.10051714048044298,
+    "r_free": 0.08741027746828883,
+    "r_work": 0.06311196805198985,
+    "n_vault": 1991,
+    "n_free": 9924,
+    "n_work": 185719,
+    "sha256": "79767a56d4d1f902e43d17387cc00732740a1bb6e8ed6d266a729128b3615adc",
+    "vault_data": "intensities, French-Wilson",
+    "solvent_field": false
+   },
+   "r07_final": {
+    "r_vault": 0.09611796219975172,
+    "r_free": 0.08605344352163159,
+    "r_work": 0.05937966362310971,
+    "n_vault": 1991,
+    "n_free": 9924,
+    "n_work": 185719,
+    "sha256": "0063f0427f2424759a17152c6c74ce21646662cd74981378c75bbb4938d36809",
+    "vault_data": "intensities, French-Wilson",
+    "solvent_field": true
+   }
+  }
+ }
+}

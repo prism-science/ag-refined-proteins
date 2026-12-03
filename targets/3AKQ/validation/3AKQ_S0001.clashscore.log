@@ -1,0 +1,54 @@
+Starting phenix.python
+on Tue Dec  1 20:25:15 2026 by root
+===============================================================================
+
+Processing files:
+-------------------------------------------------------------------------------
+
+  Found model, /home/dev/campaign2/release/targets/3AKQ/model/3AKQ_S0001.pdb
+
+Processing PHIL parameters:
+-------------------------------------------------------------------------------
+
+  Adding command-line PHIL:
+  -------------------------
+    keep_hydrogens=True
+
+Final processed PHIL parameters:
+-------------------------------------------------------------------------------
+  data_manager {
+    model {
+      file = "/home/dev/campaign2/release/targets/3AKQ/model/3AKQ_S0001.pdb"
+    }
+    default_model = "/home/dev/campaign2/release/targets/3AKQ/model/3AKQ_S0001.pdb"
+  }
+  keep_hydrogens = True
+
+
+Starting job
+===============================================================================
+
+Using electron cloud x-H distances and vdW radii
+
+No H/D atoms detected - forcing hydrogen addition!
+
+
+Adding H/D atoms with reduce...
+
+Bad Clashes >= 0.4 Angstrom:
+ A 193   ZN ZN    A 349  HOH  O   :1.069
+ A 197   CL CL    A 346  HOH  O   :0.953
+ A 197   CL CL    A 344  HOH  O   :0.851
+ A 191   ZN ZN    A 196   CL CL   :0.828
+ A 144  HIS  ND1  A 196   CL CL   :0.771
+ A 194   ZN ZN    A 197   CL CL   :0.753
+ A  58  LYS  HE3  S 559  HOH O    :0.712
+ A 196   CL CL    A 197   CL CL   :0.709
+ A  86  GLU  O    A 136  GLN  HA  :0.432
+ A  73  TYR  CZ   A  98  PRO  HB3 :0.409
+clashscore = 3.52
+
+===============================================================================
+Job complete
+usr+sys time: 11.35 seconds
+wall clock time: 12.74 seconds

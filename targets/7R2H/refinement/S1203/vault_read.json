@@ -1,0 +1,70 @@
+{
+ "target": "7R2H",
+ "read_utc": "2026-12-03T19:51:43Z",
+ "n_vault": 2000,
+ "reason": "operator: the vault read of 2026-12-03 (the deposited model after the baseline refinement, the model of the target)",
+ "note": "The operator read the vault on 2026-12-03. Each model was scored in one f_model with the working reflections and the vault reflections, scaled on the work reflections; R-vault is R on the vault reflections alone. deposited_baseline is model/7R2H_S0001.pdb with the flat bulk-solvent mask; final is model/7R2H_S1203.pdb, with its structured solvent field when it has one.",
+ "models": {
+  "deposited_baseline": {
+   "r_vault": 0.1342800694197915,
+   "r_free": 0.13497783196529328,
+   "r_work": 0.12334235159418579,
+   "n_vault": 2000,
+   "n_free": 7538,
+   "n_work": 139648,
+   "sha256": "978138cb3067f564c4253ae645c27b6593111ce72fa664705c8868a5be0ed9f3",
+   "vault_data": "amplitudes",
+   "solvent_field": false
+  },
+  "final": {
+   "r_vault": 0.09098105958827318,
+   "r_free": 0.09076379565587968,
+   "r_work": 0.05920479118913906,
+   "n_vault": 2000,
+   "n_free": 7538,
+   "n_work": 139648,
+   "sha256": "ae3eb051c245ae6c756d6d24ea5229e2ef0d484800d09f7a65118071d34449d2",
+   "vault_data": "amplitudes",
+   "solvent_field": false
+  }
+ },
+ "campaign_models": {
+  "read_utc": "2026-12-03T19:49:55Z",
+  "note": "start: the parent model after the first refinement of the campaign of 2026-11-21; input: the parent model as released; the third is the final model.",
+  "models": {
+   "start": {
+    "r_vault": 0.0948229153969115,
+    "r_free": 0.09469513321819267,
+    "r_work": 0.05981291711111236,
+    "n_vault": 2000,
+    "n_free": 7538,
+    "n_work": 139648,
+    "sha256": "da86c9df67f037704bfe171ae14ea98ab91c88da9d0e0d107d0f51712a007eca",
+    "vault_data": "amplitudes",
+    "solvent_field": false
+   },
+   "input": {
+    "r_vault": 0.09478082897014586,
+    "r_free": 0.09377390797012997,
+    "r_work": 0.06379208588144772,
+    "n_vault": 2000,
+    "n_free": 7538,
+    "n_work": 139648,
+    "sha256": "880204bc16153c51ceceeef6d003089f829949da69006e39e88fade96ee87473",
+    "vault_data": "amplitudes",
+    "solvent_field": false
+   },
+   "r05_final": {
+    "r_vault": 0.09098105958827318,
+    "r_free": 0.09076379565587968,
+    "r_work": 0.05920479118913906,
+    "n_vault": 2000,
+    "n_free": 7538,
+    "n_work": 139648,
+    "sha256": "ae3eb051c245ae6c756d6d24ea5229e2ef0d484800d09f7a65118071d34449d2",
+    "vault_data": "amplitudes",
+    "solvent_field": false
+   }
+  }
+ }
+}

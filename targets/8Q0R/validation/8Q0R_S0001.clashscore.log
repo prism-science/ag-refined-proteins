@@ -1,0 +1,68 @@
+Starting phenix.python
+on Tue Dec  1 10:01:34 2026 by root
+===============================================================================
+
+Processing files:
+-------------------------------------------------------------------------------
+
+  Found model, /home/dev/campaign2/release/targets/8Q0R/model/8Q0R_S0001.pdb
+
+Processing PHIL parameters:
+-------------------------------------------------------------------------------
+
+  Adding command-line PHIL:
+  -------------------------
+    keep_hydrogens=True
+
+Final processed PHIL parameters:
+-------------------------------------------------------------------------------
+  data_manager {
+    model {
+      file = "/home/dev/campaign2/release/targets/8Q0R/model/8Q0R_S0001.pdb"
+    }
+    default_model = "/home/dev/campaign2/release/targets/8Q0R/model/8Q0R_S0001.pdb"
+  }
+  keep_hydrogens = True
+
+
+Starting job
+===============================================================================
+
+Using electron cloud x-H distances and vdW radii
+
+No H/D atoms detected - forcing hydrogen addition!
+
+
+Adding H/D atoms with reduce...
+
+Bad Clashes >= 0.4 Angstrom:
+ A  62  LEU  HB2  S 488  HOH O    :0.861
+ A  73  ALA  HB3  S 488  HOH O    :0.820
+ A  82  ARG  HA   A  82  ARG  HE  :0.746
+ A  93  VAL  HB   B  72 BARG HH22 :0.618
+ B  48  GLU  HB3  B  56  LYS  HD2 :0.592
+ A 216  HOH  O    B   5  ILE HG21 :0.587
+ A  64  VAL HG23  S 488  HOH O    :0.575
+ B  51  GLY  O    B  52  PHE  HB2 :0.553
+ A  79  TYR  HA   A  82  ARG  NH2 :0.515
+ B   5  ILE HD13  B  42  MET  HG2 :0.496
+ A  52  PHE  HB3  A  54  GLU  HG3 :0.482
+ B  80  LYS  HG3  B  81  THR HG23 :0.473
+ B   2  GLU  HG3  S 316  HOH O    :0.462
+ A   3  TRP  CZ2  B  96  PRO  HB2 :0.459
+ A  52  PHE  O    A  53  ARG  HB2 :0.454
+ A   6  ILE HD12  S 555  HOH O    :0.453
+ A  51  GLY  O    A  52  PHE  HB2 :0.449
+ A  43  LYS  HE2  A  58  TYR  CD1 :0.444
+ B  48  GLU  OE2  B  50  GLU  HG2 :0.429
+ A  52  PHE  CB   A  54  GLU  HG3 :0.424
+ B  36 BLYS  HE3  B  37  VAL  O   :0.422
+ A  94  PRO  HD2  B  72 BARG HH12 :0.417
+ A  49  ASN  C    A  50  GLU  HG2 :0.405
+ B  96  PRO  HD2  B 243  HOH  O   :0.402
+clashscore = 7.03
+
+===============================================================================
+Job complete
+usr+sys time: 8.73 seconds
+wall clock time: 10.05 seconds

@@ -1,0 +1,62 @@
+Starting phenix.python
+on Tue Dec  1 11:03:28 2026 by root
+===============================================================================
+
+Processing files:
+-------------------------------------------------------------------------------
+
+  Found model, /home/dev/campaign2/release/targets/7LOE/model/7LOE_S0001.pdb
+
+Processing PHIL parameters:
+-------------------------------------------------------------------------------
+
+  Adding command-line PHIL:
+  -------------------------
+    keep_hydrogens=True
+
+Final processed PHIL parameters:
+-------------------------------------------------------------------------------
+  data_manager {
+    model {
+      file = "/home/dev/campaign2/release/targets/7LOE/model/7LOE_S0001.pdb"
+    }
+    default_model = "/home/dev/campaign2/release/targets/7LOE/model/7LOE_S0001.pdb"
+  }
+  keep_hydrogens = True
+
+
+Starting job
+===============================================================================
+
+Using electron cloud x-H distances and vdW radii
+
+No H/D atoms detected - forcing hydrogen addition!
+
+
+Adding H/D atoms with reduce...
+
+Bad Clashes >= 0.4 Angstrom:
+ A  72  ASP  HB3  S 904  HOH O    :1.048
+ A  65  LYS  HD3  S 445  HOH O    :0.957
+ A  32  LEU  H    A 202  BME  H11 :0.826
+ A   1 AMET  HB3  A 158  TRP  CE2 :0.770
+ A  65  LYS  HE2  S 476  HOH O    :0.760
+ A  96  ARG  CZ   S 435  HOH O    :0.729
+ A  96  ARG  NH1  S 435  HOH O    :0.648
+ A   1 AMET  HB3  A 158  TRP  CD2 :0.626
+ A   5  GLU  CD   S 699  HOH O    :0.602
+ A  32  LEU  H    A 202  BME  C1  :0.583
+ A 122  GLN  NE2  S 519  HOH O    :0.559
+ A  32  LEU  N    A 202  BME  H11 :0.520
+ A  55  ASN  OD1  S 433  HOH O    :0.516
+ A   1 BMET  HB3  A 158  TRP  CE2 :0.477
+ A   1 BMET  HB2  A 158  TRP  CD1 :0.465
+ A  77  GLY  HA3  S 618  HOH O    :0.444
+ A   1 BMET  HB3  A 158  TRP  CD2 :0.403
+ A 128  GLU  HG3  S 432  HOH O    :0.402
+clashscore = 6.64
+
+===============================================================================
+Job complete
+usr+sys time: 8.00 seconds
+wall clock time: 9.27 seconds

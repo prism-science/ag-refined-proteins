@@ -1,0 +1,49 @@
+Starting phenix.clashscore
+on Thu Dec  3 19:47:16 2026 by root
+===============================================================================
+
+Processing files:
+-------------------------------------------------------------------------------
+
+  Found model, 7LOE_S1203.pdb
+
+Processing PHIL parameters:
+-------------------------------------------------------------------------------
+
+  Adding command-line PHIL:
+  -------------------------
+    keep_hydrogens=True
+
+Final processed PHIL parameters:
+-------------------------------------------------------------------------------
+  data_manager {
+    model {
+      file = "7LOE_S1203.pdb"
+    }
+    default_model = "7LOE_S1203.pdb"
+  }
+  keep_hydrogens = True
+
+
+Starting job
+===============================================================================
+
+Using electron cloud x-H distances and vdW radii
+
+Using input model H/D atoms...
+
+Bad Clashes >= 0.4 Angstrom:
+ A   1 BMET  HB3  A 158 BTRP  CE2 :0.483
+ A   1 CMET  HG3  A   2 CASN  N   :0.450
+ A   1 DMET  HA   A   1 DMET  HE3 :0.430
+ A 102 AMET  HA   z 333 AHOH  O   :0.412
+ A   1 EMET  HB3  A 158 ETRP  CD2 :0.410
+ A 105 CGLN  C    A 106 CMET  HG3 :0.407
+ A  31 CHIS  HA   A 202 CBME  H11 :0.406
+ A 145 EARG  HG3  z 268 EHOH  O   :0.400
+clashscore = 0.50
+
+===============================================================================
+Job complete
+usr+sys time: 10.61 seconds
+wall clock time: 13.92 seconds

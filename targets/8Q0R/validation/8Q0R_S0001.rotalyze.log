@@ -1,0 +1,207 @@
+Starting phenix.rotalyze
+on Tue Dec  1 10:01:37 2026 by root
+===============================================================================
+
+Processing files:
+-------------------------------------------------------------------------------
+
+  Found model, /home/dev/campaign2/release/targets/8Q0R/model/8Q0R_S0001.pdb
+
+Processing PHIL parameters:
+-------------------------------------------------------------------------------
+
+  No PHIL parameters found
+
+Final processed PHIL parameters:
+-------------------------------------------------------------------------------
+  data_manager {
+    model {
+      file = "/home/dev/campaign2/release/targets/8Q0R/model/8Q0R_S0001.pdb"
+    }
+    default_model = "/home/dev/campaign2/release/targets/8Q0R/model/8Q0R_S0001.pdb"
+  }
+
+
+Starting job
+===============================================================================
+residue:occupancy:score%:chi1:chi2:chi3:chi4:evaluation:rotamer
+ A   2  GLU:1.00:57.8:178.0:166.0:349.2::Favored:tt0
+ A   3  TRP:1.00:88.0:283.7:100.6:::Favored:m100
+ A   4  GLU:1.00:38.3:306.1:281.5:1.5::Favored:mm-30
+ A   5  ILE:1.00:11.3:291.8:284.9:::Favored:mm
+ A   6  ILE:1.00:20.6:53.8:166.7:::Favored:pt
+ A   7  ASP:1.00:19.3:180.7:40.6:::Favored:t0
+ A   8  ILE:1.00:1.0:50.7:145.3:::Allowed:pt
+ A  10  PRO:1.00:96.0:332.8:39.6:324.9::Favored:Cg_exo
+ A  11  PHE:1.00:50.2:189.7:89.5:::Favored:t80
+ A  12  THR:1.00:31.4:292.7::::Favored:m
+ A  13  GLN:1.00:88.4:298.8:294.7:327.5::Favored:mm-40
+ A  14  ASN:1.00:27.2:183.4:261.3:::Favored:t0
+ A  15  LEU:1.00:12.8:281.1:157.5:::Favored:mt
+ A  17  LYS:1.00:43.9:174.4:181.3:187.4:290.1:Favored:tttm
+ A  18  PHE:1.00:36.3:165.4:83.0:::Favored:t80
+ A  20  VAL:1.00:66.6:171.7::::Favored:t
+ A  21  ASP:1.00:86.3:291.7:334.2:::Favored:m-30
+ A  22  GLU:1.00:81.8:292.6:299.3:305.6::Favored:mm-30
+ A  24  ASN:1.00:68.6:279.6:341.7:::Favored:m-40
+ A  25  LYS:1.00:89.0:297.8:175.1:189.5:177.7:Favored:mttt
+ A  26  ILE:1.00:8.1:292.3:148.6:::Favored:mt
+ A  28  GLN:1.00:0.8:224.8:159.5:10.4::Allowed:tt0
+ A  29  TYR:1.00:99.1:296.4:274.6:::Favored:m-80
+ A  31  ARG:1.00:85.4:183.0:185.9:64.9:77.6:Favored:ttp80
+ A  32  LEU:1.00:96.1:293.9:172.0:::Favored:mt
+ A  33  THR:1.00:35.7:293.3::::Favored:m
+ A  34  PHE:1.00:53.9:173.1:64.9:::Favored:t80
+ A  35  ASN:1.00:26.0:173.5:10.2:::Favored:t0
+ A  36  LYS:1.00:31.7:60.6:188.2:186.3:199.9:Favored:pttt
+ A  37  VAL:1.00:63.5:179.5::::Favored:t
+ A  38  ILE:1.00:22.2:69.7:168.0:::Favored:pt
+ A  39  ARG:1.00:74.9:302.3:185.5:194.4:266.4:Favored:mtt-85
+ A  40  PRO:1.00:24.2:36.2:321.1:25.5::Favored:Cg_endo
+ A  42 AMET:0.60:2.4:58.2:180.3:142.3::Favored:ptt
+ A  42 BMET:0.40:12.9:316.7:166.7:75.1::Favored:mtp
+ A  43  LYS:1.00:83.8:184.4:181.9:186.0:175.5:Favored:tttt
+ A  44  LYS:1.00:15.5:178.1:187.8:202.9:279.9:Favored:tttm
+ A  45  THR:1.00:27.3:292.0::::Favored:m
+ A  46  ILE:1.00:47.7:305.2:165.8:::Favored:mt
+ A  47  TYR:1.00:44.9:308.8:282.8:::Favored:m-80
+ A  48  GLU:1.00:1.8:218.4:165.1:346.5::Allowed:tt0
+ A  49  ASN:1.00:0.4:329.8:289.5:::Allowed:m-40
+ A  50  GLU:1.00:1.0:321.7:276.0:319.1::Allowed:mm-30
+ A  52  PHE:1.00:0.3:225.6:95.6:::OUTLIER:OUTLIER
+ A  53  ARG:1.00:10.1:269.8:197.6:281.6:186.2:Favored:mtm180
+ A  54  GLU:1.00:47.9:296.1:156.3:6.0::Favored:mt-10
+ A  55  ILE:1.00:19.5:308.3:161.1:::Favored:mt
+ A  56  LYS:1.00:43.3:189.5:185.6:171.7:200.4:Favored:tttt
+ A  58  TYR:1.00:30.8:310.3:275.8:::Favored:m-80
+ A  59 AGLU:0.50:4.7:204.7:183.3:294.6::Favored:tt0
+ A  59 BGLU:0.50:74.5:179.0:168.1:357.5::Favored:tt0
+ A  60  TYR:1.00:88.1:299.7:87.7:::Favored:m-80
+ A  61  GLN:1.00:13.0:175.7:151.5:298.4::Favored:tt0
+ A  62  LEU:1.00:28.9:309.3:174.8:::Favored:mt
+ A  63  TYR:1.00:40.5:286.1:296.2:::Favored:m-80
+ A  64  VAL:1.00:87.3:173.8::::Favored:t
+ A  65  ARG:1.00:57.0:286.5:201.6:182.1:283.6:Favored:mtt-85
+ A  67  SER:1.00:73.0:295.6::::Favored:m
+ A  68  ASP:1.00:0.9:281.7:45.6:::Allowed:m-30
+ A  69  LYS:1.00:4.7:294.3:301.8:153.3:41.2:Favored:mmtp
+ A  70  LEU:1.00:16.4:191.9:58.1:::Favored:tp
+ A  71  PHE:1.00:88.9:300.7:271.4:::Favored:m-80
+ A  72  ARG:1.00:0.0:164.1:232.9:261.8:212.8:OUTLIER:OUTLIER
+ A  74  ASP:1.00:79.7:282.3:344.3:::Favored:m-30
+ A  75  ILE:1.00:33.7:302.1:158.2:::Favored:mt
+ A  76  TYR:1.00:82.4:179.5:72.6:::Favored:t80
+ A  77 AGLU:0.50:13.7:163.9:180.2:331.5::Favored:tt0
+ A  77 BGLU:0.50:39.2:183.8:171.2:65.0::Favored:tt0
+ A  78 AASP:0.50:14.2:189.6:281.4:::Favored:t70
+ A  78 BASP:0.50:11.6:209.1:1.4:::Favored:t0
+ A  79  TYR:1.00:76.6:179.8:87.3:::Favored:t80
+ A  80  LYS:1.00:17.8:285.9:187.5:300.2:285.8:Favored:mtmm
+ A  81  THR:1.00:19.6:72.7::::Favored:p
+ A  82  ARG:1.00:0.0:301.6:301.0:30.9:161.8:OUTLIER:OUTLIER
+ A  84 AARG:0.70:50.1:290.4:162.0:164.8:194.1:Favored:mtt180
+ A  84 BARG:0.30:6.8:322.5:176.7:298.7:204.1:Favored:mtm180
+ A  85  LYS:1.00:45.1:59.1:180.3:178.7:193.6:Favored:pttt
+ A  86  LEU:1.00:23.4:186.0:70.3:::Favored:tp
+ A  87  LEU:1.00:70.0:299.7:182.8:::Favored:mt
+ A  88  ARG:1.00:72.6:302.2:183.8:185.4:94.8:Favored:mtt90
+ A  89  PHE:1.00:46.6:190.1:271.0:::Favored:t80
+ A  90  ASN:1.00:81.8:295.1:310.8:::Favored:m-40
+ A  92  PRO:1.00:87.5:330.7:41.1:323.8::Favored:Cg_exo
+ A  93  VAL:1.00:24.4:301.3::::Favored:m
+ A  94  PRO:1.00:52.2:25.5:326.3:28.4::Favored:Cg_endo
+ A  95  PRO:1.00:13.4:344.3:21.9:341.4::Favored:Cg_exo
+ A  96  PRO:1.00:39.4:34.0:325.1:21.7::Favored:Cg_endo
+ B   2  GLU:1.00:0.1:78.6:226.1:39.4::OUTLIER:OUTLIER
+ B   3  TRP:1.00:98.2:293.4:92.3:::Favored:m100
+ B   4  GLU:1.00:5.4:51.2:191.0:49.9::Favored:pt0
+ B   5  ILE:1.00:49.3:301.7:302.8:::Favored:mm
+ B   6  ILE:1.00:47.8:61.6:172.3:::Favored:pt
+ B   7  ASP:1.00:3.4:63.5:245.6:::Favored:p0
+ B   8  ILE:1.00:4.4:53.0:154.3:::Favored:pt
+ B  10  PRO:1.00:4.6:10.0:335.0:29.3::Favored:Cg_endo
+ B  11  PHE:1.00:69.5:178.6:89.2:::Favored:t80
+ B  12  THR:1.00:99.4:300.4::::Favored:m
+ B  13  GLN:1.00:92.6:298.2:298.7:325.3::Favored:mm-40
+ B  14  ASN:1.00:53.5:278.6:323.2:::Favored:m-40
+ B  15  LEU:1.00:24.5:282.2:161.8:::Favored:mt
+ B  17  LYS:1.00:60.6:291.1:166.9:196.5:186.9:Favored:mttt
+ B  18  PHE:1.00:49.2:167.7:83.2:::Favored:t80
+ B  20  VAL:1.00:55.8:170.2::::Favored:t
+ B  21  ASP:1.00:91.6:289.0:339.2:::Favored:m-30
+ B  22  GLU:1.00:67.2:293.5:291.9:308.8::Favored:mm-30
+ B  24  ASN:1.00:66.5:279.5:345.2:::Favored:m-40
+ B  25  LYS:1.00:44.2:281.9:184.6:290.5:173.9:Favored:mtmt
+ B  26  ILE:1.00:83.6:294.0:163.9:::Favored:mt
+ B  28  GLN:1.00:4.8:179.7:166.3:198.1::Favored:tt0
+ B  29  TYR:1.00:81.1:298.5:287.5:::Favored:m-80
+ B  31  ARG:1.00:2.0:198.8:192.1:90.3:119.2:Favored:ttp80
+ B  32  LEU:1.00:93.9:295.5:176.0:::Favored:mt
+ B  33  THR:1.00:36.9:305.5::::Favored:m
+ B  34  PHE:1.00:49.9:171.5:88.4:::Favored:t80
+ B  35  ASN:1.00:28.6:303.3:132.7:::Favored:m110
+ B  36 ALYS:0.50:1.5:140.2:176.4:62.3:186.3:Allowed:ttpt
+ B  36 BLYS:0.50:0.4:210.9:196.7:133.4:83.9:Allowed:tttp
+ B  37  VAL:1.00:48.3:181.8::::Favored:t
+ B  38  ILE:1.00:42.2:63.0:168.6:::Favored:pt
+ B  39  ARG:1.00:6.2:297.7:171.6:217.7:115.8:Favored:mtt90
+ B  40  PRO:1.00:30.3:35.1:324.6:21.3::Favored:Cg_endo
+ B  42  MET:1.00:63.4:300.0:182.2:277.0::Favored:mtm
+ B  43 ALYS:0.50:15.0:173.8:188.2:85.7:192.5:Favored:ttpt
+ B  43 BLYS:0.50:82.4:183.6:185.2:174.8:184.4:Favored:tttt
+ B  44  LYS:1.00:9.3:175.6:172.0:146.0:198.6:Favored:tttt
+ B  45  THR:1.00:85.6:301.6::::Favored:m
+ B  46  ILE:1.00:46.5:298.7:298.6:::Favored:mm
+ B  47  TYR:1.00:82.8:302.4:280.7:::Favored:m-80
+ B  48  GLU:1.00:0.0:98.8:235.9:308.8::OUTLIER:OUTLIER
+ B  49  ASN:1.00:3.2:54.6:90.7:::Favored:p0
+ B  50  GLU:1.00:0.0:16.4:87.2:291.3::OUTLIER:OUTLIER
+ B  52  PHE:1.00:0.3:222.8:327.5:::Allowed:t80
+ B  53  ARG:1.00:0.3:48.4:248.7:175.0:189.3:Allowed:pmt170
+ B  54  GLU:1.00:8.4:55.9:181.9:312.9::Favored:pt0
+ B  55  ILE:1.00:66.3:294.9:160.8:::Favored:mt
+ B  56  LYS:1.00:83.1:182.8:184.8:181.6:176.4:Favored:tttt
+ B  58  TYR:1.00:67.6:304.4:284.8:::Favored:m-80
+ B  59  GLU:1.00:45.3:191.2:189.8:335.6::Favored:tt0
+ B  60  TYR:1.00:91.5:299.1:268.4:::Favored:m-80
+ B  61  GLN:1.00:12.0:177.3:150.9:291.7::Favored:tt0
+ B  62 ALEU:0.50:23.2:298.7:190.0:::Favored:mt
+ B  62 BLEU:0.50:21.4:311.4:175.5:::Favored:mt
+ B  63  TYR:1.00:53.5:283.5:276.6:::Favored:m-80
+ B  64  VAL:1.00:3.7:192.2::::Favored:t
+ B  65  ARG:1.00:0.7:185.6:122.5:58.2:212.9:Allowed:ttp-170
+ B  67  SER:1.00:52.1:291.8::::Favored:m
+ B  68  ASP:1.00:18.9:308.9:323.9:::Favored:m-30
+ B  69 ALYS:0.50:0.0:306.5:181.8:245.2:25.8:OUTLIER:OUTLIER
+ B  69 BLYS:0.50:5.5:301.9:153.5:158.9:302.1:Favored:mttm
+ B  70  LEU:1.00:10.1:196.3:55.0:::Favored:tp
+ B  71  PHE:1.00:91.9:297.3:85.8:::Favored:m-80
+ B  72 AARG:0.50:1.8:184.7:247.1:291.4:189.1:Allowed:tmm160
+ B  72 BARG:0.50:0.0:168.2:248.1:254.7:113.6:OUTLIER:OUTLIER
+ B  74  ASP:1.00:47.4:290.6:307.0:::Favored:m-30
+ B  75  ILE:1.00:24.4:299.5:154.4:::Favored:mt
+ B  76  TYR:1.00:92.3:175.9:77.5:::Favored:t80
+ B  77  GLU:1.00:43.8:185.0:174.7:56.8::Favored:tt0
+ B  78  ASP:1.00:34.2:183.0:74.3:::Favored:t70
+ B  79  TYR:1.00:23.7:180.5:50.4:::Favored:t80
+ B  80  LYS:1.00:1.0:61.4:134.9:171.6:163.1:Allowed:pttt
+ B  81  THR:1.00:30.7:69.3::::Favored:p
+ B  82  ARG:1.00:2.7:69.8:175.4:81.1:271.2:Favored:ptp-110
+ B  84  ARG:1.00:66.8:304.3:179.3:164.2:172.0:Favored:mtt180
+ B  85  LYS:1.00:83.1:184.1:181.5:186.1:174.6:Favored:tttt
+ B  86  LEU:1.00:28.0:187.2:66.7:::Favored:tp
+ B  87  LEU:1.00:27.6:309.4:174.4:::Favored:mt
+ B  88  ARG:1.00:1.0:305.6:290.1:332.1:211.0:Allowed:mmm160
+ B  89  PHE:1.00:38.8:189.1:277.1:::Favored:t80
+ B  90  ASN:1.00:19.6:174.3:70.5:::Favored:t0
+ B  92  PRO:1.00:88.5:330.8:39.0:327.2::Favored:Cg_exo
+ B  93  VAL:1.00:30.5:298.0::::Favored:m
+ B  94  PRO:1.00:54.7:25.8:329.3:23.2::Favored:Cg_endo
+ B  95  PRO:1.00:68.7:335.4:39.3:322.8::Favored:Cg_exo
+ B  96  PRO:1.00:39.0:23.1:330.4:23.5::Favored:Cg_endo
+SUMMARY: 4.60% outliers (Goal: < 0.3%)
+
+===============================================================================
+Job complete
+usr+sys time: 9.65 seconds
+wall clock time: 9.76 seconds

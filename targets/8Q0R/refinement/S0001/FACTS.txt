@@ -1,0 +1,1 @@
+S0001 2026-12-01T07:57:25Z preprocessing refine parent S0000 | phenix.refine 10 cycles, sites + ADP + water occupancies, ordered solvent, nqh_flips off, 3 seeds; the median seed | R-free 0.26612 -> 0.26324 (-1.0 sigma) R-work 0.22633 -> 0.22139 gap +0.0021 clash 7.0 rota 4.6 % | atoms 1890 waters 186 altlocs AB anisou 0 | INIT

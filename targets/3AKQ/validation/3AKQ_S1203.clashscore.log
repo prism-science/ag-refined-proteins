@@ -1,0 +1,50 @@
+Starting phenix.clashscore
+on Thu Dec  3 19:46:28 2026 by root
+===============================================================================
+
+Processing files:
+-------------------------------------------------------------------------------
+
+  Found model, 3AKQ_S1203.pdb
+
+Processing PHIL parameters:
+-------------------------------------------------------------------------------
+
+  Adding command-line PHIL:
+  -------------------------
+    keep_hydrogens=True
+
+Final processed PHIL parameters:
+-------------------------------------------------------------------------------
+  data_manager {
+    model {
+      file = "3AKQ_S1203.pdb"
+    }
+    default_model = "3AKQ_S1203.pdb"
+  }
+  keep_hydrogens = True
+
+
+Starting job
+===============================================================================
+
+Using electron cloud x-H distances and vdW radii
+
+Using input model H/D atoms...
+
+Bad Clashes >= 0.4 Angstrom:
+ A 197   CL CL    z 316 BHOH  O   :0.827
+ A 196   CL CL    A 197   CL CL   :0.736
+ A 194   ZN ZN    A 197   CL CL   :0.731
+ A 191   ZN ZN    A 196   CL CL   :0.618
+ A 196   CL CL    z 470 CHOH  O   :0.467
+ A  86 DGLU  O    A 136 DGLN  HA  :0.443
+ A  86 BGLU  O    A 136 BGLN  HA  :0.439
+ A  86 EGLU  O    A 136 EGLN  HA  :0.437
+ A  86 CGLU  O    A 136 CGLN  HA  :0.415
+clashscore = 0.53
+
+===============================================================================
+Job complete
+usr+sys time: 11.55 seconds
+wall clock time: 15.20 seconds

@@ -1,0 +1,31 @@
+{
+ "target": "8Q0R",
+ "read_utc": "2026-12-03T19:54:34Z",
+ "n_vault": 500,
+ "reason": "operator: the vault read of 2026-12-03 (the deposited model after the baseline refinement, the model of the target)",
+ "note": "The operator read the vault on 2026-12-03. Each model was scored in one f_model with the working reflections and the vault reflections, scaled on the work reflections; R-vault is R on the vault reflections alone. deposited_baseline is model/8Q0R_S0001.pdb with the flat bulk-solvent mask; final is model/8Q0R_S1203.pdb, with its structured solvent field when it has one.",
+ "models": {
+  "deposited_baseline": {
+   "r_vault": 0.264446437791157,
+   "r_free": 0.2583665390820201,
+   "r_work": 0.2190998786248116,
+   "n_vault": 500,
+   "n_free": 1213,
+   "n_work": 24565,
+   "sha256": "bf2dd76002caeb97486f7c49ca1c80dfa6631953f3829b11c86f1d1f9b49838f",
+   "vault_data": "amplitudes",
+   "solvent_field": false
+  },
+  "final": {
+   "r_vault": 0.2524763942368614,
+   "r_free": 0.24645636118793252,
+   "r_work": 0.18953778685664083,
+   "n_vault": 500,
+   "n_free": 1213,
+   "n_work": 24565,
+   "sha256": "a488c23f178ebc78f8247a103f191d2c7d9a0add10e3e1c8562c949c632ded29",
+   "vault_data": "amplitudes",
+   "solvent_field": false
+  }
+ }
+}

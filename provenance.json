@@ -8,21 +8,23 @@
  },
  "pod": "actl workspace pod autoresearch, namespace diffuse (owner xraymemory); run directories /home/dev/runs/hr/<handle>",
  "phenix_version": "Version: 2.1 Release tag: 6048",
- "exported_at": "2026-11-05T18:48:40Z",
+ "exported_at": "2026-12-03T19:55:34Z",
  "released": {
   "7KR0": {
-   "run_handle": "Tff1b3f_x",
-   "step": "S0144",
-   "utc": "2026-11-05T08:16:28Z",
-   "vault_last_read": "2026-10-22 at S0053 (the release of 2026-10-21; also S0011 on 2026-10-18): R-vault 0.0725 (S0001 0.1054), R-free 0.0726 (S0001 0.1095), z +1.2, holds; a sibling of the released lineage",
-   "rerefined_r_free_S0001": 0.10945
+   "step": "S1203",
+   "utc": "2026-12-03",
+   "vault_last_read": "2026-12-03 at S1203: R-vault 0.0688 (S0001 0.1049), R-free 0.0698 (S0001 0.1084) in the same read; 3 400 held-out reflections",
+   "rerefined_r_free_S0001": 0.1087,
+   "run": "run 10 of the campaign of 2026-11-21, model 5.b",
+   "harness_of_the_step": "the hierarchical multi-agent harness, branch manzuoni/sp-harness-nov03"
   },
   "3TC7": {
-   "run_handle": "T431c8e_nqh",
-   "step": "S0123",
-   "utc": "2026-11-03T07:57:59Z",
-   "vault_last_read": "2026-10-22 at S0061 (the release of 2026-10-21): R-vault 0.1493 (S0001 0.1906), R-free 0.1475 (S0001 0.1856), z -0.4, holds",
-   "rerefined_r_free_S0001": 0.18555
+   "step": "S1203",
+   "utc": "2026-12-03",
+   "vault_last_read": "2026-12-03 at S1203: R-vault 0.1431 (S0001 0.1885), R-free 0.1369 (S0001 0.1842) in the same read; 780 held-out reflections",
+   "rerefined_r_free_S0001": 0.1841,
+   "run": "run 11 of the campaign of 2026-11-21, model 5.a",
+   "harness_of_the_step": "the hierarchical multi-agent harness, branch manzuoni/sp-harness-nov03"
   },
   "1LZ8": {
    "run_handle": "Tee73c5",
@@ -53,18 +55,60 @@
    "rerefined_r_free_S0001": 0.29704
   },
   "7R2H": {
-   "run_handle": "Ta4f3f9_oct28",
-   "step": "S0076",
-   "utc": "2026-11-02T14:50:56Z",
-   "vault_last_read": "2026-10-22 at S0032 of the gap fork: R-vault 0.0982 (S0001 0.1346), R-free 0.0965 (S0001 0.1355), z +0.6, holds",
-   "rerefined_r_free_S0001": 0.13549
+   "step": "S1203",
+   "utc": "2026-12-03",
+   "vault_last_read": "2026-12-03 at S1203: R-vault 0.0910 (S0001 0.1343), R-free 0.0908 (S0001 0.1350) in the same read; 2 000 held-out reflections",
+   "rerefined_r_free_S0001": 0.1347,
+   "run": "run 5 of the campaign of 2026-11-21, model 8.a",
+   "harness_of_the_step": "the hierarchical multi-agent harness, branch manzuoni/sp-harness-nov03"
   },
   "8C5N": {
-   "run_handle": "T5f59f1_nqh",
-   "step": "S0074",
-   "utc": "2026-11-03T16:17:48Z",
-   "vault_last_read": "2026-10-22 at S0027 (the release of 2026-10-21): R-vault 0.0995 (S0001 0.1480), R-free 0.0908 (S0001 0.1294), z -2.3, holds; a sibling of the released lineage",
-   "rerefined_r_free_S0001": 0.12939
+   "step": "S1203",
+   "utc": "2026-12-03",
+   "vault_last_read": "2026-12-03 at S1203: R-vault 0.0961 (S0001 0.1471), R-free 0.0861 (S0001 0.1290) in the same read; 2 000 held-out reflections",
+   "rerefined_r_free_S0001": 0.1288,
+   "run": "run 7 of the campaign of 2026-11-21, model 8.a",
+   "harness_of_the_step": "the hierarchical multi-agent harness, branch manzuoni/sp-harness-nov03"
+  },
+  "3AKQ": {
+   "step": "S1203",
+   "utc": "2026-12-03",
+   "run": "run 1 of the campaign of 2026-12-01, model 6.e9",
+   "harness_of_the_step": "the hierarchical multi-agent harness, branch manzuoni/sp-harness-nov03",
+   "rerefined_r_free_S0001": 0.181,
+   "vault_last_read": "2026-12-03 at S1203: R-vault 0.1095 (S0001 0.1842), R-free 0.1032 (S0001 0.1809) in the same read; 2 000 held-out reflections"
+  },
+  "7LOE": {
+   "step": "S1203",
+   "utc": "2026-12-03",
+   "run": "run 3 of the campaign of 2026-12-01, model 2.b3",
+   "harness_of_the_step": "the hierarchical multi-agent harness, branch manzuoni/sp-harness-nov03",
+   "rerefined_r_free_S0001": 0.2042,
+   "vault_last_read": "2026-12-03 at S1203: R-vault 0.1312 (S0001 0.2029), R-free 0.1334 (S0001 0.2042) in the same read; 1 960 held-out reflections"
+  },
+  "6SYD": {
+   "step": "S1203",
+   "utc": "2026-12-03",
+   "run": "run 3 of the campaign of 2026-12-01, model 2.d",
+   "harness_of_the_step": "the hierarchical multi-agent harness, branch manzuoni/sp-harness-nov03",
+   "rerefined_r_free_S0001": 0.2305,
+   "vault_last_read": "2026-12-03 at S1203: R-vault 0.1978 (S0001 0.2324), R-free 0.1834 (S0001 0.2312) in the same read; 900 held-out reflections"
+  },
+  "9H7J": {
+   "step": "S1203",
+   "utc": "2026-12-03",
+   "run": "run 2 of the campaign of 2026-12-01, model 6.b4",
+   "harness_of_the_step": "the hierarchical multi-agent harness, branch manzuoni/sp-harness-nov03",
+   "rerefined_r_free_S0001": 0.2612,
+   "vault_last_read": "2026-12-03 at S1203: R-vault 0.2542 (S0001 0.2650), R-free 0.2312 (S0001 0.2584) in the same read; 1 080 held-out reflections"
+  },
+  "8Q0R": {
+   "step": "S1203",
+   "utc": "2026-12-03",
+   "run": "run 6 of the campaign of 2026-12-01, model 5.a",
+   "harness_of_the_step": "the hierarchical multi-agent harness, branch manzuoni/sp-harness-nov03",
+   "rerefined_r_free_S0001": 0.2607,
+   "vault_last_read": "2026-12-03 at S1203: R-vault 0.2525 (S0001 0.2644), R-free 0.2465 (S0001 0.2584) in the same read; 500 held-out reflections"
   }
  },
  "baseline": "S0001: the deposited model after the common recipe (phenix.refine, 10 macro-cycles, three seeds, the median); every comparison in the cards and the README is against it (operator, meeting of 2026-10-21)"

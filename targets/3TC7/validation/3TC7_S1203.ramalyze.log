@@ -1,0 +1,1529 @@
+Starting phenix.ramalyze
+on Thu Dec  3 19:48:58 2026 by root
+===============================================================================
+
+Processing files:
+-------------------------------------------------------------------------------
+
+  Found model, 3TC7_S1203.pdb
+
+Processing PHIL parameters:
+-------------------------------------------------------------------------------
+
+  No PHIL parameters found
+
+Final processed PHIL parameters:
+-------------------------------------------------------------------------------
+  data_manager {
+    model {
+      file = "3TC7_S1203.pdb"
+    }
+    default_model = "3TC7_S1203.pdb"
+  }
+
+
+Starting job
+===============================================================================
+residue:score%:phi:psi:evaluation:type
+ A   3 AARG:11.22:-84.38:173.07:Favored:General
+ A   3 BARG:9.77:-67.86:169.45:Favored:General
+ A   3 CARG:7.88:-85.87:176.80:Favored:General
+ A   3 DARG:4.66:-72.97:177.87:Favored:General
+ A   3 EARG:13.81:-66.23:165.46:Favored:General
+ A   3 FARG:26.84:-80.99:154.59:Favored:General
+ A   4 ATYR:9.16:-63.93:118.95:Favored:General
+ A   4 BTYR:8.35:-63.21:118.71:Favored:General
+ A   4 CTYR:42.77:-66.20:130.30:Favored:General
+ A   4 DTYR:31.33:-75.35:126.59:Favored:General
+ A   4 ETYR:45.12:-65.94:130.97:Favored:General
+ A   4 FTYR:10.51:-66.10:118.90:Favored:General
+ A   5 ALEU:33.73:-139.84:163.03:Favored:General
+ A   5 BLEU:4.71:-129.63:-178.49:Favored:General
+ A   5 CLEU:10.60:-143.23:174.56:Favored:General
+ A   5 DLEU:7.61:-144.62:178.95:Favored:General
+ A   5 ELEU:4.98:-138.44:-177.73:Favored:General
+ A   5 FLEU:19.23:-133.50:168.11:Favored:General
+ A   6 ALYS:8.70:-137.66:176.45:Favored:General
+ A   6 BLYS:9.97:-162.02:177.20:Favored:General
+ A   6 CLYS:12.95:-153.26:175.55:Favored:General
+ A   6 DLYS:2.93:-165.51:-173.85:Favored:General
+ A   6 ELYS:43.32:-152.49:159.61:Favored:General
+ A   6 FLYS:13.91:-141.01:171.55:Favored:General
+ A   7 AGLY:30.10:55.73:-146.92:Favored:Glycine
+ A   7 BGLY:44.56:57.44:-141.11:Favored:Glycine
+ A   7 CGLY:34.02:56.77:-146.99:Favored:Glycine
+ A   7 DGLY:51.04:66.78:-148.98:Favored:Glycine
+ A   7 EGLY:27.95:50.91:-127.31:Favored:Glycine
+ A   7 FGLY:51.24:66.64:-149.22:Favored:Glycine
+ A   8 ATRP:77.09:-62.23:-34.75:Favored:General
+ A   8 BTRP:80.71:-68.67:-38.87:Favored:General
+ A   8 CTRP:63.38:-69.87:-17.79:Favored:General
+ A   8 DTRP:55.07:-76.28:-22.43:Favored:General
+ A   8 ETRP:69.93:-64.47:-28.83:Favored:General
+ A   8 FTRP:87.16:-64.93:-37.29:Favored:General
+ A   9 ALEU:80.63:-68.50:-38.04:Favored:General
+ A   9 BLEU:80.10:-64.61:-35.16:Favored:General
+ A   9 CLEU:26.64:-78.43:-43.70:Favored:General
+ A   9 DLEU:59.26:-75.08:-41.22:Favored:General
+ A   9 ELEU:20.10:-71.74:-51.97:Favored:General
+ A   9 FLEU:70.77:-66.05:-30.27:Favored:General
+ A  10 AGLU:89.41:-63.48:-37.99:Favored:General
+ A  10 BGLU:66.95:-59.60:-28.18:Favored:General
+ A  10 CGLU:91.17:-58.96:-42.98:Favored:General
+ A  10 DGLU:73.58:-55.02:-43.32:Favored:General
+ A  10 EGLU:68.49:-61.02:-27.67:Favored:General
+ A  10 FGLU:52.23:-68.03:-50.95:Favored:General
+ A  11 AASP:3.25:-63.47:-60.52:Favored:General
+ A  11 BASP:18.53:-86.77:-36.54:Favored:General
+ A  11 CASP:37.15:-61.07:-55.05:Favored:General
+ A  11 DASP:24.37:-54.60:-55.92:Favored:General
+ A  11 EASP:61.15:-66.86:-50.87:Favored:General
+ A  11 FASP:71.81:-58.68:-34.93:Favored:General
+ A  12 AVAL:34.78:-60.42:-25.62:Favored:Isoleucine or valine
+ A  12 BVAL:56.49:-73.12:-39.12:Favored:Isoleucine or valine
+ A  12 CVAL:49.93:-62.31:-30.87:Favored:Isoleucine or valine
+ A  12 DVAL:20.43:-69.47:-16.32:Favored:Isoleucine or valine
+ A  12 EVAL:74.11:-64.30:-35.44:Favored:Isoleucine or valine
+ A  12 FVAL:8.81:-82.72:-30.17:Favored:Isoleucine or valine
+ A  13 AVAL:56.36:-73.12:-39.00:Favored:Isoleucine or valine
+ A  13 BVAL:87.56:-65.35:-47.30:Favored:Isoleucine or valine
+ A  13 CVAL:90.12:-65.64:-41.22:Favored:Isoleucine or valine
+ A  13 DVAL:28.34:-77.87:-42.13:Favored:Isoleucine or valine
+ A  13 EVAL:71.26:-60.51:-36.66:Favored:Isoleucine or valine
+ A  13 FVAL:95.64:-63.50:-46.25:Favored:Isoleucine or valine
+ A  14 AGLN:77.68:-69.44:-39.68:Favored:General
+ A  14 BGLN:76.12:-55.83:-42.68:Favored:General
+ A  14 CGLN:85.82:-58.06:-46.18:Favored:General
+ A  14 DGLN:80.57:-66.91:-35.69:Favored:General
+ A  14 EGLN:65.66:-70.74:-29.41:Favored:General
+ A  14 FGLN:83.51:-65.65:-36.38:Favored:General
+ A  15 ALEU:76.82:-55.53:-44.59:Favored:General
+ A  15 BLEU:78.31:-68.10:-35.54:Favored:General
+ A  15 CLEU:94.75:-63.60:-44.17:Favored:General
+ A  15 DLEU:64.52:-68.11:-48.78:Favored:General
+ A  15 ELEU:64.47:-74.00:-36.01:Favored:General
+ A  15 FLEU:88.16:-59.26:-41.16:Favored:General
+ A  16 ASER:83.31:-61.55:-37.31:Favored:General
+ A  16 BSER:75.70:-67.28:-33.63:Favored:General
+ A  16 CSER:75.28:-61.68:-34.17:Favored:General
+ A  16 DSER:72.29:-62.92:-31.25:Favored:General
+ A  16 ESER:71.41:-71.05:-34.63:Favored:General
+ A  16 FSER:66.34:-73.09:-38.55:Favored:General
+ A  17 ALEU:70.06:-61.22:-29.82:Favored:General
+ A  17 BLEU:61.42:-59.96:-21.60:Favored:General
+ A  17 CLEU:69.20:-60.82:-28.97:Favored:General
+ A  17 DLEU:65.97:-61.77:-23.11:Favored:General
+ A  17 ELEU:64.89:-62.58:-20.62:Favored:General
+ A  17 FLEU:33.65:-57.27:-21.31:Favored:General
+ A  18 AARG:56.10:-91.74:-3.53:Favored:General
+ A  18 BARG:29.65:-102.75:15.32:Favored:General
+ A  18 CARG:46.08:-99.45:5.99:Favored:General
+ A  18 DARG:8.88:-113.89:28.28:Favored:General
+ A  18 EARG:20.74:-111.98:15.33:Favored:General
+ A  18 FARG:29.79:-104.76:14.36:Favored:General
+ A  19 AARG:50.03:-58.98:120.80:Favored:Pre-proline
+ A  19 BARG:89.22:-71.80:128.69:Favored:Pre-proline
+ A  19 CARG:34.26:-61.97:117.96:Favored:Pre-proline
+ A  19 DARG:65.86:-71.78:118.35:Favored:Pre-proline
+ A  19 EARG:81.34:-78.93:120.57:Favored:Pre-proline
+ A  19 FARG:85.59:-77.56:125.73:Favored:Pre-proline
+ A  20 APRO:30.46:-70.43:136.11:Favored:Trans-proline
+ A  20 BPRO:18.30:-72.15:131.65:Favored:Trans-proline
+ A  20 CPRO:80.86:-63.33:141.24:Favored:Trans-proline
+ A  20 DPRO:24.98:-61.09:128.35:Favored:Trans-proline
+ A  20 EPRO:31.69:-67.79:134.19:Favored:Trans-proline
+ A  20 FPRO:87.38:-62.45:141.60:Favored:Trans-proline
+ A  21 ASER:40.53:-73.41:153.18:Favored:General
+ A  21 BSER:21.43:-72.38:167.00:Favored:General
+ A  21 CSER:20.71:-75.91:168.07:Favored:General
+ A  21 DSER:1.15:-64.83:176.58:Allowed:General
+ A  21 ESER:28.69:-75.37:162.09:Favored:General
+ A  21 FSER:7.88:-77.89:177.87:Favored:General
+ A  22 AVAL:2.51:-104.47:168.33:Favored:Isoleucine or valine
+ A  22 BVAL:30.47:-124.73:146.36:Favored:Isoleucine or valine
+ A  22 CVAL:31.54:-124.17:155.66:Favored:Isoleucine or valine
+ A  22 DVAL:34.64:-127.45:161.58:Favored:Isoleucine or valine
+ A  22 EVAL:12.24:-114.08:162.38:Favored:Isoleucine or valine
+ A  22 FVAL:19.99:-126.61:168.21:Favored:Isoleucine or valine
+ A  23 AARG:5.80:-127.46:27.63:Favored:General
+ A  23 BARG:13.40:-104.01:23.14:Favored:General
+ A  23 CARG:13.75:-116.64:21.00:Favored:General
+ A  23 DARG:5.08:-131.31:14.38:Favored:General
+ A  23 EARG:12.50:-118.48:21.65:Favored:General
+ A  23 FARG:4.43:-132.45:27.03:Favored:General
+ A  24 AALA:1.27:-57.53:166.50:Allowed:General
+ A  24 BALA:1.34:-56.52:164.66:Allowed:General
+ A  24 CALA:1.94:-56.15:162.54:Allowed:General
+ A  24 DALA:20.70:-61.14:155.40:Favored:General
+ A  24 EALA:9.61:-58.89:157.56:Favored:General
+ A  24 FALA:8.06:-61.72:162.82:Favored:General
+ A  25 ASER:51.42:-124.43:142.30:Favored:General
+ A  25 BSER:52.94:-125.17:133.01:Favored:General
+ A  25 CSER:43.14:-125.62:125.44:Favored:General
+ A  25 DSER:33.12:-108.72:146.69:Favored:General
+ A  25 ESER:56.12:-114.01:132.07:Favored:General
+ A  25 FSER:53.97:-125.50:138.15:Favored:General
+ A  26 AARG:26.94:-75.95:124.18:Favored:General
+ A  26 BARG:53.71:-63.93:133.69:Favored:General
+ A  26 CARG:38.62:-55.60:141.14:Favored:General
+ A  26 DARG:31.15:-82.96:142.76:Favored:General
+ A  26 EARG:58.91:-64.40:140.87:Favored:General
+ A  26 FARG:49.05:-102.41:129.95:Favored:General
+ A  27 AGLN:5.11:-124.04:34.22:Favored:General
+ A  27 BGLN:2.09:-128.02:50.11:Favored:General
+ A  27 CGLN:8.16:-125.23:11.65:Favored:General
+ A  27 DGLN:2.56:-137.23:33.59:Favored:General
+ A  27 EGLN:2.44:-115.30:-55.62:Favored:General
+ A  27 FGLN:10.95:-115.55:-18.35:Favored:General
+ A  28 AARG:29.56:-157.39:161.28:Favored:Pre-proline
+ A  28 BARG:0.59:-179.22:150.04:Allowed:Pre-proline
+ A  28 CARG:54.77:-141.92:160.69:Favored:Pre-proline
+ A  28 DARG:50.67:-143.51:150.33:Favored:Pre-proline
+ A  28 EARG:80.57:-77.65:152.36:Favored:Pre-proline
+ A  28 FARG:68.36:-79.81:160.81:Favored:Pre-proline
+ A  29 APRO:17.75:-82.21:161.60:Favored:Trans-proline
+ A  29 BPRO:5.55:-65.16:173.92:Favored:Trans-proline
+ A  29 CPRO:12.36:-80.23:173.60:Favored:Trans-proline
+ A  29 DPRO:0.16:-64.43:-171.51:Allowed:Trans-proline
+ A  29 EPRO:0.21:-69.91:-167.02:Allowed:Trans-proline
+ A  29 FPRO:6.63:-75.35:178.97:Favored:Trans-proline
+ A  30 AILE:14.70:-83.09:141.59:Favored:Isoleucine or valine
+ A  30 BILE:22.34:-103.66:107.48:Favored:Isoleucine or valine
+ A  30 CILE:42.92:-90.03:125.80:Favored:Isoleucine or valine
+ A  30 DILE:14.48:-107.72:102.79:Favored:Isoleucine or valine
+ A  30 EILE:49.01:-103.67:117.34:Favored:Isoleucine or valine
+ A  30 FILE:0.72:-91.53:71.06:Allowed:Isoleucine or valine
+ A  31 AILE:62.94:-131.30:132.54:Favored:Isoleucine or valine
+ A  31 BILE:1.53:-99.84:170.10:Allowed:Isoleucine or valine
+ A  31 CILE:72.17:-125.64:128.26:Favored:Isoleucine or valine
+ A  31 DILE:67.79:-110.64:124.86:Favored:Isoleucine or valine
+ A  31 EILE:43.12:-104.94:113.88:Favored:Isoleucine or valine
+ A  31 FILE:0.44:-65.05:103.25:Allowed:Isoleucine or valine
+ A  32 ASER:4.78:-76.35:99.30:Favored:General
+ A  32 BSER:38.82:-102.23:119.45:Favored:General
+ A  32 CSER:47.01:-68.44:132.44:Favored:General
+ A  32 DSER:34.52:-83.23:128.47:Favored:General
+ A  32 ESER:25.47:-62.12:125.90:Favored:General
+ A  32 FSER:58.08:-60.55:138.06:Favored:General
+ A  33 ALEU:75.15:-55.62:-42.61:Favored:General
+ A  33 BLEU:34.49:-76.43:-44.74:Favored:General
+ A  33 CLEU:14.87:-83.37:-44.41:Favored:General
+ A  33 DLEU:90.72:-62.74:-45.87:Favored:General
+ A  33 ELEU:41.09:-74.00:-46.85:Favored:General
+ A  33 FLEU:5.92:-87.44:-51.45:Favored:General
+ A  34 AASN:70.25:-61.30:-30.05:Favored:General
+ A  34 BASN:79.47:-62.31:-48.53:Favored:General
+ A  34 CASN:68.12:-65.68:-27.12:Favored:General
+ A  34 DASN:72.23:-64.03:-31.15:Favored:General
+ A  34 EASN:77.82:-68.18:-43.58:Favored:General
+ A  34 FASN:76.50:-61.84:-34.73:Favored:General
+ A  35 AGLU:56.27:-76.92:-30.78:Favored:General
+ A  35 BGLU:69.32:-65.93:-28.97:Favored:General
+ A  35 CGLU:33.74:-80.21:-37.14:Favored:General
+ A  35 DGLU:82.50:-66.25:-44.86:Favored:General
+ A  35 EGLU:92.14:-65.81:-41.22:Favored:General
+ A  35 FGLU:79.00:-68.84:-41.10:Favored:General
+ A  36 AARG:68.71:-72.08:-34.46:Favored:General
+ A  36 BARG:66.55:-70.19:-29.64:Favored:General
+ A  36 CARG:69.17:-65.93:-28.77:Favored:General
+ A  36 DARG:81.28:-64.33:-35.57:Favored:General
+ A  36 EARG:98.93:-61.44:-42.55:Favored:General
+ A  36 FARG:64.69:-68.84:-25.50:Favored:General
+ A  37 AILE:86.74:-57.71:-46.87:Favored:Isoleucine or valine
+ A  37 BILE:88.84:-65.76:-46.48:Favored:Isoleucine or valine
+ A  37 CILE:93.41:-63.70:-46.89:Favored:Isoleucine or valine
+ A  37 DILE:81.71:-61.00:-50.17:Favored:Isoleucine or valine
+ A  37 EILE:45.75:-52.48:-44.99:Favored:Isoleucine or valine
+ A  37 FILE:84.05:-66.26:-47.54:Favored:Isoleucine or valine
+ A  38 ALEU:65.83:-68.92:-27.51:Favored:General
+ A  38 BLEU:76.90:-64.93:-33.80:Favored:General
+ A  38 CLEU:73.03:-62.15:-32.42:Favored:General
+ A  38 DLEU:96.02:-60.14:-43.02:Favored:General
+ A  38 ELEU:71.72:-64.58:-30.69:Favored:General
+ A  38 FLEU:99.34:-63.18:-43.04:Favored:General
+ A  39 AGLU:40.12:-60.89:-54.84:Favored:General
+ A  39 BGLU:92.39:-59.24:-43.64:Favored:General
+ A  39 CGLU:71.23:-63.36:-50.11:Favored:General
+ A  39 DGLU:78.87:-57.11:-41.40:Favored:General
+ A  39 EGLU:60.82:-69.70:-48.10:Favored:General
+ A  39 FGLU:83.17:-57.21:-46.14:Favored:General
+ A  40 APHE:76.43:-56.05:-42.33:Favored:General
+ A  40 BPHE:92.88:-64.72:-38.99:Favored:General
+ A  40 CPHE:77.20:-56.50:-48.43:Favored:General
+ A  40 DPHE:90.62:-65.37:-38.63:Favored:General
+ A  40 EPHE:70.17:-54.28:-42.57:Favored:General
+ A  40 FPHE:74.50:-57.33:-38.71:Favored:General
+ A  41 AASN:37.63:-49.45:-51.15:Favored:General
+ A  41 BASN:84.89:-57.91:-46.49:Favored:General
+ A  41 CASN:64.14:-52.47:-49.70:Favored:General
+ A  41 DASN:78.54:-56.19:-47.34:Favored:General
+ A  41 EASN:79.26:-57.49:-48.43:Favored:General
+ A  41 FASN:91.80:-61.43:-46.03:Favored:General
+ A  42 ALYS:71.62:-64.51:-30.59:Favored:General
+ A  42 BLYS:61.35:-73.02:-18.36:Favored:General
+ A  42 CLYS:95.58:-61.99:-40.42:Favored:General
+ A  42 DLYS:62.54:-71.03:-15.17:Favored:General
+ A  42 ELYS:63.50:-68.36:-15.27:Favored:General
+ A  42 FLYS:66.84:-65.22:-22.15:Favored:General
+ A  43 AARG:57.13:-91.24:1.41:Favored:General
+ A  43 BARG:41.50:-90.49:6.91:Favored:General
+ A  43 CARG:59.95:-77.75:-12.24:Favored:General
+ A  43 DARG:38.74:-101.18:1.10:Favored:General
+ A  43 EARG:39.06:-97.88:-3.23:Favored:General
+ A  43 FARG:46.52:-97.84:0.34:Favored:General
+ A  44 AASN:2.61:63.78:50.61:Favored:General
+ A  44 BASN:13.76:62.65:23.13:Favored:General
+ A  44 CASN:0.21:71.57:54.08:Allowed:General
+ A  44 DASN:18.67:58.39:29.77:Favored:General
+ A  44 EASN:2.71:67.97:38.67:Favored:General
+ A  44 FASN:19.06:61.17:29.93:Favored:General
+ A  45 AILE:63.64:-124.18:122.17:Favored:Isoleucine or valine
+ A  45 BILE:52.65:-114.06:135.79:Favored:Isoleucine or valine
+ A  45 CILE:52.42:-120.68:117.21:Favored:Isoleucine or valine
+ A  45 DILE:43.16:-95.19:119.38:Favored:Isoleucine or valine
+ A  45 EILE:69.33:-125.33:125.60:Favored:Isoleucine or valine
+ A  45 FILE:25.57:-98.95:110.10:Favored:Isoleucine or valine
+ A  46 ATHR:12.31:-62.50:121.05:Favored:General
+ A  46 BTHR:56.55:-67.72:141.64:Favored:General
+ A  46 CTHR:11.84:-51.81:124.14:Favored:General
+ A  46 DTHR:26.70:-58.95:126.19:Favored:General
+ A  46 ETHR:30.87:-52.70:137.55:Favored:General
+ A  46 FTHR:28.96:-52.88:129.04:Favored:General
+ A  47 AALA:17.46:-91.00:104.93:Favored:General
+ A  47 BALA:9.98:-111.70:101.62:Favored:General
+ A  47 CALA:19.65:-98.41:107.24:Favored:General
+ A  47 DALA:8.71:-101.20:98.29:Favored:General
+ A  47 EALA:21.08:-107.28:109.34:Favored:General
+ A  47 FALA:5.22:-99.95:92.34:Favored:General
+ A  48 AILE:66.25:-109.49:124.51:Favored:Isoleucine or valine
+ A  48 BILE:50.56:-112.14:115.70:Favored:Isoleucine or valine
+ A  48 CILE:59.47:-116.99:118.64:Favored:Isoleucine or valine
+ A  48 DILE:59.58:-105.66:128.70:Favored:Isoleucine or valine
+ A  48 EILE:67.62:-112.11:123.18:Favored:Isoleucine or valine
+ A  48 FILE:36.08:-94.12:133.16:Favored:Isoleucine or valine
+ A  49 AILE:29.73:-90.33:115.44:Favored:Isoleucine or valine
+ A  49 BILE:29.64:-81.68:118.56:Favored:Isoleucine or valine
+ A  49 CILE:7.96:-86.66:99.28:Favored:Isoleucine or valine
+ A  49 DILE:50.73:-97.72:124.48:Favored:Isoleucine or valine
+ A  49 EILE:21.97:-98.77:108.30:Favored:Isoleucine or valine
+ A  49 FILE:1.37:-109.99:89.87:Allowed:Isoleucine or valine
+ A  50 AALA:30.36:-90.80:118.61:Favored:General
+ A  50 BALA:35.52:-92.80:133.98:Favored:General
+ A  50 CALA:40.71:-75.62:132.56:Favored:General
+ A  50 DALA:34.91:-99.23:139.42:Favored:General
+ A  50 EALA:22.64:-86.38:152.53:Favored:General
+ A  50 FALA:6.83:-60.20:161.62:Favored:General
+ A  51 AGLU:28.38:-80.98:151.63:Favored:General
+ A  51 BGLU:42.55:-95.80:131.01:Favored:General
+ A  51 CGLU:43.48:-98.28:132.78:Favored:General
+ A  51 DGLU:39.35:-99.81:136.69:Favored:General
+ A  51 EGLU:48.18:-112.26:138.99:Favored:General
+ A  51 FGLU:53.50:-124.42:131.64:Favored:General
+ A  52 ATYR:23.72:-120.54:115.59:Favored:General
+ A  52 BTYR:41.07:-96.28:125.83:Favored:General
+ A  52 CTYR:44.40:-97.87:128.32:Favored:General
+ A  52 DTYR:27.61:-108.61:114.09:Favored:General
+ A  52 ETYR:49.92:-103.39:132.11:Favored:General
+ A  52 FTYR:24.41:-101.40:112.01:Favored:General
+ A  53 ALYS:8.86:-143.91:116.92:Favored:General
+ A  53 BLYS:7.71:-155.99:128.43:Favored:General
+ A  53 CLYS:3.81:-158.30:121.22:Favored:General
+ A  53 DLYS:12.91:-153.75:133.34:Favored:General
+ A  53 ELYS:5.09:-163.54:135.70:Favored:General
+ A  53 FLYS:9.72:-145.07:119.62:Favored:General
+ A  54 AARG:68.37:-61.21:-27.36:Favored:General
+ A  54 BARG:60.19:-75.63:-12.37:Favored:General
+ A  54 CARG:68.32:-62.23:-26.34:Favored:General
+ A  54 DARG:67.22:-70.16:-30.15:Favored:General
+ A  54 EARG:18.13:-78.03:-47.56:Favored:General
+ A  54 FARG:83.38:-60.09:-38.59:Favored:General
+ A  55 ALYS:5.84:-166.29:145.44:Favored:General
+ A  55 BLYS:2.06:-171.50:145.40:Favored:General
+ A  55 CLYS:16.64:-159.98:147.58:Favored:General
+ A  55 DLYS:33.75:-152.43:153.53:Favored:General
+ A  55 ELYS:17.07:-130.00:168.20:Favored:General
+ A  55 FLYS:40.79:-146.98:154.05:Favored:General
+ A  56 AASP:32.93:-120.32:141.98:Favored:Pre-proline
+ A  56 BASP:20.99:-135.83:135.00:Favored:Pre-proline
+ A  56 CASP:40.36:-126.40:141.57:Favored:Pre-proline
+ A  56 DASP:56.31:-134.39:145.69:Favored:Pre-proline
+ A  56 EASP:2.54:-165.08:133.33:Favored:Pre-proline
+ A  56 FASP:48.15:-135.26:144.05:Favored:Pre-proline
+ A  57 APRO:44.13:-55.58:-24.28:Favored:Trans-proline
+ A  57 BPRO:25.64:-49.62:-46.75:Favored:Trans-proline
+ A  57 CPRO:27.23:-55.14:-21.28:Favored:Trans-proline
+ A  57 DPRO:21.17:-55.78:-18.39:Favored:Trans-proline
+ A  57 EPRO:42.24:-57.52:-20.67:Favored:Trans-proline
+ A  57 FPRO:65.11:-58.69:-23.26:Favored:Trans-proline
+ A  58 ASER:2.18:-107.40:38.28:Favored:General
+ A  58 BSER:6.83:-87.12:61.59:Favored:General
+ A  58 CSER:4.65:-110.72:33.28:Favored:General
+ A  58 DSER:6.47:-114.27:31.61:Favored:General
+ A  58 ESER:6.35:-105.80:29.77:Favored:General
+ A  58 FSER:16.30:-106.65:22.17:Favored:General
+ A  59 AGLY:45.91:-173.22:174.25:Favored:Glycine
+ A  59 BGLY:40.34:173.61:174.12:Favored:Glycine
+ A  59 CGLY:30.66:-159.75:-175.39:Favored:Glycine
+ A  59 DGLY:15.05:-157.94:147.31:Favored:Glycine
+ A  59 EGLY:17.85:-155.21:-168.09:Favored:Glycine
+ A  59 FGLY:17.64:-145.63:-174.25:Favored:Glycine
+ A  60 ALEU:16.63:-77.73:170.41:Favored:General
+ A  60 BLEU:31.06:-101.61:143.85:Favored:General
+ A  60 CLEU:26.66:-99.11:145.91:Favored:General
+ A  60 DLEU:43.45:-71.11:152.44:Favored:General
+ A  60 ELEU:41.50:-117.10:148.47:Favored:General
+ A  60 FLEU:28.67:-111.49:151.40:Favored:General
+ A  61 AASP:46.33:-100.25:131.19:Favored:General
+ A  61 BASP:54.06:-57.95:139.58:Favored:General
+ A  61 CASP:58.84:-63.67:141.24:Favored:General
+ A  61 DASP:49.27:-59.89:144.26:Favored:General
+ A  61 EASP:51.67:-61.53:131.92:Favored:General
+ A  61 FASP:57.41:-62.32:135.32:Favored:General
+ A  62 AVAL:44.94:-111.12:137.12:Favored:Isoleucine or valine
+ A  62 BVAL:54.57:-122.72:118.28:Favored:Isoleucine or valine
+ A  62 CVAL:57.41:-122.79:119.23:Favored:Isoleucine or valine
+ A  62 DVAL:29.83:-136.76:123.34:Favored:Isoleucine or valine
+ A  62 EVAL:51.32:-123.62:139.06:Favored:Isoleucine or valine
+ A  62 FVAL:53.09:-127.33:119.70:Favored:Isoleucine or valine
+ A  63 AGLU:1.18:-110.35:79.18:Allowed:General
+ A  63 BGLU:10.15:-103.41:100.28:Favored:General
+ A  63 CGLU:6.26:-94.01:89.98:Favored:General
+ A  63 DGLU:19.61:-113.47:110.02:Favored:General
+ A  63 EGLU:2.65:-120.26:43.66:Favored:General
+ A  63 FGLU:31.04:-94.31:11.26:Favored:General
+ A  64 AARG:40.09:-119.45:150.51:Favored:General
+ A  64 BARG:44.48:-144.01:156.67:Favored:General
+ A  64 CARG:31.46:-132.59:162.37:Favored:General
+ A  64 DARG:20.61:-143.61:168.13:Favored:General
+ A  64 EARG:16.20:-83.48:168.74:Favored:General
+ A  64 FARG:0.08:-53.41:171.25:Allowed:General
+ A  65 AASP:2.50:-58.46:110.31:Favored:Pre-proline
+ A  65 BASP:0.51:-58.87:105.20:Allowed:Pre-proline
+ A  65 CASP:4.56:-65.76:110.48:Favored:Pre-proline
+ A  65 DASP:7.26:-64.71:112.13:Favored:Pre-proline
+ A  65 EASP:57.93:-73.96:117.02:Favored:Pre-proline
+ A  65 FASP:85.92:-77.90:125.16:Favored:Pre-proline
+ A  66 APRO:71.81:-63.41:-32.21:Favored:Trans-proline
+ A  66 BPRO:23.50:-70.19:-28.18:Favored:Trans-proline
+ A  66 CPRO:9.22:-72.11:-33.66:Favored:Trans-proline
+ A  66 DPRO:23.52:-70.15:-28.31:Favored:Trans-proline
+ A  66 EPRO:15.34:-73.35:-25.59:Favored:Trans-proline
+ A  66 FPRO:6.90:-75.93:-29.35:Favored:Trans-proline
+ A  67 AILE:56.84:-73.42:-41.05:Favored:Isoleucine or valine
+ A  67 BILE:34.68:-60.04:-54.45:Favored:Isoleucine or valine
+ A  67 CILE:68.94:-69.08:-48.53:Favored:Isoleucine or valine
+ A  67 DILE:45.64:-74.68:-45.08:Favored:Isoleucine or valine
+ A  67 EILE:48.18:-74.21:-45.18:Favored:Isoleucine or valine
+ A  67 FILE:73.39:-71.18:-44.98:Favored:Isoleucine or valine
+ A  68 AGLU:67.20:-54.26:-39.83:Favored:General
+ A  68 BGLU:80.48:-56.49:-46.45:Favored:General
+ A  68 CGLU:78.25:-55.80:-45.36:Favored:General
+ A  68 DGLU:73.96:-57.98:-37.30:Favored:General
+ A  68 EGLU:87.16:-61.46:-38.42:Favored:General
+ A  68 FGLU:79.68:-62.34:-35.62:Favored:General
+ A  69 ATYR:58.44:-76.32:-36.15:Favored:General
+ A  69 BTYR:64.49:-54.76:-51.82:Favored:General
+ A  69 CTYR:76.23:-57.82:-49.56:Favored:General
+ A  69 DTYR:22.58:-62.81:-55.86:Favored:General
+ A  69 ETYR:82.41:-65.69:-45.55:Favored:General
+ A  69 FTYR:3.22:-65.77:-60.11:Favored:General
+ A  70 AALA:13.83:-67.11:-55.53:Favored:General
+ A  70 BALA:97.24:-62.07:-40.86:Favored:General
+ A  70 CALA:74.69:-62.12:-33.56:Favored:General
+ A  70 DALA:78.63:-63.97:-34.72:Favored:General
+ A  70 EALA:83.74:-64.58:-36.29:Favored:General
+ A  70 FALA:65.77:-53.36:-41.37:Favored:General
+ A  71 ALYS:70.03:-57.24:-35.70:Favored:General
+ A  71 BLYS:86.76:-64.79:-37.19:Favored:General
+ A  71 CLYS:61.17:-73.67:-27.31:Favored:General
+ A  71 DLYS:73.67:-70.04:-34.77:Favored:General
+ A  71 ELYS:74.39:-70.31:-40.15:Favored:General
+ A  71 FLYS:74.75:-68.92:-43.63:Favored:General
+ A  72 APHE:62.97:-62.01:-52.69:Favored:General
+ A  72 BPHE:91.14:-62.98:-45.71:Favored:General
+ A  72 CPHE:64.45:-68.80:-48.10:Favored:General
+ A  72 DPHE:95.10:-64.00:-39.88:Favored:General
+ A  72 EPHE:87.57:-58.89:-41.60:Favored:General
+ A  72 FPHE:67.91:-53.47:-43.15:Favored:General
+ A  73 AMSE:55.72:-70.23:-9.39:Favored:General
+ A  73 BMET:66.40:-66.67:-25.12:Favored:General
+ A  73 CMET:68.33:-65.33:-27.06:Favored:General
+ A  73 DMET:64.61:-67.91:-17.88:Favored:General
+ A  73 EMET:64.06:-69.03:-23.29:Favored:General
+ A  73 FMET:62.75:-70.23:-14.74:Favored:General
+ A  74 AGLU:74.73:-64.98:-32.82:Favored:General
+ A  74 BGLU:16.12:-57.06:-18.90:Favored:General
+ A  74 CGLU:31.11:-53.30:-29.01:Favored:General
+ A  74 DGLU:63.61:-65.55:-16.36:Favored:General
+ A  74 EGLU:66.94:-61.01:-25.49:Favored:General
+ A  74 FGLU:66.66:-64.11:-21.75:Favored:General
+ A  75 AARG:59.41:-84.34:-6.61:Favored:General
+ A  75 BARG:59.83:-74.91:-41.37:Favored:General
+ A  75 CARG:55.65:-75.86:-23.46:Favored:General
+ A  75 DARG:46.47:-81.35:-18.20:Favored:General
+ A  75 EARG:22.81:-68.34:-6.17:Favored:General
+ A  75 FARG:57.98:-79.10:-15.56:Favored:General
+ A  76 ATYR:2.04:-127.67:-36.50:Favored:General
+ A  76 BTYR:3.47:-113.82:-42.10:Favored:General
+ A  76 CTYR:1.88:-123.51:-50.02:Allowed:General
+ A  76 DTYR:0.57:-138.11:-50.15:Allowed:General
+ A  76 ETYR:0.37:-142.08:-39.30:Allowed:General
+ A  76 FTYR:2.31:-133.14:-18.32:Favored:General
+ A  77 AALA:28.46:-90.90:141.79:Favored:General
+ A  77 BALA:39.77:-74.26:152.07:Favored:General
+ A  77 CALA:50.39:-65.43:149.22:Favored:General
+ A  77 DALA:52.15:-61.93:132.18:Favored:General
+ A  77 EALA:18.14:-92.61:154.85:Favored:General
+ A  77 FALA:17.49:-104.08:156.91:Favored:General
+ A  78 AVAL:19.97:-66.94:-15.68:Favored:Isoleucine or valine
+ A  78 BVAL:17.27:-76.93:-29.04:Favored:Isoleucine or valine
+ A  78 CVAL:19.54:-73.15:-22.53:Favored:Isoleucine or valine
+ A  78 DVAL:24.16:-70.22:-22.41:Favored:Isoleucine or valine
+ A  78 EVAL:17.32:-74.34:-20.69:Favored:Isoleucine or valine
+ A  78 FVAL:5.35:-88.72:-27.95:Favored:Isoleucine or valine
+ A  79 AGLY:48.69:-178.95:178.11:Favored:Glycine
+ A  79 BGLY:43.17:-169.59:177.34:Favored:Glycine
+ A  79 CGLY:40.52:-170.01:-177.73:Favored:Glycine
+ A  79 DGLY:40.48:-168.61:167.66:Favored:Glycine
+ A  79 EGLY:36.65:174.70:169.42:Favored:Glycine
+ A  79 FGLY:37.45:-160.74:174.85:Favored:Glycine
+ A  80 ALEU:45.39:-132.70:134.91:Favored:General
+ A  80 BLEU:17.78:-113.82:161.27:Favored:General
+ A  80 CLEU:49.73:-124.10:144.70:Favored:General
+ A  80 DLEU:51.78:-122.40:129.14:Favored:General
+ A  80 ELEU:17.38:-102.93:156.84:Favored:General
+ A  80 FLEU:5.25:-139.79:105.99:Favored:General
+ A  81 APHE:31.22:-90.52:138.86:Favored:General
+ A  81 BPHE:2.24:-142.53:90.60:Favored:General
+ A  81 CPHE:12.38:-125.62:109.22:Favored:General
+ A  81 DPHE:30.78:-105.09:115.74:Favored:General
+ A  81 EPHE:2.23:-134.12:85.82:Favored:General
+ A  81 FPHE:47.15:-63.71:149.23:Favored:General
+ A  82 AILE:40.87:-129.26:116.71:Favored:Isoleucine or valine
+ A  82 BILE:51.11:-99.24:128.26:Favored:Isoleucine or valine
+ A  82 CILE:52.42:-119.61:117.00:Favored:Isoleucine or valine
+ A  82 DILE:48.17:-105.11:116.05:Favored:Isoleucine or valine
+ A  82 EILE:42.97:-94.74:119.59:Favored:Isoleucine or valine
+ A  82 FILE:0.75:-143.28:101.24:Allowed:Isoleucine or valine
+ A  83 ASER:15.82:-82.77:108.01:Favored:General
+ A  83 BSER:35.23:-82.36:131.30:Favored:General
+ A  83 CSER:38.07:-78.16:142.33:Favored:General
+ A  83 DSER:13.47:-82.15:105.71:Favored:General
+ A  83 ESER:30.76:-89.45:120.42:Favored:General
+ A  83 FSER:15.45:-77.02:114.10:Favored:General
+ A  84 ATHR:23.62:-107.18:0.83:Favored:General
+ A  84 BTHR:10.35:-120.11:-1.41:Favored:General
+ A  84 CTHR:3.47:-133.10:0.76:Favored:General
+ A  84 DTHR:35.56:-95.38:-8.47:Favored:General
+ A  84 ETHR:25.76:-107.65:4.37:Favored:General
+ A  84 FTHR:23.09:-105.29:-3.18:Favored:General
+ A  85 AGLU:38.09:-72.16:129.28:Favored:General
+ A  85 BGLU:25.17:-68.84:124.98:Favored:General
+ A  85 CGLU:53.12:-69.50:138.14:Favored:General
+ A  85 DGLU:45.23:-59.36:144.92:Favored:General
+ A  85 EGLU:55.65:-64.09:134.82:Favored:General
+ A  85 FGLU:58.84:-63.78:141.24:Favored:General
+ A  86 AGLU:3.98:-75.78:-57.27:Favored:General
+ A  86 BGLU:44.23:-78.86:-28.73:Favored:General
+ A  86 CGLU:37.22:-80.40:-33.21:Favored:General
+ A  86 DGLU:7.38:-94.71:-45.36:Favored:General
+ A  86 EGLU:34.64:-80.10:-36.99:Favored:General
+ A  86 FGLU:1.66:-86.98:-61.76:Allowed:General
+ A  87 ALYS:67.70:-70.26:-44.81:Favored:General
+ A  87 BLYS:2.17:-92.14:-59.15:Favored:General
+ A  87 CLYS:14.62:-94.33:-30.23:Favored:General
+ A  87 DLYS:30.12:-82.23:-31.68:Favored:General
+ A  87 ELYS:2.00:-90.79:-60.11:Allowed:General
+ A  87 FLYS:88.14:-65.27:-37.74:Favored:General
+ A  88 ATYR:14.08:-94.80:-30.73:Favored:General
+ A  88 BTYR:47.39:-87.39:-12.06:Favored:General
+ A  88 CTYR:7.70:-113.29:-28.15:Favored:General
+ A  88 DTYR:14.04:-111.37:-12.34:Favored:General
+ A  88 ETYR:55.27:-76.87:-28.05:Favored:General
+ A  88 FTYR:13.02:-106.06:-21.87:Favored:General
+ A  89 APHE:22.34:-109.85:5.18:Favored:General
+ A  89 BPHE:12.26:-117.78:2.71:Favored:General
+ A  89 CPHE:23.82:-108.64:4.35:Favored:General
+ A  89 DPHE:10.30:-120.88:0.46:Favored:General
+ A  89 EPHE:19.81:-109.91:2.47:Favored:General
+ A  89 FPHE:15.94:-114.89:8.47:Favored:General
+ A  90 AASN:21.04:50.25:49.17:Favored:General
+ A  90 BASN:19.91:53.35:35.27:Favored:General
+ A  90 CASN:1.85:51.47:23.52:Allowed:General
+ A  90 DASN:17.51:57.53:29.68:Favored:General
+ A  90 EASN:9.70:45.77:52.31:Favored:General
+ A  90 FASN:9.80:45.12:48.78:Favored:General
+ A  91 AGLY:29.70:-93.57:168.95:Favored:Glycine
+ A  91 BGLY:35.38:-94.70:176.87:Favored:Glycine
+ A  91 CGLY:38.64:-88.79:170.83:Favored:Glycine
+ A  91 DGLY:30.24:-99.75:179.38:Favored:Glycine
+ A  91 EGLY:29.58:-99.85:178.26:Favored:Glycine
+ A  91 FGLY:25.83:-98.20:171.62:Favored:Glycine
+ A  92 ASER:6.63:-156.59:127.10:Favored:General
+ A  92 BSER:15.50:-157.63:141.07:Favored:General
+ A  92 CSER:32.08:-142.80:143.22:Favored:General
+ A  92 DSER:29.93:-155.56:153.29:Favored:General
+ A  92 ESER:6.91:-149.92:119.38:Favored:General
+ A  92 FSER:6.67:-157.81:129.11:Favored:General
+ A  93 ATYR:74.68:-56.90:-39.58:Favored:General
+ A  93 BTYR:68.74:-63.37:-26.42:Favored:General
+ A  93 CTYR:73.27:-61.78:-32.96:Favored:General
+ A  93 DTYR:72.00:-69.63:-32.99:Favored:General
+ A  93 ETYR:52.55:-53.53:-32.91:Favored:General
+ A  93 FTYR:68.24:-58.82:-31.20:Favored:General
+ A  94 AGLU:69.85:-61.50:-29.24:Favored:General
+ A  94 BGLU:61.55:-72.81:-26.57:Favored:General
+ A  94 CGLU:64.71:-73.89:-35.57:Favored:General
+ A  94 DGLU:72.54:-63.90:-31.38:Favored:General
+ A  94 EGLU:61.18:-74.78:-29.63:Favored:General
+ A  94 FGLU:72.01:-70.60:-41.65:Favored:General
+ A  95 ATHR:65.74:-66.50:-49.68:Favored:General
+ A  95 BTHR:65.75:-70.82:-44.81:Favored:General
+ A  95 CTHR:92.81:-65.48:-41.91:Favored:General
+ A  95 DTHR:77.72:-67.62:-44.57:Favored:General
+ A  95 ETHR:95.56:-64.89:-40.74:Favored:General
+ A  95 FTHR:95.05:-62.78:-39.71:Favored:General
+ A  96 ALEU:66.51:-57.54:-31.86:Favored:General
+ A  96 BLEU:70.91:-55.15:-49.79:Favored:General
+ A  96 CLEU:92.82:-60.28:-41.19:Favored:General
+ A  96 DLEU:71.08:-55.07:-49.66:Favored:General
+ A  96 ELEU:87.74:-60.29:-47.03:Favored:General
+ A  96 FLEU:35.95:-58.84:-55.37:Favored:General
+ A  97 AARG:60.60:-69.32:-48.75:Favored:General
+ A  97 BARG:81.51:-62.15:-48.12:Favored:General
+ A  97 CARG:88.39:-66.63:-39.69:Favored:General
+ A  97 DARG:75.38:-57.91:-49.84:Favored:General
+ A  97 EARG:80.89:-57.97:-40.55:Favored:General
+ A  97 FARG:66.55:-56.13:-34.94:Favored:General
+ A  98 ALYS:71.30:-66.28:-48.16:Favored:General
+ A  98 BLYS:83.48:-63.83:-46.79:Favored:General
+ A  98 CLYS:66.27:-72.95:-39.34:Favored:General
+ A  98 DLYS:78.89:-64.07:-34.81:Favored:General
+ A  98 ELYS:58.60:-75.82:-37.93:Favored:General
+ A  98 FLYS:62.10:-74.38:-30.72:Favored:General
+ A  99 AILE:79.22:-59.19:-39.66:Favored:Isoleucine or valine
+ A  99 BILE:87.35:-61.52:-40.69:Favored:Isoleucine or valine
+ A  99 CILE:98.24:-62.52:-43.30:Favored:Isoleucine or valine
+ A  99 DILE:62.63:-72.53:-43.62:Favored:Isoleucine or valine
+ A  99 EILE:81.59:-64.12:-49.39:Favored:Isoleucine or valine
+ A  99 FILE:72.54:-70.81:-45.64:Favored:Isoleucine or valine
+ A 100 AALA:75.08:-58.09:-49.97:Favored:General
+ A 100 BALA:71.87:-64.76:-30.85:Favored:General
+ A 100 CALA:73.81:-63.14:-32.43:Favored:General
+ A 100 DALA:65.79:-62.79:-21.32:Favored:General
+ A 100 EALA:69.56:-60.40:-30.38:Favored:General
+ A 100 FALA:84.69:-57.50:-44.03:Favored:General
+ A 101 ASER:3.04:-74.51:7.29:Favored:General
+ A 101 BSER:61.46:-70.41:-12.25:Favored:General
+ A 101 CSER:20.30:-72.32:-2.74:Favored:General
+ A 101 DSER:35.81:-86.36:-16.93:Favored:General
+ A 101 ESER:65.87:-66.49:-19.78:Favored:General
+ A 101 FSER:63.93:-61.06:-21.74:Favored:General
+ A 102 ASER:11.76:-115.10:-15.00:Favored:General
+ A 102 BSER:11.95:-111.72:-20.85:Favored:General
+ A 102 CSER:9.55:-121.15:-3.17:Favored:General
+ A 102 DSER:16.93:-102.39:-14.33:Favored:General
+ A 102 ESER:15.07:-112.46:-1.13:Favored:General
+ A 102 FSER:18.68:-99.56:-15.27:Favored:General
+ A 103 AVAL:22.47:-126.34:166.53:Favored:Isoleucine or valine
+ A 103 BVAL:19.39:-120.91:162.69:Favored:Isoleucine or valine
+ A 103 CVAL:17.78:-141.41:166.40:Favored:Isoleucine or valine
+ A 103 DVAL:34.62:-135.35:163.87:Favored:Isoleucine or valine
+ A 103 EVAL:28.32:-139.43:159.49:Favored:Isoleucine or valine
+ A 103 FVAL:18.79:-141.92:151.84:Favored:Isoleucine or valine
+ A 104 ASER:9.62:-123.04:22.14:Favored:General
+ A 104 BSER:11.36:-115.73:-15.21:Favored:General
+ A 104 CSER:8.07:-124.91:8.01:Favored:General
+ A 104 DSER:16.09:-112.44:1.76:Favored:General
+ A 104 ESER:13.99:-108.71:-17.27:Favored:General
+ A 104 FSER:1.50:-107.02:41.23:Allowed:General
+ A 105 AILE:10.79:-119.66:168.14:Favored:Pre-proline
+ A 105 BILE:67.01:-72.47:163.52:Favored:Pre-proline
+ A 105 CILE:32.75:-92.72:161.14:Favored:Pre-proline
+ A 105 DILE:47.48:-87.39:160.79:Favored:Pre-proline
+ A 105 EILE:94.49:-70.94:153.90:Favored:Pre-proline
+ A 105 FILE:53.56:-122.70:159.36:Favored:Pre-proline
+ A 106 APRO:71.10:-67.68:145.85:Favored:Trans-proline
+ A 106 BPRO:91.24:-63.77:145.78:Favored:Trans-proline
+ A 106 CPRO:66.60:-58.71:151.01:Favored:Trans-proline
+ A 106 DPRO:38.06:-72.76:143.81:Favored:Trans-proline
+ A 106 EPRO:71.32:-54.54:142.39:Favored:Trans-proline
+ A 106 FPRO:81.99:-56.08:143.88:Favored:Trans-proline
+ A 107 AILE:34.36:-133.60:119.56:Favored:Isoleucine or valine
+ A 107 BILE:66.89:-125.87:134.32:Favored:Isoleucine or valine
+ A 107 CILE:37.85:-134.62:143.40:Favored:Isoleucine or valine
+ A 107 DILE:62.55:-121.27:135.09:Favored:Isoleucine or valine
+ A 107 EILE:67.37:-124.41:134.18:Favored:Isoleucine or valine
+ A 107 FILE:49.74:-133.10:124.43:Favored:Isoleucine or valine
+ A 108 ALEU:40.47:-96.32:124.86:Favored:General
+ A 108 BLEU:46.73:-113.77:122.32:Favored:General
+ A 108 CLEU:55.05:-121.47:133.66:Favored:General
+ A 108 DLEU:55.13:-108.01:129.39:Favored:General
+ A 108 ELEU:28.63:-114.82:116.46:Favored:General
+ A 108 FLEU:46.40:-107.75:122.27:Favored:General
+ A 109 AMET:11.98:-80.90:105.25:Favored:General
+ A 109 BMET:23.63:-86.62:114.80:Favored:General
+ A 109 CMET:17.20:-98.59:105.10:Favored:General
+ A 109 DMET:34.31:-80.16:129.18:Favored:General
+ A 109 EMSE:21.09:-79.90:117.80:Favored:General
+ A 109 FMET:17.15:-83.67:109.05:Favored:General
+ A 110 ATYR:23.97:-87.31:114.49:Favored:General
+ A 110 BTYR:40.07:-101.88:120.24:Favored:General
+ A 110 CTYR:35.90:-89.65:127.33:Favored:General
+ A 110 DTYR:17.42:-113.95:108.72:Favored:General
+ A 110 ETYR:17.85:-107.60:107.15:Favored:General
+ A 110 FTYR:35.22:-90.90:124.48:Favored:General
+ A 111 AASP:4.34:-154.17:-172.80:Favored:General
+ A 111 BASP:3.76:-154.24:-171.11:Favored:General
+ A 111 CASP:6.37:-164.10:-179.72:Favored:General
+ A 111 DASP:3.18:-157.60:-170.35:Favored:General
+ A 111 EASP:0.79:-138.40:-157.64:Allowed:General
+ A 111 FASP:9.06:-170.18:163.64:Favored:General
+ A 112 APHE:2.83:-111.03:88.62:Favored:General
+ A 112 BPHE:4.17:-111.11:92.76:Favored:General
+ A 112 CPHE:5.02:-95.76:88.61:Favored:General
+ A 112 DPHE:2.51:-101.30:83.68:Favored:General
+ A 112 EPHE:1.71:-118.54:81.58:Allowed:General
+ A 112 FPHE:5.65:-79.46:94.84:Favored:General
+ A 113 AILE:34.27:-80.64:131.32:Favored:Isoleucine or valine
+ A 113 BILE:40.59:-88.13:123.35:Favored:Isoleucine or valine
+ A 113 CILE:24.61:-87.04:113.44:Favored:Isoleucine or valine
+ A 113 DILE:5.06:-70.29:112.39:Favored:Isoleucine or valine
+ A 113 EILE:0.38:-68.38:97.02:Allowed:Isoleucine or valine
+ A 113 FILE:36.79:-83.50:121.83:Favored:Isoleucine or valine
+ A 114 AVAL:0.43:-137.74:-24.62:Allowed:Isoleucine or valine
+ A 114 BVAL:1.62:-132.29:7.35:Allowed:Isoleucine or valine
+ A 114 CVAL:3.78:-127.50:-0.23:Favored:Isoleucine or valine
+ A 114 DVAL:1.44:-133.14:-7.69:Allowed:Isoleucine or valine
+ A 114 EVAL:8.22:-103.80:-15.22:Favored:Isoleucine or valine
+ A 114 FVAL:0.51:-140.23:-4.61:Allowed:Isoleucine or valine
+ A 115 ALYS:47.50:-129.35:153.81:Favored:General
+ A 115 BLYS:22.70:-155.90:147.32:Favored:General
+ A 115 CLYS:43.00:-145.79:155.54:Favored:General
+ A 115 DLYS:41.09:-147.16:154.44:Favored:General
+ A 115 ELYS:40.56:-139.36:160.12:Favored:General
+ A 115 FLYS:39.83:-148.88:154.69:Favored:General
+ A 116 AGLU:67.95:-60.08:-28.61:Favored:General
+ A 116 BGLU:61.61:-59.56:-22.35:Favored:General
+ A 116 CGLU:85.80:-59.23:-40.42:Favored:General
+ A 116 DGLU:71.86:-58.17:-35.63:Favored:General
+ A 116 EGLU:77.11:-66.28:-34.04:Favored:General
+ A 116 FGLU:79.57:-58.04:-39.90:Favored:General
+ A 117 ASER:64.78:-68.30:-21.28:Favored:General
+ A 117 BSER:68.95:-63.25:-26.79:Favored:General
+ A 117 CSER:65.06:-61.70:-22.12:Favored:General
+ A 117 DSER:66.96:-63.71:-22.54:Favored:General
+ A 117 ESER:67.07:-63.97:-22.76:Favored:General
+ A 117 FSER:67.98:-61.72:-26.33:Favored:General
+ A 118 AGLN:63.32:-70.78:-26.40:Favored:General
+ A 118 BGLN:62.56:-72.14:-27.37:Favored:General
+ A 118 CGLN:63.38:-72.61:-29.31:Favored:General
+ A 118 DGLN:64.10:-72.80:-30.47:Favored:General
+ A 118 EGLN:80.39:-67.02:-35.65:Favored:General
+ A 118 FGLN:72.89:-68.17:-32.55:Favored:General
+ A 119 AILE:29.85:-76.83:-38.79:Favored:Isoleucine or valine
+ A 119 BILE:47.33:-74.76:-41.06:Favored:Isoleucine or valine
+ A 119 CILE:45.55:-74.88:-44.04:Favored:Isoleucine or valine
+ A 119 DILE:75.87:-70.81:-39.75:Favored:Isoleucine or valine
+ A 119 EILE:55.28:-68.18:-32.29:Favored:Isoleucine or valine
+ A 119 FILE:88.09:-66.63:-45.59:Favored:Isoleucine or valine
+ A 120 AASP:69.92:-53.82:-44.05:Favored:General
+ A 120 BASP:68.91:-53.75:-43.17:Favored:General
+ A 120 CASP:65.88:-53.89:-39.57:Favored:General
+ A 120 DASP:71.48:-54.00:-45.48:Favored:General
+ A 120 EASP:87.05:-60.71:-47.27:Favored:General
+ A 120 FASP:67.10:-52.84:-44.94:Favored:General
+ A 121 AASP:5.87:-62.82:-58.89:Favored:General
+ A 121 BASP:67.02:-61.72:-51.77:Favored:General
+ A 121 CASP:25.18:-62.19:-55.78:Favored:General
+ A 121 DASP:86.09:-58.81:-41.14:Favored:General
+ A 121 EASP:69.97:-54.25:-42.49:Favored:General
+ A 121 FASP:79.66:-58.21:-39.68:Favored:General
+ A 122 AALA:31.31:-48.05:-44.48:Favored:General
+ A 122 BALA:57.62:-50.78:-42.08:Favored:General
+ A 122 CALA:50.76:-50.64:-39.53:Favored:General
+ A 122 DALA:12.89:-58.70:-57.46:Favored:General
+ A 122 EALA:66.77:-59.82:-52.13:Favored:General
+ A 122 FALA:88.03:-62.01:-46.70:Favored:General
+ A 123 ATYR:80.61:-67.82:-43.00:Favored:General
+ A 123 BTYR:65.52:-63.27:-51.59:Favored:General
+ A 123 CTYR:40.70:-65.76:-53.42:Favored:General
+ A 123 DTYR:81.83:-57.06:-43.22:Favored:General
+ A 123 ETYR:73.32:-60.39:-34.03:Favored:General
+ A 123 FTYR:16.06:-63.75:-56.37:Favored:General
+ A 124 AASN:60.61:-74.73:-17.72:Favored:General
+ A 124 BASN:77.38:-63.89:-34.19:Favored:General
+ A 124 CASN:61.66:-67.37:-13.06:Favored:General
+ A 124 DASN:76.42:-66.31:-33.74:Favored:General
+ A 124 EASN:26.40:-85.80:-25.32:Favored:General
+ A 124 FASN:68.41:-57.13:-34.46:Favored:General
+ A 125 ALEU:35.94:-94.51:-9.26:Favored:General
+ A 125 BLEU:56.81:-83.66:-11.76:Favored:General
+ A 125 CLEU:44.70:-98.24:-0.10:Favored:General
+ A 125 DLEU:58.94:-87.65:-4.17:Favored:General
+ A 125 ELEU:49.61:-92.22:-6.92:Favored:General
+ A 125 FLEU:58.57:-82.20:-11.64:Favored:General
+ A 126 AGLY:22.33:114.66:-7.10:Favored:Glycine
+ A 126 BGLY:38.55:106.00:5.08:Favored:Glycine
+ A 126 CGLY:21.40:107.00:-25.73:Favored:Glycine
+ A 126 DGLY:55.04:100.93:2.12:Favored:Glycine
+ A 126 EGLY:9.26:111.41:16.73:Favored:Glycine
+ A 126 FGLY:36.76:107.48:-7.38:Favored:Glycine
+ A 127 AALA:56.63:-66.43:144.23:Favored:General
+ A 127 BALA:50.90:-71.03:140.84:Favored:General
+ A 127 CALA:41.63:-58.14:144.09:Favored:General
+ A 127 DALA:45.33:-72.05:133.55:Favored:General
+ A 127 EALA:25.57:-86.99:147.83:Favored:General
+ A 127 FALA:56.47:-60.80:133.82:Favored:General
+ A 128 AASP:20.96:-88.78:-27.70:Favored:General
+ A 128 BASP:51.87:-77.07:-24.74:Favored:General
+ A 128 CASP:27.77:-87.39:-19.68:Favored:General
+ A 128 DASP:58.54:-74.78:-23.65:Favored:General
+ A 128 EASP:20.27:-91.98:-21.93:Favored:General
+ A 128 FASP:59.88:-77.86:-11.28:Favored:General
+ A 129 ATHR:7.38:-151.87:-179.34:Favored:General
+ A 129 BTHR:9.04:-165.04:175.90:Favored:General
+ A 129 CTHR:7.39:-161.00:-179.27:Favored:General
+ A 129 DTHR:4.52:-158.85:-173.97:Favored:General
+ A 129 ETHR:6.77:-162.77:-179.36:Favored:General
+ A 129 FTHR:3.35:-173.94:172.83:Favored:General
+ A 130 AVAL:10.41:-145.30:166.78:Favored:Isoleucine or valine
+ A 130 BVAL:0.88:-127.28:-172.79:Allowed:Isoleucine or valine
+ A 130 CVAL:19.16:-141.36:165.16:Favored:Isoleucine or valine
+ A 130 DVAL:7.58:-146.29:167.25:Favored:Isoleucine or valine
+ A 130 EVAL:21.21:-141.24:163.23:Favored:Isoleucine or valine
+ A 130 FVAL:42.57:-131.60:160.14:Favored:Isoleucine or valine
+ A 131 AALA:26.76:-103.61:147.81:Favored:General
+ A 131 BALA:49.31:-133.58:144.44:Favored:General
+ A 131 CALA:23.67:-102.57:150.18:Favored:General
+ A 131 DALA:17.44:-98.84:155.31:Favored:General
+ A 131 EALA:30.73:-100.57:143.45:Favored:General
+ A 131 FALA:43.05:-97.71:132.76:Favored:General
+ A 132 ALEU:40.61:-129.19:127.09:Favored:General
+ A 132 BLEU:48.71:-112.96:139.33:Favored:General
+ A 132 CLEU:18.59:-112.52:159.64:Favored:General
+ A 132 DLEU:43.74:-131.83:132.47:Favored:General
+ A 132 ELEU:54.01:-119.45:137.08:Favored:General
+ A 132 FLEU:51.59:-108.83:125.08:Favored:General
+ A 133 AILE:53.53:-105.79:118.55:Favored:Isoleucine or valine
+ A 133 BILE:43.15:-113.25:113.13:Favored:Isoleucine or valine
+ A 133 CILE:15.64:-129.13:107.56:Favored:Isoleucine or valine
+ A 133 DILE:28.33:-106.94:109.49:Favored:Isoleucine or valine
+ A 133 EILE:50.28:-110.47:115.63:Favored:Isoleucine or valine
+ A 133 FILE:48.60:-102.65:117.81:Favored:Isoleucine or valine
+ A 134 AVAL:33.64:-67.20:-25.35:Favored:Isoleucine or valine
+ A 134 BVAL:72.11:-61.03:-36.40:Favored:Isoleucine or valine
+ A 134 CVAL:22.67:-66.68:-17.49:Favored:Isoleucine or valine
+ A 134 DVAL:48.70:-61.92:-30.50:Favored:Isoleucine or valine
+ A 134 EVAL:24.39:-68.57:-19.59:Favored:Isoleucine or valine
+ A 134 FVAL:69.81:-67.04:-34.44:Favored:Isoleucine or valine
+ A 135 ALYS:70.40:-56.49:-37.46:Favored:General
+ A 135 BLYS:44.17:-50.96:-37.37:Favored:General
+ A 135 CLYS:57.33:-76.20:-28.62:Favored:General
+ A 135 DLYS:68.63:-67.18:-29.05:Favored:General
+ A 135 ELYS:64.04:-69.14:-24.04:Favored:General
+ A 135 FLYS:37.27:-52.48:-31.90:Favored:General
+ A 136 AILE:11.23:-112.77:-4.56:Favored:Isoleucine or valine
+ A 136 BILE:3.14:-102.15:-28.49:Favored:Isoleucine or valine
+ A 136 CILE:4.19:-104.11:-24.03:Favored:Isoleucine or valine
+ A 136 DILE:8.24:-101.65:-13.89:Favored:Isoleucine or valine
+ A 136 EILE:8.64:-119.77:-1.72:Favored:Isoleucine or valine
+ A 136 FILE:5.10:-106.87:-22.16:Favored:Isoleucine or valine
+ A 137 ALEU:56.63:-113.73:129.05:Favored:General
+ A 137 BLEU:24.72:-95.60:146.11:Favored:General
+ A 137 CLEU:20.30:-91.91:151.92:Favored:General
+ A 137 DLEU:49.75:-110.36:136.30:Favored:General
+ A 137 ELEU:53.64:-121.09:130.19:Favored:General
+ A 137 FLEU:49.17:-103.40:133.01:Favored:General
+ A 138 ATHR:16.59:-64.28:161.48:Favored:General
+ A 138 BTHR:22.34:-78.96:166.47:Favored:General
+ A 138 CTHR:26.07:-80.46:157.86:Favored:General
+ A 138 DTHR:12.65:-61.21:159.11:Favored:General
+ A 138 ETHR:10.71:-61.42:160.57:Favored:General
+ A 138 FTHR:1.24:-57.00:165.57:Allowed:General
+ A 139 AGLU:62.47:-52.80:-39.54:Favored:General
+ A 139 BGLU:85.87:-58.08:-42.58:Favored:General
+ A 139 CGLU:64.70:-55.59:-34.30:Favored:General
+ A 139 DGLU:55.37:-50.35:-45.91:Favored:General
+ A 139 EGLU:68.49:-54.62:-40.01:Favored:General
+ A 139 FGLU:86.59:-59.18:-40.74:Favored:General
+ A 140 AARG:90.85:-61.62:-46.19:Favored:General
+ A 140 BARG:65.77:-67.43:-48.95:Favored:General
+ A 140 CARG:66.33:-73.25:-36.03:Favored:General
+ A 140 DARG:90.53:-61.55:-39.28:Favored:General
+ A 140 EARG:85.66:-61.17:-47.55:Favored:General
+ A 140 FARG:10.39:-64.88:-56.93:Favored:General
+ A 141 AGLU:82.45:-65.74:-36.04:Favored:General
+ A 141 BGLU:3.88:-60.55:-60.39:Favored:General
+ A 141 CGLU:74.43:-70.43:-39.40:Favored:General
+ A 141 DGLU:68.73:-64.31:-50.21:Favored:General
+ A 141 EGLU:69.81:-59.76:-31.61:Favored:General
+ A 141 FGLU:72.83:-56.74:-38.75:Favored:General
+ A 142 ALEU:91.32:-65.67:-42.44:Favored:General
+ A 142 BLEU:1.37:-40.18:-58.92:Allowed:General
+ A 142 CLEU:84.30:-57.61:-46.27:Favored:General
+ A 142 DLEU:44.93:-54.26:-54.08:Favored:General
+ A 142 ELEU:63.22:-73.00:-42.46:Favored:General
+ A 142 FLEU:98.27:-63.35:-43.24:Favored:General
+ A 143 AGLU:63.90:-74.06:-38.61:Favored:General
+ A 143 BGLU:78.23:-56.66:-42.01:Favored:General
+ A 143 CGLU:92.29:-65.22:-43.19:Favored:General
+ A 143 DGLU:67.22:-56.60:-34.45:Favored:General
+ A 143 EGLU:90.67:-65.42:-38.69:Favored:General
+ A 143 FGLU:62.04:-74.72:-39.19:Favored:General
+ A 144 ASER:25.15:-64.96:-54.78:Favored:General
+ A 144 BSER:97.53:-62.40:-40.76:Favored:General
+ A 144 CSER:72.95:-59.25:-50.71:Favored:General
+ A 144 DSER:1.87:-70.90:-61.16:Allowed:General
+ A 144 ESER:19.77:-77.81:-47.07:Favored:General
+ A 144 FSER:79.04:-66.75:-34.98:Favored:General
+ A 145 ALEU:75.91:-61.52:-34.67:Favored:General
+ A 145 BLEU:62.02:-72.44:-26.92:Favored:General
+ A 145 CLEU:59.75:-73.90:-24.74:Favored:General
+ A 145 DLEU:66.86:-57.57:-32.16:Favored:General
+ A 145 ELEU:80.59:-64.87:-46.73:Favored:General
+ A 145 FLEU:57.62:-76.98:-33.57:Favored:General
+ A 146 ALEU:76.59:-63.32:-48.78:Favored:General
+ A 146 BLEU:63.06:-74.44:-38.28:Favored:General
+ A 146 CLEU:62.31:-69.48:-47.93:Favored:General
+ A 146 DLEU:65.69:-67.82:-48.63:Favored:General
+ A 146 ELEU:75.58:-55.13:-45.36:Favored:General
+ A 146 FLEU:96.49:-61.45:-44.79:Favored:General
+ A 147 AGLU:68.67:-56.48:-36.06:Favored:General
+ A 147 BGLU:76.17:-69.65:-40.95:Favored:General
+ A 147 CGLU:96.47:-64.30:-42.24:Favored:General
+ A 147 DGLU:68.86:-59.01:-31.50:Favored:General
+ A 147 EGLU:88.55:-59.04:-41.73:Favored:General
+ A 147 FGLU:84.31:-67.48:-38.39:Favored:General
+ A 148 ATYR:73.03:-66.03:-47.86:Favored:General
+ A 148 BTYR:71.76:-65.54:-48.64:Favored:General
+ A 148 CTYR:31.00:-58.06:-55.74:Favored:General
+ A 148 DTYR:56.21:-75.09:-42.65:Favored:General
+ A 148 ETYR:89.26:-66.16:-42.25:Favored:General
+ A 148 FTYR:76.47:-65.94:-33.72:Favored:General
+ A 149 AALA:89.00:-58.51:-43.16:Favored:General
+ A 149 BALA:86.22:-57.75:-44.62:Favored:General
+ A 149 CALA:80.47:-57.56:-41.14:Favored:General
+ A 149 DALA:84.95:-65.61:-36.86:Favored:General
+ A 149 EALA:82.82:-59.48:-39.16:Favored:General
+ A 149 FALA:73.66:-70.62:-39.57:Favored:General
+ A 150 AARG:66.89:-65.28:-22.76:Favored:General
+ A 150 BARG:68.28:-65.08:-26.54:Favored:General
+ A 150 CARG:66.66:-66.04:-24.03:Favored:General
+ A 150 DARG:69.19:-65.16:-28.13:Favored:General
+ A 150 EARG:64.53:-68.53:-22.13:Favored:General
+ A 150 FARG:69.31:-63.93:-27.68:Favored:General
+ A 151 ASER:69.60:-66.31:-29.39:Favored:General
+ A 151 BSER:64.80:-68.18:-22.85:Favored:General
+ A 151 CSER:67.27:-66.23:-26.23:Favored:General
+ A 151 DSER:58.44:-72.13:-9.45:Favored:General
+ A 151 ESER:62.73:-70.69:-15.67:Favored:General
+ A 151 FSER:69.28:-63.94:-27.64:Favored:General
+ A 152 ATYR:17.53:-83.94:7.68:Favored:General
+ A 152 BTYR:52.47:-78.30:-19.97:Favored:General
+ A 152 CTYR:61.36:-74.17:-28.57:Favored:General
+ A 152 DTYR:39.26:-97.81:-3.23:Favored:General
+ A 152 ETYR:43.30:-95.20:-5.70:Favored:General
+ A 152 FTYR:46.27:-78.74:-22.61:Favored:General
+ A 153 AGLY:74.06:67.43:29.37:Favored:Glycine
+ A 153 BGLY:48.64:100.25:9.17:Favored:Glycine
+ A 153 CGLY:10.82:110.97:15.40:Favored:Glycine
+ A 153 DGLY:64.24:93.26:4.74:Favored:Glycine
+ A 153 EGLY:77.66:89.20:2.23:Favored:Glycine
+ A 153 FGLY:21.50:107.95:12.80:Favored:Glycine
+ A 154 AMET:51.58:-108.86:134.41:Favored:General
+ A 154 BMET:24.12:-100.49:149.03:Favored:General
+ A 154 CMET:23.64:-91.22:146.67:Favored:General
+ A 154 DMET:17.58:-88.78:159.82:Favored:General
+ A 154 EMET:32.99:-74.66:158.80:Favored:General
+ A 154 FMET:54.05:-109.19:132.51:Favored:General
+ A 155 AGLU:55.67:-109.69:104.56:Favored:Pre-proline
+ A 155 BGLU:51.26:-115.28:98.75:Favored:Pre-proline
+ A 155 CGLU:55.85:-112.43:104.22:Favored:Pre-proline
+ A 155 DGLU:38.29:-129.03:92.87:Favored:Pre-proline
+ A 155 EGLU:43.28:-127.01:92.87:Favored:Pre-proline
+ A 155 FGLU:44.66:-94.07:109.87:Favored:Pre-proline
+ A 156 APRO:34.17:-77.03:156.65:Favored:Trans-proline
+ A 156 BPRO:9.93:-57.88:163.06:Favored:Trans-proline
+ A 156 CPRO:67.82:-69.56:149.18:Favored:Trans-proline
+ A 156 DPRO:90.63:-64.02:146.11:Favored:Trans-proline
+ A 156 EPRO:72.19:-64.22:154.21:Favored:Trans-proline
+ A 156 FPRO:74.10:-68.83:150.86:Favored:Trans-proline
+ A 157 ALEU:35.14:-82.68:135.01:Favored:General
+ A 157 BLEU:28.97:-103.53:114.58:Favored:General
+ A 157 CLEU:12.35:-89.19:99.33:Favored:General
+ A 157 DLEU:38.15:-78.09:137.31:Favored:General
+ A 157 ELEU:28.83:-92.39:116.27:Favored:General
+ A 157 FLEU:26.01:-86.56:118.48:Favored:General
+ A 158 AILE:49.16:-105.29:116.47:Favored:Isoleucine or valine
+ A 158 BILE:29.94:-93.82:114.15:Favored:Isoleucine or valine
+ A 158 CILE:19.26:-76.58:116.12:Favored:Isoleucine or valine
+ A 158 DILE:15.83:-112.84:103.69:Favored:Isoleucine or valine
+ A 158 EILE:40.53:-92.87:119.43:Favored:Isoleucine or valine
+ A 158 FILE:27.68:-96.04:112.14:Favored:Isoleucine or valine
+ A 159 AILE:28.05:-91.34:114.11:Favored:Isoleucine or valine
+ A 159 BILE:48.35:-101.25:131.77:Favored:Isoleucine or valine
+ A 159 CILE:55.21:-102.12:127.92:Favored:Isoleucine or valine
+ A 159 DILE:29.50:-84.27:133.32:Favored:Isoleucine or valine
+ A 159 EILE:54.34:-101.50:127.96:Favored:Isoleucine or valine
+ A 159 FILE:21.29:-89.78:137.50:Favored:Isoleucine or valine
+ A 160 AILE:17.60:-112.94:146.44:Favored:Isoleucine or valine
+ A 160 BILE:19.42:-131.48:170.62:Favored:Isoleucine or valine
+ A 160 CILE:41.03:-133.10:161.77:Favored:Isoleucine or valine
+ A 160 DILE:19.38:-141.52:151.62:Favored:Isoleucine or valine
+ A 160 EILE:40.37:-134.47:161.54:Favored:Isoleucine or valine
+ A 160 FILE:7.12:-148.78:157.84:Favored:Isoleucine or valine
+ A 161 AASN:4.72:-124.81:-21.60:Favored:General
+ A 161 BASN:0.15:-159.24:13.50:Allowed:General
+ A 161 CASN:1.37:-145.08:11.79:Allowed:General
+ A 161 DASN:1.46:-143.81:27.92:Allowed:General
+ A 161 EASN:0.99:-148.20:25.89:Allowed:General
+ A 161 FASN:1.38:-146.14:17.18:Allowed:General
+ A 162 AASP:4.01:-136.62:-175.42:Favored:General
+ A 162 BASP:30.28:-150.22:166.31:Favored:General
+ A 162 CASP:18.55:-150.86:170.74:Favored:General
+ A 162 DASP:29.16:-160.57:166.35:Favored:General
+ A 162 EASP:11.34:-165.62:172.96:Favored:General
+ A 162 FASP:22.96:-154.52:169.79:Favored:General
+ A 163 AGLU:63.74:-74.30:-36.68:Favored:General
+ A 163 BGLU:85.16:-63.68:-46.52:Favored:General
+ A 163 CGLU:71.92:-68.39:-45.72:Favored:General
+ A 163 DGLU:32.56:-71.43:-50.36:Favored:General
+ A 163 EGLU:2.38:-60.81:-61.72:Favored:General
+ A 163 FGLU:73.79:-62.88:-32.52:Favored:General
+ A 164 AASN:60.59:-73.72:-20.21:Favored:General
+ A 164 BASN:99.29:-63.19:-42.08:Favored:General
+ A 164 CASN:93.74:-61.13:-45.67:Favored:General
+ A 164 DASN:71.27:-59.01:-33.91:Favored:General
+ A 164 EASN:71.42:-56.30:-38.57:Favored:General
+ A 164 FASN:7.20:-72.84:-55.07:Favored:General
+ A 165 AASP:70.95:-70.16:-43.40:Favored:General
+ A 165 BASP:74.86:-66.00:-33.02:Favored:General
+ A 165 CASP:68.69:-64.27:-26.88:Favored:General
+ A 165 DASP:58.19:-76.02:-29.66:Favored:General
+ A 165 EASP:86.49:-67.20:-40.42:Favored:General
+ A 165 FASP:69.35:-57.89:-34.01:Favored:General
+ A 166 ALEU:88.78:-65.32:-37.98:Favored:General
+ A 166 BLEU:96.93:-64.04:-42.82:Favored:General
+ A 166 CLEU:80.36:-66.94:-44.53:Favored:General
+ A 166 DLEU:91.78:-63.98:-44.74:Favored:General
+ A 166 ELEU:89.96:-58.68:-43.41:Favored:General
+ A 166 FLEU:95.96:-63.46:-43.93:Favored:General
+ A 167 AASP:94.73:-63.39:-44.43:Favored:General
+ A 167 BASP:84.73:-58.13:-41.92:Favored:General
+ A 167 CASP:94.19:-60.46:-41.46:Favored:General
+ A 167 DASP:80.91:-60.03:-37.82:Favored:General
+ A 167 EASP:81.36:-57.94:-47.96:Favored:General
+ A 167 FASP:86.01:-57.72:-44.48:Favored:General
+ A 168 AILE:99.31:-63.00:-43.81:Favored:Isoleucine or valine
+ A 168 BILE:67.41:-65.97:-34.01:Favored:Isoleucine or valine
+ A 168 CILE:85.99:-61.20:-49.10:Favored:Isoleucine or valine
+ A 168 DILE:97.55:-62.59:-45.96:Favored:Isoleucine or valine
+ A 168 EILE:51.55:-52.78:-46.76:Favored:Isoleucine or valine
+ A 168 FILE:52.26:-67.35:-31.29:Favored:Isoleucine or valine
+ A 169 AALA:93.16:-59.43:-43.02:Favored:General
+ A 169 BALA:79.58:-61.29:-48.83:Favored:General
+ A 169 CALA:66.84:-54.39:-50.73:Favored:General
+ A 169 DALA:89.97:-60.15:-40.47:Favored:General
+ A 169 EALA:69.93:-53.87:-43.86:Favored:General
+ A 169 FALA:96.22:-64.68:-41.21:Favored:General
+ A 170 ALEU:80.78:-68.30:-37.60:Favored:General
+ A 170 BLEU:88.63:-64.81:-37.74:Favored:General
+ A 170 CLEU:94.63:-62.90:-39.48:Favored:General
+ A 170 DLEU:62.98:-71.07:-26.25:Favored:General
+ A 170 ELEU:14.06:-66.65:-55.69:Favored:General
+ A 170 FLEU:68.35:-71.48:-32.52:Favored:General
+ A 171 AARG:93.29:-60.49:-40.98:Favored:General
+ A 171 BARG:90.47:-58.76:-43.91:Favored:General
+ A 171 CARG:92.39:-61.01:-40.14:Favored:General
+ A 171 DARG:67.44:-72.70:-38.74:Favored:General
+ A 171 EARG:12.70:-50.76:-29.92:Favored:General
+ A 171 FARG:96.36:-64.52:-40.84:Favored:General
+ A 172 AILE:1.61:-83.18:6.88:Allowed:Isoleucine or valine
+ A 172 BILE:2.27:-88.93:9.97:Favored:Isoleucine or valine
+ A 172 CILE:1.56:-87.59:11.02:Allowed:Isoleucine or valine
+ A 172 DILE:8.11:-78.04:-5.66:Favored:Isoleucine or valine
+ A 172 EILE:10.52:-88.28:-11.67:Favored:Isoleucine or valine
+ A 172 FILE:14.58:-69.71:-11.18:Favored:Isoleucine or valine
+ A 173 AGLY:24.09:82.67:33.71:Favored:Glycine
+ A 173 BGLY:5.54:75.29:54.58:Favored:Glycine
+ A 173 CGLY:6.30:90.36:38.40:Favored:Glycine
+ A 173 DGLY:27.68:90.90:24.38:Favored:Glycine
+ A 173 EGLY:10.48:110.74:15.98:Favored:Glycine
+ A 173 FGLY:28.99:99.38:16.65:Favored:Glycine
+ A 174 AALA:49.62:-64.59:149.03:Favored:General
+ A 174 BALA:29.03:-82.49:123.29:Favored:General
+ A 174 CALA:42.12:-75.81:140.11:Favored:General
+ A 174 DALA:3.00:-49.79:148.58:Favored:General
+ A 174 EALA:58.79:-64.96:139.75:Favored:General
+ A 174 FALA:12.17:-56.11:151.48:Favored:General
+ A 175 AARG:8.70:-120.29:-14.95:Favored:General
+ A 175 BARG:27.11:-85.09:-26.17:Favored:General
+ A 175 CARG:8.28:-124.53:1.45:Favored:General
+ A 175 DARG:6.62:-125.61:-12.64:Favored:General
+ A 175 EARG:4.39:-132.60:10.70:Favored:General
+ A 175 FARG:4.57:-132.36:12.23:Favored:General
+ A 176 APHE:13.01:-135.62:115.44:Favored:General
+ A 176 BPHE:8.49:-135.34:109.81:Favored:General
+ A 176 CPHE:2.86:-151.09:101.29:Favored:General
+ A 176 DPHE:8.25:-141.22:113.82:Favored:General
+ A 176 EPHE:1.43:-154.93:92.16:Allowed:General
+ A 176 FPHE:2.41:-154.58:102.65:Favored:General
+ A 177 AILE:56.81:-130.23:123.91:Favored:Isoleucine or valine
+ A 177 BILE:42.73:-119.40:140.63:Favored:Isoleucine or valine
+ A 177 CILE:56.09:-122.55:137.43:Favored:Isoleucine or valine
+ A 177 DILE:62.99:-129.43:134.81:Favored:Isoleucine or valine
+ A 177 EILE:40.54:-112.60:138.77:Favored:Isoleucine or valine
+ A 177 FILE:58.99:-118.28:135.34:Favored:Isoleucine or valine
+ A 178 AGLY:17.16:-92.73:144.60:Favored:Glycine
+ A 178 BGLY:4.97:-109.87:118.03:Favored:Glycine
+ A 178 CGLY:7.97:-106.80:125.14:Favored:Glycine
+ A 178 DGLY:13.77:-99.98:138.30:Favored:Glycine
+ A 178 EGLY:3.85:-108.17:113.40:Favored:Glycine
+ A 178 FGLY:6.60:-106.10:121.15:Favored:Glycine
+ A 179 AILE:12.75:-122.93:103.17:Favored:Isoleucine or valine
+ A 179 BILE:8.86:-94.30:99.05:Favored:Isoleucine or valine
+ A 179 CILE:49.74:-100.10:120.59:Favored:Isoleucine or valine
+ A 179 DILE:5.80:-118.61:97.86:Favored:Isoleucine or valine
+ A 179 EILE:16.40:-93.00:105.09:Favored:Isoleucine or valine
+ A 179 FILE:5.97:-102.79:97.74:Favored:Isoleucine or valine
+ A 180 AALA:33.68:-83.62:137.72:Favored:General
+ A 180 BALA:31.00:-80.31:147.75:Favored:General
+ A 180 CALA:33.38:-101.20:116.68:Favored:General
+ A 180 DALA:35.93:-80.92:139.35:Favored:General
+ A 180 EALA:35.66:-93.01:133.92:Favored:General
+ A 180 FALA:29.20:-82.78:123.29:Favored:General
+ A 181 AALA:38.14:-82.67:-19.44:Favored:General
+ A 181 BALA:14.01:-96.68:-29.09:Favored:General
+ A 181 CALA:68.43:-68.86:-30.01:Favored:General
+ A 181 DALA:55.51:-94.69:1.27:Favored:General
+ A 181 EALA:57.58:-91.54:-0.23:Favored:General
+ A 181 FALA:60.01:-78.83:-11.90:Favored:General
+ A 182 AARG:28.61:-96.99:142.72:Favored:General
+ A 182 BARG:28.06:-84.93:144.90:Favored:General
+ A 182 CARG:37.30:-79.06:136.86:Favored:General
+ A 182 DARG:36.10:-106.00:142.20:Favored:General
+ A 182 EARG:31.85:-94.87:118.48:Favored:General
+ A 182 FARG:34.49:-89.80:133.86:Favored:General
+ A 183 AASP:31.83:-84.12:125.10:Favored:General
+ A 183 BASP:26.70:-78.28:123.22:Favored:General
+ A 183 CASP:29.72:-72.20:162.25:Favored:General
+ A 183 DASP:34.70:-82.79:136.32:Favored:General
+ A 183 EASP:11.26:-59.96:121.22:Favored:General
+ A 183 FASP:38.39:-68.74:128.92:Favored:General
+ A 184 ATRP:72.33:-57.77:-36.58:Favored:General
+ A 184 BTRP:65.16:-54.94:-36.32:Favored:General
+ A 184 CTRP:13.02:-90.05:-39.28:Favored:General
+ A 184 DTRP:81.11:-65.45:-46.12:Favored:General
+ A 184 ETRP:3.52:-52.50:-21.21:Favored:General
+ A 184 FTRP:89.21:-61.38:-39.04:Favored:General
+ A 185 AGLU:5.94:-81.12:-53.96:Favored:General
+ A 185 BGLU:14.99:-93.50:-30.51:Favored:General
+ A 185 CGLU:39.89:-90.61:-11.46:Favored:General
+ A 185 DGLU:9.83:-78.55:-51.51:Favored:General
+ A 185 EGLU:8.55:-102.76:-35.73:Favored:General
+ A 185 FGLU:4.10:-76.72:-57.01:Favored:General
+ A 186 ATHR:37.04:-84.54:-18.02:Favored:General
+ A 186 BTHR:14.27:-111.40:-8.96:Favored:General
+ A 186 CTHR:4.99:-123.67:-22.32:Favored:General
+ A 186 DTHR:22.55:-89.24:-22.81:Favored:General
+ A 186 ETHR:16.11:-106.07:-11.48:Favored:General
+ A 186 FTHR:10.87:-96.02:-36.88:Favored:General
+ A 187 AGLY:47.96:75.50:-3.52:Favored:Glycine
+ A 187 BGLY:65.09:71.09:8.54:Favored:Glycine
+ A 187 CGLY:37.68:82.22:-13.72:Favored:Glycine
+ A 187 DGLY:89.84:83.69:2.68:Favored:Glycine
+ A 187 EGLY:61.05:76.64:-1.71:Favored:Glycine
+ A 187 FGLY:19.95:103.57:16.47:Favored:Glycine
+ A 188 AGLU:33.37:-78.32:149.90:Favored:General
+ A 188 BGLU:35.82:-90.31:126.35:Favored:General
+ A 188 CGLU:17.66:-63.17:159.40:Favored:General
+ A 188 DGLU:29.46:-63.98:155.94:Favored:General
+ A 188 EGLU:29.71:-79.92:152.19:Favored:General
+ A 188 FGLU:31.62:-67.94:127.10:Favored:General
+ A 189 AILE:45.19:-107.54:135.72:Favored:Isoleucine or valine
+ A 189 BILE:20.87:-79.67:137.90:Favored:Isoleucine or valine
+ A 189 CILE:25.88:-106.28:139.98:Favored:Isoleucine or valine
+ A 189 DILE:62.23:-116.14:119.54:Favored:Isoleucine or valine
+ A 189 EILE:14.89:-113.37:153.64:Favored:Isoleucine or valine
+ A 189 FILE:24.06:-89.50:112.19:Favored:Isoleucine or valine
+ A 190 AASN:7.62:-135.77:108.72:Favored:General
+ A 190 BASN:2.70:-140.36:94.09:Favored:General
+ A 190 CASN:4.19:-136.76:99.95:Favored:General
+ A 190 DASN:3.12:-125.23:89.80:Favored:General
+ A 190 EASN:3.03:-145.37:97.67:Favored:General
+ A 190 FASN:2.73:-123.87:87.39:Favored:General
+ A 191 ALYS:31.31:-83.33:-25.62:Favored:General
+ A 191 BLYS:63.76:-71.83:-28.72:Favored:General
+ A 191 CLYS:12.68:-89.04:-40.86:Favored:General
+ A 191 DLYS:63.57:-69.63:-21.35:Favored:General
+ A 191 ELYS:65.41:-67.53:-22.65:Favored:General
+ A 191 FLYS:60.71:-74.62:-17.42:Favored:General
+ A 192 AGLU:75.99:-55.23:-46.60:Favored:General
+ A 192 BGLU:58.45:-59.90:-53.39:Favored:General
+ A 192 CGLU:85.93:-57.65:-44.81:Favored:General
+ A 192 DGLU:69.57:-70.72:-32.39:Favored:General
+ A 192 EGLU:98.04:-62.16:-43.79:Favored:General
+ A 192 FGLU:91.91:-65.92:-40.95:Favored:General
+ A 193 AASN:60.92:-75.47:-34.62:Favored:General
+ A 193 BASN:82.62:-58.08:-41.05:Favored:General
+ A 193 CASN:99.72:-62.77:-43.09:Favored:General
+ A 193 DASN:61.05:-69.39:-48.47:Favored:General
+ A 193 EASN:99.54:-63.12:-42.48:Favored:General
+ A 193 FASN:78.85:-67.18:-44.76:Favored:General
+ A 194 AGLN:74.68:-59.70:-35.53:Favored:General
+ A 194 BGLN:80.16:-57.01:-47.73:Favored:General
+ A 194 CGLN:74.52:-55.95:-41.34:Favored:General
+ A 194 DGLN:71.78:-55.44:-40.62:Favored:General
+ A 194 EGLN:25.44:-57.58:-56.16:Favored:General
+ A 194 FGLN:69.56:-53.55:-47.94:Favored:General
+ A 195 AARG:51.00:-77.95:-34.74:Favored:General
+ A 195 BARG:79.89:-65.25:-46.60:Favored:General
+ A 195 CARG:74.36:-70.14:-35.87:Favored:General
+ A 195 DARG:71.40:-71.13:-34.81:Favored:General
+ A 195 EARG:77.38:-57.54:-39.77:Favored:General
+ A 195 FARG:75.71:-65.49:-33.34:Favored:General
+ A 196 ALYS:73.70:-59.93:-50.45:Favored:General
+ A 196 BLYS:66.41:-52.99:-43.40:Favored:General
+ A 196 CLYS:92.61:-61.88:-45.70:Favored:General
+ A 196 DLYS:89.10:-62.97:-46.14:Favored:General
+ A 196 ELYS:75.88:-58.74:-49.91:Favored:General
+ A 196 FLYS:85.47:-64.85:-36.79:Favored:General
+ A 197 ALEU:80.32:-56.34:-45.63:Favored:General
+ A 197 BLEU:85.49:-60.79:-38.49:Favored:General
+ A 197 CLEU:92.03:-61.23:-39.91:Favored:General
+ A 197 DLEU:95.64:-60.45:-44.63:Favored:General
+ A 197 ELEU:80.99:-64.17:-47.14:Favored:General
+ A 197 FLEU:35.07:-74.64:-46.91:Favored:General
+ A 198 AILE:80.07:-57.19:-42.55:Favored:Isoleucine or valine
+ A 198 BILE:71.21:-62.65:-35.60:Favored:Isoleucine or valine
+ A 198 CILE:84.07:-58.94:-41.78:Favored:Isoleucine or valine
+ A 198 DILE:59.50:-57.37:-37.86:Favored:Isoleucine or valine
+ A 198 EILE:21.80:-50.52:-42.53:Favored:Isoleucine or valine
+ A 198 FILE:44.60:-56.63:-35.27:Favored:Isoleucine or valine
+ A 199 ASER:62.15:-66.25:-14.56:Favored:General
+ A 199 BSER:27.79:-69.28:-6.19:Favored:General
+ A 199 CSER:53.33:-70.94:-8.48:Favored:General
+ A 199 DSER:21.79:-75.42:-0.96:Favored:General
+ A 199 ESER:67.23:-64.98:-23.49:Favored:General
+ A 199 FSER:65.74:-66.04:-19.09:Favored:General
+ A 200 AMET:35.76:-101.68:0.24:Favored:General
+ A 200 BMET:15.34:-108.24:-10.70:Favored:General
+ A 200 CMET:25.74:-100.89:16.27:Favored:General
+ A 200 DMET:14.48:-115.55:5.75:Favored:General
+ A 200 EMET:18.77:-94.07:14.79:Favored:General
+ A 200 FMET:40.87:-96.56:-4.67:Favored:General
+ A 201 AILE:36.47:-85.24:139.62:Favored:Pre-proline
+ A 201 BILE:68.60:-83.22:127.51:Favored:Pre-proline
+ A 201 CILE:22.44:-110.50:140.34:Favored:Pre-proline
+ A 201 DILE:42.20:-99.36:125.16:Favored:Pre-proline
+ A 201 EILE:19.80:-108.17:136.55:Favored:Pre-proline
+ A 201 FILE:45.60:-82.31:141.04:Favored:Pre-proline
+ A 202 APRO:89.15:-57.70:139.10:Favored:Trans-proline
+ A 202 BPRO:34.38:-53.59:148.65:Favored:Trans-proline
+ A 202 CPRO:78.95:-64.79:153.22:Favored:Trans-proline
+ A 202 DPRO:3.19:-62.19:173.54:Favored:Trans-proline
+ A 202 EPRO:88.25:-57.09:145.03:Favored:Trans-proline
+ A 202 FPRO:41.27:-59.06:155.06:Favored:Trans-proline
+ A 203 ASER:76.81:-55.50:-47.06:Favored:General
+ A 203 BSER:9.01:-67.78:-3.30:Favored:General
+ A 203 CSER:67.00:-61.79:-24.67:Favored:General
+ A 203 DSER:62.52:-72.71:-28.19:Favored:General
+ A 203 ESER:69.76:-64.26:-28.48:Favored:General
+ A 203 FSER:96.12:-64.01:-40.34:Favored:General
+ A 204 AASN:23.50:-55.99:-21.84:Favored:General
+ A 204 BASN:48.29:-93.62:-5.64:Favored:General
+ A 204 CASN:1.33:-95.71:35.88:Allowed:General
+ A 204 DASN:14.90:-78.98:4.24:Favored:General
+ A 204 EASN:22.63:-84.21:6.44:Favored:General
+ A 204 FASN:27.56:-75.90:-1.88:Favored:General
+ A 205 AVAL:28.95:-69.59:135.11:Favored:Isoleucine or valine
+ A 205 BVAL:17.32:-96.76:140.48:Favored:Isoleucine or valine
+ A 205 CVAL:64.39:-127.15:124.48:Favored:Isoleucine or valine
+ A 205 DVAL:61.55:-106.28:124.29:Favored:Isoleucine or valine
+ A 205 EVAL:43.16:-90.32:126.00:Favored:Isoleucine or valine
+ A 205 FVAL:9.39:-77.57:145.82:Favored:Isoleucine or valine
+ A 206 AVAL:38.93:-78.60:127.19:Favored:Isoleucine or valine
+ A 206 BVAL:37.37:-79.25:124.31:Favored:Isoleucine or valine
+ A 206 CVAL:32.41:-73.44:125.41:Favored:Isoleucine or valine
+ A 206 DVAL:33.81:-72.16:132.10:Favored:Isoleucine or valine
+ A 206 EVAL:15.22:-73.67:115.85:Favored:Isoleucine or valine
+ A 206 FVAL:8.26:-89.11:98.66:Favored:Isoleucine or valine
+ A 207 ALYS:40.68:-122.97:123.34:Favored:General
+ A 207 BLYS:52.48:-107.41:133.06:Favored:General
+ A 207 CLYS:45.56:-116.55:122.74:Favored:General
+ A 207 DLYS:55.53:-118.71:129.89:Favored:General
+ A 207 ELYS:30.87:-102.36:144.42:Favored:General
+ A 207 FLYS:34.33:-84.87:132.94:Favored:General
+ A 208 AVAL:40.67:-107.29:136.96:Favored:Isoleucine or valine
+ A 208 BVAL:19.13:-125.65:108.18:Favored:Isoleucine or valine
+ A 208 CVAL:53.15:-110.35:134.25:Favored:Isoleucine or valine
+ A 208 DVAL:73.07:-119.66:124.54:Favored:Isoleucine or valine
+ A 208 EVAL:37.93:-133.03:119.74:Favored:Isoleucine or valine
+ A 208 FVAL:13.74:-137.11:114.95:Favored:Isoleucine or valine
+ A 209 AALA:41.48:-109.15:120.09:Favored:General
+ A 209 BALA:33.85:-75.40:127.76:Favored:General
+ A 209 CALA:45.83:-99.71:129.37:Favored:General
+ A 209 DALA:29.46:-90.98:140.84:Favored:General
+ A 209 EALA:40.77:-75.43:134.94:Favored:General
+ A 209 FALA:44.76:-68.02:131.06:Favored:General
+ A 210 ALYS:45.54:-111.37:140.94:Favored:General
+ A 210 BLYS:52.91:-114.80:136.59:Favored:General
+ A 210 CLYS:48.58:-123.74:146.04:Favored:General
+ A 210 DLYS:47.59:-133.13:140.39:Favored:General
+ A 210 ELYS:20.67:-128.47:117.06:Favored:General
+ A 210 FLYS:15.30:-108.97:105.67:Favored:General
+ A 211 AGLU:0.15:69.62:156.99:Allowed:General
+ A 211 BGLU:0.14:69.96:156.22:Allowed:General
+ A 211 CGLU:0.03:69.54:132.38:OUTLIER:General
+ A 211 DGLU:0.05:73.13:137.59:Allowed:General
+ A 211 EGLU:0.06:85.73:144.05:Allowed:General
+ A 211 FGLU:0.27:75.79:168.17:Allowed:General
+ A 212 AGLY:73.97:66.96:28.89:Favored:Glycine
+ A 212 BGLY:5.49:86.26:-27.76:Favored:Glycine
+ A 212 CGLY:68.32:86.33:13.39:Favored:Glycine
+ A 212 DGLY:51.25:80.94:27.16:Favored:Glycine
+ A 212 EGLY:72.95:85.02:12.92:Favored:Glycine
+ A 212 FGLY:54.86:75.44:32.53:Favored:Glycine
+ A 213 AILE:60.58:-131.24:127.57:Favored:Isoleucine or valine
+ A 213 BILE:18.88:-74.35:117.74:Favored:Isoleucine or valine
+ A 213 CILE:55.63:-103.57:121.98:Favored:Isoleucine or valine
+ A 213 DILE:60.38:-119.93:119.50:Favored:Isoleucine or valine
+ A 213 EILE:45.49:-95.23:121.10:Favored:Isoleucine or valine
+ A 213 FILE:4.47:-133.14:101.73:Favored:Isoleucine or valine
+ A 214 ASER:0.21:-151.03:-22.23:Allowed:General
+ A 214 BSER:2.76:-121.62:-38.42:Favored:General
+ A 214 CSER:0.19:-157.45:9.89:Allowed:General
+ A 214 DSER:0.55:-147.04:-4.29:Allowed:General
+ A 214 ESER:0.12:-155.78:-5.12:Allowed:General
+ A 214 FSER:7.66:-126.42:14.06:Favored:General
+ A 215 AGLU:49.32:-126.89:150.35:Favored:General
+ A 215 BGLU:19.14:-126.14:165.30:Favored:General
+ A 215 CGLU:28.75:-156.06:153.01:Favored:General
+ A 215 DGLU:42.97:-140.18:149.45:Favored:General
+ A 215 EGLU:52.44:-132.21:148.10:Favored:General
+ A 215 FGLU:19.86:-154.21:141.82:Favored:General
+ A 216 AARG:80.83:-61.37:-36.65:Favored:General
+ A 216 BARG:84.43:-65.98:-36.85:Favored:General
+ A 216 CARG:63.20:-63.20:-52.21:Favored:General
+ A 216 DARG:66.12:-59.22:-27.84:Favored:General
+ A 216 EARG:89.54:-61.14:-39.30:Favored:General
+ A 216 FARG:71.29:-62.66:-30.32:Favored:General
+ A 217 AASN:70.70:-55.73:-39.14:Favored:General
+ A 217 BASN:79.11:-56.12:-46.60:Favored:General
+ A 217 CASN:74.35:-55.28:-43.03:Favored:General
+ A 217 DASN:86.40:-64.99:-37.05:Favored:General
+ A 217 EASN:73.71:-64.34:-32.20:Favored:General
+ A 217 FASN:54.27:-52.36:-52.28:Favored:General
+ A 218 AGLU:68.22:-67.90:-29.19:Favored:General
+ A 218 BGLU:75.22:-62.05:-33.88:Favored:General
+ A 218 CGLU:63.94:-73.41:-31.56:Favored:General
+ A 218 DGLU:75.18:-69.09:-43.11:Favored:General
+ A 218 EGLU:47.88:-72.09:-47.92:Favored:General
+ A 218 FGLU:96.65:-63.18:-44.00:Favored:General
+ A 219 AILE:54.75:-69.31:-50.13:Favored:Isoleucine or valine
+ A 219 BILE:40.33:-68.93:-28.62:Favored:Isoleucine or valine
+ A 219 CILE:96.98:-60.49:-44.70:Favored:Isoleucine or valine
+ A 219 DILE:2.24:-56.35:-60.08:Favored:Isoleucine or valine
+ A 219 EILE:71.45:-59.50:-37.70:Favored:Isoleucine or valine
+ A 219 FILE:11.24:-48.95:-51.92:Favored:Isoleucine or valine
+ A 220 AGLU:63.67:-61.95:-20.30:Favored:General
+ A 220 BGLU:46.32:-70.03:-49.94:Favored:General
+ A 220 CGLU:73.30:-65.48:-31.95:Favored:General
+ A 220 DGLU:96.93:-62.39:-44.23:Favored:General
+ A 220 EGLU:32.02:-81.71:-31.67:Favored:General
+ A 220 FGLU:98.58:-60.98:-42.55:Favored:General
+ A 221 AGLU:5.71:-76.59:-55.22:Favored:General
+ A 221 BGLU:98.41:-61.85:-41.92:Favored:General
+ A 221 CGLU:83.82:-59.05:-40.01:Favored:General
+ A 221 DGLU:70.12:-60.08:-31.54:Favored:General
+ A 221 EGLU:91.74:-60.76:-46.11:Favored:General
+ A 221 FGLU:69.42:-55.20:-39.27:Favored:General
+ A 222 ALEU:88.79:-61.47:-38.86:Favored:General
+ A 222 BLEU:97.80:-63.69:-40.84:Favored:General
+ A 222 CLEU:68.35:-72.23:-34.47:Favored:General
+ A 222 DLEU:49.47:-80.22:-18.45:Favored:General
+ A 222 ELEU:67.07:-72.65:-34.14:Favored:General
+ A 222 FLEU:59.43:-75.84:-37.00:Favored:General
+ A 223 AARG:62.39:-52.12:-41.30:Favored:General
+ A 223 BARG:91.34:-60.04:-41.00:Favored:General
+ A 223 CARG:85.59:-57.56:-44.88:Favored:General
+ A 223 DARG:89.45:-65.26:-38.16:Favored:General
+ A 223 EARG:76.97:-57.46:-49.22:Favored:General
+ A 223 FARG:85.70:-57.73:-44.00:Favored:General
+ A 224 ALYS:75.00:-55.97:-41.60:Favored:General
+ A 224 BLYS:68.68:-65.62:-27.84:Favored:General
+ A 224 CLYS:66.64:-64.22:-21.62:Favored:General
+ A 224 DLYS:64.71:-67.12:-17.09:Favored:General
+ A 224 ELYS:68.88:-63.45:-26.77:Favored:General
+ A 224 FLYS:73.48:-61.88:-33.04:Favored:General
+ A 225 ALEU:2.75:-74.17:7.44:Favored:General
+ A 225 BLEU:18.45:-86.60:9.47:Favored:General
+ A 225 CLEU:47.63:-94.47:-4.76:Favored:General
+ A 225 DLEU:46.53:-95.61:-3.31:Favored:General
+ A 225 ELEU:53.59:-86.50:0.76:Favored:General
+ A 225 FLEU:59.90:-77.45:-13.54:Favored:General
+ A 226 AGLY:77.18:92.26:-4.34:Favored:Glycine
+ A 226 BGLY:50.66:103.47:-17.42:Favored:Glycine
+ A 226 CGLY:16.91:116.40:-10.55:Favored:Glycine
+ A 226 DGLY:38.31:106.10:-0.22:Favored:Glycine
+ A 226 EGLY:13.72:118.31:-8.72:Favored:Glycine
+ A 226 FGLY:11.37:109.03:16.45:Favored:Glycine
+ A 227 AVAL:26.56:-61.02:132.49:Favored:Isoleucine or valine
+ A 227 BVAL:19.71:-56.30:131.40:Favored:Isoleucine or valine
+ A 227 CVAL:17.71:-64.95:123.40:Favored:Isoleucine or valine
+ A 227 DVAL:25.99:-68.08:136.70:Favored:Isoleucine or valine
+ A 227 EVAL:10.97:-76.24:145.10:Favored:Isoleucine or valine
+ A 227 FVAL:40.01:-82.99:124.99:Favored:Isoleucine or valine
+ A 228 AASN:20.04:-100.66:-11.39:Favored:General
+ A 228 BASN:12.83:-92.79:-36.51:Favored:General
+ A 228 CASN:21.96:-83.96:-37.69:Favored:General
+ A 228 DASN:12.31:-95.02:-34.50:Favored:General
+ A 228 EASN:5.29:-107.59:-40.56:Favored:General
+ A 228 FASN:37.62:-73.59:-47.81:Favored:General
+ A 229 AALA:13.27:-167.78:161.50:Favored:General
+ A 229 BALA:19.00:-151.49:170.69:Favored:General
+ A 229 CALA:20.54:-144.14:168.22:Favored:General
+ A 229 DALA:41.75:-151.28:161.97:Favored:General
+ A 229 EALA:42.55:-131.93:158.00:Favored:General
+ A 229 FALA:13.25:-140.15:172.08:Favored:General
+ A 230 APHE:29.29:-129.82:122.71:Favored:General
+ A 230 BPHE:34.31:-138.78:135.11:Favored:General
+ A 230 CPHE:12.24:-135.77:114.81:Favored:General
+ A 230 DPHE:10.13:-130.56:108.70:Favored:General
+ A 230 EPHE:10.87:-129.99:109.44:Favored:General
+ A 230 FPHE:28.70:-137.92:129.92:Favored:General
+ A 231 ALEU:36.76:-79.04:135.03:Favored:General
+ A 231 BLEU:30.00:-97.69:116.49:Favored:General
+ A 231 CLEU:31.88:-80.13:127.07:Favored:General
+ A 231 DLEU:15.44:-82.28:108.06:Favored:General
+ A 231 ELEU:29.42:-80.24:125.09:Favored:General
+ A 231 FLEU:32.88:-98.09:117.63:Favored:General
+ A 232 AILE:5.82:-142.51:118.67:Favored:Isoleucine or valine
+ A 232 BILE:57.59:-128.32:122.33:Favored:Isoleucine or valine
+ A 232 CILE:4.99:-139.65:111.38:Favored:Isoleucine or valine
+ A 232 DILE:58.63:-118.15:135.41:Favored:Isoleucine or valine
+ A 232 EILE:62.31:-130.38:134.49:Favored:Isoleucine or valine
+ A 232 FILE:52.42:-128.81:120.52:Favored:Isoleucine or valine
+ A 233 AGLY:0.84:-119.62:-83.74:Allowed:Glycine
+ A 233 BGLY:0.11:-133.07:-46.49:Allowed:Glycine
+ A 233 CGLY:3.03:-102.94:-106.22:Favored:Glycine
+ A 233 DGLY:0.57:-125.04:-84.34:Allowed:Glycine
+ A 233 EGLY:1.44:-122.02:-97.44:Allowed:Glycine
+ A 233 FGLY:0.55:-118.68:-77.18:Allowed:Glycine
+ A 234 ASER:79.33:-56.40:-47.27:Favored:General
+ A 234 BSER:18.92:-64.33:-55.78:Favored:General
+ A 234 CSER:0.10:-35.92:-37.41:Allowed:General
+ A 234 DSER:81.80:-58.13:-40.65:Favored:General
+ A 234 ESER:70.68:-59.00:-33.41:Favored:General
+ A 234 FSER:76.54:-61.88:-34.73:Favored:General
+ A 235 ASER:64.88:-55.49:-34.77:Favored:General
+ A 235 BSER:73.11:-63.10:-31.87:Favored:General
+ A 235 CSER:40.12:-57.69:-55.03:Favored:General
+ A 235 DSER:58.51:-51.82:-39.30:Favored:General
+ A 235 ESER:72.05:-54.68:-42.97:Favored:General
+ A 235 FSER:70.78:-58.54:-34.23:Favored:General
+ A 236 ALEU:24.67:-85.81:-28.16:Favored:General
+ A 236 BLEU:62.84:-74.66:-36.10:Favored:General
+ A 236 CLEU:64.65:-73.28:-32.41:Favored:General
+ A 236 DLEU:26.76:-82.83:-34.85:Favored:General
+ A 236 ELEU:36.06:-81.96:-23.52:Favored:General
+ A 236 FLEU:20.93:-84.34:-37.97:Favored:General
+ A 237 AMET:63.53:-69.57:-22.54:Favored:General
+ A 237 BMET:62.03:-62.72:-18.16:Favored:General
+ A 237 CMET:61.79:-54.93:-32.99:Favored:General
+ A 237 DMSE:69.83:-56.79:-36.41:Favored:General
+ A 237 EMET:63.96:-69.22:-20.19:Favored:General
+ A 237 FMET:66.35:-55.66:-35.79:Favored:General
+ A 238 AARG:6.24:-96.27:-46.89:Favored:General
+ A 238 BARG:10.54:-108.04:-26.68:Favored:General
+ A 238 CARG:7.62:-85.15:-50.18:Favored:General
+ A 238 DARG:23.81:-78.64:-44.46:Favored:General
+ A 238 EARG:9.50:-100.84:-35.22:Favored:General
+ A 238 FARG:17.73:-83.67:-41.46:Favored:General
+ A 239 AASN:56.22:-129.51:86.34:Favored:Pre-proline
+ A 239 BASN:9.53:-149.07:76.26:Favored:Pre-proline
+ A 239 CASN:64.19:-129.23:83.89:Favored:Pre-proline
+ A 239 DASN:28.05:-133.33:91.13:Favored:Pre-proline
+ A 239 EASN:17.67:-138.64:85.04:Favored:Pre-proline
+ A 239 FASN:31.34:-134.51:87.71:Favored:Pre-proline
+ A 240 APRO:81.89:-53.31:-38.29:Favored:Trans-proline
+ A 240 BPRO:57.27:-51.85:-34.88:Favored:Trans-proline
+ A 240 CPRO:47.16:-51.56:-33.21:Favored:Trans-proline
+ A 240 DPRO:89.95:-56.12:-33.37:Favored:Trans-proline
+ A 240 EPRO:69.74:-52.19:-40.24:Favored:Trans-proline
+ A 240 FPRO:86.19:-54.60:-35.34:Favored:Trans-proline
+ A 241 AGLU:6.59:-71.76:1.64:Favored:General
+ A 241 BGLU:32.10:-72.08:-4.99:Favored:General
+ A 241 CGLU:19.28:-69.41:-4.63:Favored:General
+ A 241 DGLU:32.90:-73.09:-4.49:Favored:General
+ A 241 EGLU:15.27:-67.42:-5.56:Favored:General
+ A 241 FGLU:33.11:-74.03:-4.06:Favored:General
+ A 242 ALYS:67.61:-65.39:-25.57:Favored:General
+ A 242 BLYS:63.14:-62.34:-19.24:Favored:General
+ A 242 CLYS:63.58:-63.58:-18.15:Favored:General
+ A 242 DLYS:65.10:-60.85:-23.40:Favored:General
+ A 242 ELYS:54.05:-65.11:-12.73:Favored:General
+ A 242 FLYS:66.24:-58.92:-28.45:Favored:General
+ A 243 AILE:29.08:-64.52:-21.39:Favored:Isoleucine or valine
+ A 243 BILE:38.02:-64.24:-25.43:Favored:Isoleucine or valine
+ A 243 CILE:16.83:-74.09:-16.46:Favored:Isoleucine or valine
+ A 243 DILE:40.69:-69.22:-28.92:Favored:Isoleucine or valine
+ A 243 EILE:20.81:-72.38:-22.73:Favored:Isoleucine or valine
+ A 243 FILE:33.22:-62.45:-23.76:Favored:Isoleucine or valine
+ A 244 ALYS:86.08:-59.05:-40.75:Favored:General
+ A 244 BLYS:4.46:-58.05:-59.97:Favored:General
+ A 244 CLYS:5.93:-66.10:-58.23:Favored:General
+ A 244 DLYS:75.55:-57.98:-38.15:Favored:General
+ A 244 ELYS:91.40:-62.32:-45.84:Favored:General
+ A 244 FLYS:10.28:-59.00:-58.07:Favored:General
+ A 245 AGLU:62.28:-74.09:-30.30:Favored:General
+ A 245 BGLU:74.23:-64.50:-32.55:Favored:General
+ A 245 CGLU:68.71:-64.95:-27.25:Favored:General
+ A 245 DGLU:52.25:-77.40:-37.29:Favored:General
+ A 245 EGLU:70.05:-62.22:-28.95:Favored:General
+
+===============================================================================
+Job complete
+usr+sys time: 14.51 seconds
+wall clock time: 14.59 seconds
+ A 245 FGLU:73.17:-64.23:-31.82:Favored:General
+ A 246 ALEU:64.11:-73.65:-32.64:Favored:General
+ A 246 BLEU:26.27:-62.32:-13.20:Favored:General
+ A 246 CLEU:75.88:-67.14:-33.65:Favored:General
+ A 246 DLEU:82.65:-57.87:-41.52:Favored:General
+ A 246 ELEU:37.11:-78.95:-38.42:Favored:General
+ A 246 FLEU:30.61:-62.67:-13.31:Favored:General
+ A 247 AILE:5.45:-90.70:-25.33:Favored:Isoleucine or valine
+ A 247 BILE:3.02:-117.63:-43.42:Favored:Isoleucine or valine
+ A 247 CILE:14.83:-90.19:-44.25:Favored:Isoleucine or valine
+ A 247 DILE:12.67:-90.56:-50.72:Favored:Isoleucine or valine
+ A 247 EILE:24.57:-78.79:-46.02:Favored:Isoleucine or valine
+ A 247 FILE:2.06:-121.24:-26.89:Favored:Isoleucine or valine
+ A 248 AGLU:3.14:-131.28:-16.34:Favored:General
+ A 248 BGLU:55.47:-93.86:-0.96:Favored:General
+ A 248 CGLU:42.91:-96.20:-4.22:Favored:General
+ A 248 DGLU:16.29:-98.72:-21.66:Favored:General
+ A 248 EGLU:8.79:-123.86:2.77:Favored:General
+ A 248 FGLU:12.71:-112.39:-17.42:Favored:General
+ A 249 AGLY:45.03:88.25:-176.16:Favored:Glycine
+ A 249 BGLY:54.77:81.09:-175.26:Favored:Glycine
+ A 249 CGLY:30.12:91.12:-165.08:Favored:Glycine
+ A 249 DGLY:24.25:97.72:-169.16:Favored:Glycine
+ A 249 EGLY:1.68:72.31:152.88:Allowed:Glycine
+ A 249 FGLY:1.08:80.00:133.12:Allowed:Glycine
+ A 250 ASER:31.63:-156.94:155.60:Favored:General
+ A 250 BSER:52.72:-131.37:148.97:Favored:General
+ A 250 CSER:46.92:-137.45:157.28:Favored:General
+ A 250 DSER:15.31:-165.33:169.86:Favored:General
+ A 250 ESER:16.94:-109.69:159.68:Favored:General
+ A 250 FSER:14.20:-84.31:169.90:Favored:General
+ A 251 ALEU:60.70:-72.94:-23.57:Favored:General
+ A 251 BLEU:31.38:-83.66:-24.37:Favored:General
+ A 251 CLEU:25.80:-96.51:-11.21:Favored:General
+ A 251 DLEU:53.61:-89.84:-7.74:Favored:General
+ A 251 ELEU:49.50:-56.30:-25.72:Favored:General
+ A 251 FLEU:54.40:-94.21:4.06:Favored:General
+SUMMARY: 242 Favored, 7 Allowed, 0 Outlier out of 249 residues (altloc A where applicable)
+SUMMARY: 0.00% outliers (Goal: < 0.2%)
+SUMMARY: 97.19% favored (Goal: > 98%)

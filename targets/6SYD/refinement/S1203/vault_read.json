@@ -1,0 +1,31 @@
+{
+ "target": "6SYD",
+ "read_utc": "2026-12-03T19:54:21Z",
+ "n_vault": 900,
+ "reason": "operator: the vault read of 2026-12-03 (the deposited model after the baseline refinement, the model of the target)",
+ "note": "The operator read the vault on 2026-12-03. Each model was scored in one f_model with the working reflections and the vault reflections, scaled on the work reflections; R-vault is R on the vault reflections alone. deposited_baseline is model/6SYD_S0001.pdb with the flat bulk-solvent mask; final is model/6SYD_S1203.pdb, with its structured solvent field when it has one.",
+ "models": {
+  "deposited_baseline": {
+   "r_vault": 0.2324055818414025,
+   "r_free": 0.23123871242463026,
+   "r_work": 0.20807699597059467,
+   "n_vault": 900,
+   "n_free": 2337,
+   "n_work": 44425,
+   "sha256": "ef25d7494c4ad6c5a33a9fdb5769ac6709f2045b17c12e43e90d8914d45d49e0",
+   "vault_data": "amplitudes",
+   "solvent_field": false
+  },
+  "final": {
+   "r_vault": 0.19778071788435692,
+   "r_free": 0.18344622294414478,
+   "r_work": 0.1497018040004023,
+   "n_vault": 900,
+   "n_free": 2337,
+   "n_work": 44425,
+   "sha256": "c776855190fd2e12c48ae83e7b65955c2571e3dc3a2620433bd17a388f0f844f",
+   "vault_data": "amplitudes",
+   "solvent_field": true
+  }
+ }
+}

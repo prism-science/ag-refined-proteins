@@ -1,0 +1,54 @@
+Starting phenix.clashscore
+on Thu Dec  3 19:48:32 2026 by root
+===============================================================================
+
+Processing files:
+-------------------------------------------------------------------------------
+
+  Found model, 9H7J_S1203.pdb
+
+Processing PHIL parameters:
+-------------------------------------------------------------------------------
+
+  Adding command-line PHIL:
+  -------------------------
+    keep_hydrogens=True
+
+Final processed PHIL parameters:
+-------------------------------------------------------------------------------
+  data_manager {
+    model {
+      file = "9H7J_S1203.pdb"
+    }
+    default_model = "9H7J_S1203.pdb"
+  }
+  keep_hydrogens = True
+
+
+Starting job
+===============================================================================
+
+Using electron cloud x-H distances and vdW radii
+
+Using input model H/D atoms...
+
+Bad Clashes >= 0.4 Angstrom:
+ A  87 BPHE  HB3  A 114 BTYR  CE2 :0.535
+ A  87 BPHE  HB3  A 114 BTYR  CD2 :0.510
+ B  70 CLYS  HA   B  93 CVAL  O   :0.506
+ A  32 DVAL  HA   A  70 DLYS  O   :0.484
+ B  33 FPHE  HB3  B  41 FTRP  HB2 :0.481
+ B  69 FTYR  O    B  94 FVAL  HA  :0.476
+ B  32 AVAL  HA   B  70 ALYS  O   :0.451
+ B 110 ELEU  O    B 116 ETYR  HA  :0.427
+ B  14 EVAL  O    B  54 EGLU  HA  :0.426
+ A 109 FALA  HA   A 117 FSER  O   :0.421
+ A  85 ESER  O    A 113 EPRO  HB3 :0.416
+ A 115 ASER  HB3  B 119 ATHR  CG2 :0.409
+ B  15 DLYS  O    B 108 DALA  HA  :0.401
+clashscore = 0.72
+
+===============================================================================
+Job complete
+usr+sys time: 11.72 seconds
+wall clock time: 15.10 seconds

@@ -1,0 +1,42 @@
+{
+ "target": "7LOE",
+ "read_utc": "2026-12-03T19:54:06Z",
+ "n_vault": 1960,
+ "reason": "operator: the vault read of 2026-12-03 (the deposited model after the baseline refinement, the model of the target)",
+ "note": "The operator read the vault on 2026-12-03. Each model was scored in one f_model with the working reflections and the vault reflections, scaled on the work reflections; R-vault is R on the vault reflections alone. deposited_baseline is model/7LOE_S0001.pdb with the flat bulk-solvent mask; final is model/7LOE_S1203.pdb, with its structured solvent field when it has one.",
+ "models": {
+  "deposited_baseline": {
+   "r_vault": 0.20289033252417252,
+   "r_free": 0.20424519004129976,
+   "r_work": 0.18861683715886732,
+   "n_vault": 1958,
+   "n_free": 5259,
+   "n_work": 95708,
+   "sha256": "0db05a28e947ce7f911b3a64683a00d1b9d2b079b3ac6fda9d6f6986359628ac",
+   "vault_data": "intensities, French-Wilson",
+   "solvent_field": false
+  },
+  "single_best": {
+   "r_vault": 0.1772512620384921,
+   "r_free": 0.17978465628255166,
+   "r_work": 0.16446951556037231,
+   "n_vault": 1958,
+   "n_free": 5259,
+   "n_work": 95708,
+   "sha256": "493187c48194e426051f54d4f03170270126cbd354bb6b788fdaf2e112fbd0ba",
+   "vault_data": "intensities, French-Wilson",
+   "solvent_field": true
+  },
+  "final": {
+   "r_vault": 0.13124465795292659,
+   "r_free": 0.13338020170444223,
+   "r_work": 0.10664405314847666,
+   "n_vault": 1958,
+   "n_free": 5259,
+   "n_work": 95708,
+   "sha256": "e8b6dd6b825ed7fef116717227c5c2be8a8026df69cc98b9155f248cf3287a4d",
+   "vault_data": "intensities, French-Wilson",
+   "solvent_field": true
+  }
+ }
+}

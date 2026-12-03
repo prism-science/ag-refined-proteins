@@ -1,0 +1,1 @@
+S0000 2026-12-01T07:52:14Z preprocessing fetch parent - | deposited model, anonymised, scored on the run's working data | R-free 0.25137 R-work 0.22032 gap 0.0310 clash 2.0 rota 0.7 % | atoms 1623 waters 42 altlocs AB anisou 1623 | INIT

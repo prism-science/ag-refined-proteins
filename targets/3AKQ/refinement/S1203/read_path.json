@@ -1,0 +1,18 @@
+{
+ "r_free": 0.10348,
+ "r_work": 0.08907,
+ "n_free": 5867,
+ "n_work": 108667,
+ "solvent_field": true,
+ "scale_bins": 40,
+ "map_reflections": 108667,
+ "labels": [
+  "H",
+  "K",
+  "L",
+  "2FOFCWT",
+  "PH2FOFCWT",
+  "FOFCWT",
+  "PHFOFCWT"
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "argv": "arms/refine.json",
+ "build": {
+  "aniso_protein": false,
+  "build": {
+   "copy_occupancies": [
+    0.1667,
+    0.1667,
+    0.1667,
+    0.1667,
+    0.1666,
+    0.1666
+   ],
+   "k": 6,
+   "ligand_or_ion_residues_kept": 4,
+   "protein_residues": 218,
+   "seed": 44,
+   "shake": 0.2,
+   "shake_water": 0.1,
+   "site_occupancy_sums": {
+    "max": 1.0,
+    "min": 1.0,
+    "n_sites": 3003
+   },
+   "split_residues_in": 3,
+   "water_atoms_in": 137,
+   "water_copies_out": 822,
+   "water_occ_sum_in": 101.07,
+   "water_occ_sum_out": 101.07,
+   "water_resnum_range": [
+    203,
+    1024
+   ]
+  },
+  "copies": 6,
+  "hydrogens": {
+   "after": 1500,
+   "before": 0,
+   "tool": "mmtbx.reduce2"
+  },
+  "source": "shake"
+ },
+ "cand_input": "/scratch/c2/runs/T9fa1a5/pending/split_shake_6/prepare/copies_unrefined.pdb",
+ "cand_input_sha256": "7fd0b137535531813e9dde0471880c4cfb397726ca0f635fa68af8d0955e4a47",
+ "description": "6 copies from shake, riding H, 20 macro-cycles",
+ "kind": "build",
+ "metaparams_sha256": "aebc592a2fbbcf2ea169e85cfc628ad8e276fbc1ed0b1c3ac8d0d5149be362f1",
+ "model_after": "/scratch/c2/runs/T9fa1a5/trajectory/S0002/model.pdb",
+ "model_after_sha256": "5c7d73e12803f30c9fa2a4c91be05f5f012eb25ee2a365198ffb29865adb25ca",
+ "model_before_sha256": "812c8e2403a8486ae5c91c488e5020b819c66f235470bdc19a6dc907ffe9ecb1",
+ "parent": "S0001",
+ "seeds": [
+  1,
+  2,
+  3
+ ],
+ "stage": "rotamer-finder",
+ "step": "S0002",
+ "tool": "split_conformations",
+ "utc": "2026-12-01T11:11:28Z",
+ "worker": "rotamer-finder"
+}

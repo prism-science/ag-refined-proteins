@@ -1,5 +1,25 @@
 # Changelog
 
+## 2026-12-03 — nine models from the hierarchical multi-agent harness (S1203); five new targets; the vault read on each
+
+Branch `manzuoni/12-3-26`. Each S1203 model is the model in force on 2026-12-03, when the runs were stopped. R-free below is
+with the flat bulk-solvent mask, re-refined (S0001, the same scorer) → released; R-vault is the operator's read of 2026-12-03,
+S0001 → S1203, where S1203 is read with its solvent field (compare it with the R-free with the field on the card).
+
+- 8C5N: 0.1288 → 0.0874 (parent S0074). R-vault 0.1471 → 0.0961. One water for each conformer, occupancy 0.8 for disordered ends.
+- 7KR0: 0.1087 → 0.0703 (parent S0144). R-vault 0.1049 → 0.0688. Clash weight, tighter restraint weights, the solvent field.
+- 7R2H: 0.1347 → 0.0894 (parent S0076). R-vault 0.1343 → 0.0910. Eight conformers.
+- 3TC7: 0.1841 → 0.1554 (parent S0123). R-vault 0.1885 → 0.1431. A false ligand bond removed; the solvent field.
+- 3AKQ (new, 0.97 Å): 0.1810 → 0.1143. R-vault 0.1842 → 0.1095. Six conformers, three rounds of water picking, ion occupancies.
+- 7LOE (new, 1.01 Å): 0.2042 → 0.1430. R-vault 0.2029 → 0.1312. Six conformers, three rounds of water picking.
+- 6SYD (new, 1.1 Å): 0.2305 → 0.2016. R-vault 0.2324 → 0.1978. Three poses of the brominated ligand, four chloride sites.
+- 9H7J (new, 1.3 Å): 0.2612 → 0.2438. R-vault 0.2650 → 0.2542: the vault confirms less than half of the gain on the free set.
+- 8Q0R (new, 1.55 Å): 0.2607 → 0.2469. R-vault 0.2644 → 0.2525. Three conformers; the smallest gain.
+
+The five new targets were taken from the deposited model to S1203 in 48 hours (2026-12-01 to 2026-12-03). The models of the
+release before this one (S0144, S0074, S0076, S0123) left the tree; their step records stay in `refinement/`. 9ARN, 1LZ8, 4QO4
+and 3QUE are not changed. `scripts/write_cards_1203.py` writes the nine cards and their README rows.
+
 ## 2026-11-05 — 7KR0, 8C5N and 3TC7 refreshed: the clash term
 
 - 7KR0: S0112 (R-free 0.0725, clashscore 12.7, wE 575) → S0144 (0.0728, clashscore 5.8, wE 386), run Tff1b3f_x. B to

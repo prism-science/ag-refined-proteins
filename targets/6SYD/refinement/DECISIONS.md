@@ -1,0 +1,2 @@
+S0000 2026-12-01T07:52:13Z preprocessing fetch parent - | deposited model, anonymised, scored on the run's working data | R-free 0.21361 R-work 0.21471 gap -0.0011 clash 3.0 rota 0.0 % | atoms 2159 waters 155 altlocs AB anisou 1034 | INIT
+S0001 2026-12-01T08:04:15Z preprocessing refine parent S0000 | phenix.refine 10 cycles, sites + ADP + water occupancies, ordered solvent, nqh_flips off, 3 seeds; the median seed | R-free 0.21361 -> 0.23028 (+88.1 sigma) R-work 0.21471 -> 0.20837 gap +0.0230 clash 21.5 rota 0.9 % | atoms 2185 waters 181 altlocs AB anisou 1034 | INIT
