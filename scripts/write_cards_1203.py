@@ -63,11 +63,14 @@ the run, 17 water copies with an occupancy below 0.05 were removed with no refin
  "6SYD": dict(run="run 3 of the campaign of 2026-12-01, model 2.d", parent="S0001 (the re-refined deposited model), through a six-copy build",
    what="""Six complete conformers (altlocs A to F), anisotropic ADPs, riding hydrogens, a structured solvent field. The model was
 built from the deposited model in 48 hours. The gains came from the ensemble, four chloride sites that the deposited model
-does not have, three poses of the brominated ligand LYE 202 (the first at reduced bromine occupancy, two more placed on
-difference peaks of 16 to 18 σ), and tighter restraint weights. After the run, 4 water copies with an occupancy below 0.05
-were removed with no refinement.""",
+does not have, three poses of the ligand LYE 202 (bromophenol blue), and tighter restraint weights. The ligand is one copy
+at the occupancy 0.595 in the deposited model. Here it has six copies (altlocs A to F), each at the occupancy 0.17: copies A, D
+and E are in the pose of the deposited model, copy C is 1.8 Å from them, and copies F and B are two more poses, each placed with
+a bromine on a difference peak of 16 to 18 σ. After the run, 4 water copies with an occupancy below 0.05 were removed with no
+refinement.""",
    caveats=["The deposited model has R-free 0.2136 below its R-work 0.2147 on these flags: it was refined against its free reflections. S0001 (0.2305 here) is the fair start.",
-            "A difference peak of 9 σ stays at the bromine of the third ligand pose.",
+            "The occupancies of the six ligand copies are held at the conformer share (1/6 each, bromines too) and are not refined: their sum is 1.0 against 0.595 in the deposited model, and the weight of each pose (4 : 1 : 1) comes from the six-conformer layout, not from a fit. The B-factors of the copies take up the difference (mean 15 to 24 for A, D, E; 29 for C; 32 for F; 51 for B).",
+            "A difference peak of 9 σ stays at the bromine of the third ligand pose (copy B), and copy F has an RSCC of 0.82, among the lowest of the model.",
             "The species of the four added ions is the decision of the run from the neighbours and from tests against a control."]),
  "9H7J": dict(run="run 2 of the campaign of 2026-12-01, model 6.b4", parent="S0001 (the re-refined deposited model), through a six-copy build",
    what="""Six complete conformers (altlocs A to F), one isotropic B-factor for each atom (the anisotropic ADPs of the deposited

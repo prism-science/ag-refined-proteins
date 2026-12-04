@@ -12,7 +12,7 @@ S0001 → S1203, where S1203 is read with its solvent field (compare it with the
 - 3TC7: 0.1841 → 0.1554 (parent S0123). R-vault 0.1885 → 0.1431. A false ligand bond removed; the solvent field.
 - 3AKQ (new, 0.97 Å): 0.1810 → 0.1143. R-vault 0.1842 → 0.1095. Six conformers, three rounds of water picking, ion occupancies.
 - 7LOE (new, 1.01 Å): 0.2042 → 0.1430. R-vault 0.2029 → 0.1312. Six conformers, three rounds of water picking.
-- 6SYD (new, 1.1 Å): 0.2305 → 0.2016. R-vault 0.2324 → 0.1978. Three poses of the brominated ligand, four chloride sites.
+- 6SYD (new, 1.1 Å): 0.2305 → 0.2016. R-vault 0.2324 → 0.1978. Three poses of the brominated ligand in six copies at 1/6 each (not refined occupancies), four chloride sites.
 - 9H7J (new, 1.3 Å): 0.2612 → 0.2438. R-vault 0.2650 → 0.2542: the vault confirms less than half of the gain on the free set.
 - 8Q0R (new, 1.55 Å): 0.2607 → 0.2469. R-vault 0.2644 → 0.2525. Three conformers; the smallest gain.
 

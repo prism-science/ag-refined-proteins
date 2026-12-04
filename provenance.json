@@ -8,7 +8,7 @@
  },
  "pod": "actl workspace pod autoresearch, namespace diffuse (owner xraymemory); run directories /home/dev/runs/hr/<handle>",
  "phenix_version": "Version: 2.1 Release tag: 6048",
- "exported_at": "2026-12-03T19:55:34Z",
+ "exported_at": "2026-12-04T20:33:16Z",
  "released": {
   "7KR0": {
    "step": "S1203",
