@@ -104,13 +104,14 @@ the same way (three seeds, σ = 0.00011). Scorecard page with the ensemble in 3D
 | Waters: one water for each site, light sites raised to 0.32 | S0029 | +0.0091 | refused |
 | A Lys31 (ends at CB since the start): side chain from chain B | S0028 | −0.0004 (−3.7σ) | refused: CD, CE and NZ in no density |
 | A Lys31 to CG only | S0030 | −0.0003 (−3.2σ) | **accepted** |
+| S0030 with 20 macro-cycles, as S0019 had from S0018 | S0033 | −0.0006 (−5.8σ); R-free 0.1047 against 0.1048 for S0019 | **accepted** |
 | Conformers out of density set to the rotamer of the best conformer (30 residues of a scan; Leu A12, Asn A58, A59, A87), then the split of each residue refined | S0026, S0031; S0027, S0032 | within ±2.4σ | refused: no gain |
 | Coot rotamer fit under difference peaks of 3.5σ or more | S0023 | no fit kept | — |
 
 The light waters hold solvent density that the free set confirms: removing them, or raising them to 0.32, costs
 R-free far beyond the noise. A water at 1/6 occupancy gives about 1/6 of a full peak, so a σ cutoff removes light waters
-for their occupancy, not for their fit. The released model stays S0019. S0030 is not released: the vault of this line
-is read, and its gain (0.0003) is below what 2 000 vault reflections can confirm (about 0.0024).
+for their occupancy, not for their fit. The released model stays S0019. S0033 (S0030 finished with 20 cycles) is not released: the vault of this line
+is read, and its gain over S0019 (0.0002) is below what 2 000 vault reflections can confirm (about 0.0024).
 
 ## Caveats
 
